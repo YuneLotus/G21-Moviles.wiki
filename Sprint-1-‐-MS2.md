@@ -68,7 +68,23 @@
 
 ### Problem Statement
 
+### Interview Structure/Planning
+
 ### Interview Evidence
+
+### Insights (What / How / Why / Who)
+
+| # | Situation | What? | How? | Why? | Who? |
+|---|---|---|---|---|---|
+|   |   |   |   |   |   |
+
+### Opportunities (What / Why / How)
+
+| # | What | Why | How |
+|---|---|---|---|
+|   |   |   |   |
+
+### Journey Map
 
 ## Problem 4 — (Nombre)
 
