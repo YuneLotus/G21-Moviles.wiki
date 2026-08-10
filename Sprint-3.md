@@ -2,4 +2,4 @@
 
 ## Contenido
 
-- [Sprint 3 - MS2](Sprint-3-MS2)
+- [Sprint 3 - Deliverable](Sprint-3-Deliverable)
