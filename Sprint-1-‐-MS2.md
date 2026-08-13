@@ -164,7 +164,9 @@ University students often have free time gaps between classes that they spend al
 | 10 | Help later-semester students form low-pressure connections | Emilia feels that joining already established social groups is harder in fifth semester | Surface students who are simultaneously free, share some context, and have explicitly indicated that they are open to company |
 
 ### Journey Map
-<img width="1600" height="1130" alt="JourneyMap2" src="https://github.com/user-attachments/assets/f51256b2-2bed-4b3c-b7a9-37cf7fed62dd" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f51256b2-2bed-4b3c-b7a9-37cf7fed62dd" width="1000">
+</p>
 
 
 ## Problem 2 — Misaligned and Constrained Eating Decisions During the University Day
