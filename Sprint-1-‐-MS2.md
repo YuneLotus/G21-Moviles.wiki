@@ -1,12 +1,12 @@
 ## Table of Contents
 
 - [Selected Problems](#selected-problems)
-- [Problem 1 — (Recurring Social Disconnection in Free Time Gaps)](#problem-1)
-- [Problem 2 — (Misaligned and Constrained Eating Decisions During the University Day](#problem-2)
-- [Problem 3 — (Nombre)](#problem-3)
-- [Problem 4 — (Nombre)](#problem-4)
+- [Problem 1 — Recurring Social Disconnection in Free Time Gaps](#problem-1--recurring-social-disconnection-in-free-time-gaps)
+- [Problem 2 — Misaligned and Constrained Eating Decisions During the University Day](#problem-2--misaligned-and-constrained-eating-decisions-during-the-university-day)
+- [Problem 3 — (Nombre)](#problem-3--nombre)
+- [Problem 4 — (Nombre)](#problem-4--nombre)
 - [Brainstorming](#brainstorming)
-- [Prototypes / Blueprints (Nombre)](#prototypes--blueprints)
+- [Prototypes / Blueprints](#prototypes--blueprints)
 
 ## Selected Problems
 
@@ -21,11 +21,10 @@
 
 University students often have free time gaps between classes that they spend alone, without anyone to share that time with. Sharing this time with others is fundamental, not only for studying, but for mental health, emotional support, and making university life more bearable overall. Over time, repeatedly being alone during these moments leads to feelings of sadness, loneliness, and isolation. Of course, some students genuinely enjoy spending this time alone, but for those who don't, being isolated, often due to shyness or a lack of friends, can turn these gaps into a source of unhappiness, making them dislike being at the university altogether. Students currently have no easy way to find someone to share these moments with, leaving many to face this loneliness on their own, which negatively affects both their wellbeing and their overall university experience.
 
-### Interview Structure/Planning
-
+### Interview Structure / Planning
 
 | # | Question | Purpose |
-|---|----------|---------|
+|---|---|---|
 | 1 | What do you study, what semester are you in, and how was your experience at the university till this day? | Establish context and rapport. |
 | 2 | What does a typical day look like for you at the university between classes and free time? | Identify where in a student's day this problem actually shows up. |
 | 3 | How would you describe yourself socially? Are you someone who easily approaches new people, or do you usually wait for others to approach? | Identify the interviewee's social profile and disposition. |
@@ -41,10 +40,28 @@ University students often have free time gaps between classes that they spend al
 
 ### Interview Evidence
 
+**Interviewee:** _(name)_ · **Method:** semi-structured interview · **Language:** _(language)_
+
+**Profile.** _(program, semester, commute, how many gaps per week, social disposition)_
+
+| # | Question | Response |
+|---|---|---|
+|   |   |   |
+
+**Not covered in this interview:** _(list any questions that were skipped)_
+
+#### Assumption check
+
+| Assumption | Verdict | Evidence |
+|---|---|---|
+| **A1** — _(assumption)_ |   |   |
+| **A2** — _(assumption)_ |   |   |
+| **A3** — _(assumption)_ |   |   |
+
 ### Insights (What / How / Why / Who)
 
 | # | Situation | What? | How? | Why? | Who? |
-|---|-----------|-------|------|------|------|
+|---|---|---|---|---|---|
 | 1 | Looking for company at the start of a gap | Looks around for someone he already knows | Walks with a friend to their next class for ten or fifteen minutes if he finds one, then continues alone | Finding company on short notice is unreliable because most classmates are busy | Student with two or three long gaps a week, mostly spent alone |
 | 2 | Passing time when no one is around | Falls back on his phone, waiting for the bus, or the library | Avoids going home even though he feels alone, because the commute takes too long | His program has a shy and quiet culture, so meeting people is hard and being alone becomes the default | Student who lives far from campus |
 | 3 | Deciding whether to stay on campus or go home | Chooses to stay, even without company | Weighs the long commute against the small chance of finding someone or something to do | Going home just to be alone feels worse than staying alone on campus | Student with a long commute |
@@ -57,7 +74,7 @@ University students often have free time gaps between classes that they spend al
 ### Opportunities (What / Why / How)
 
 | # | What | Why | How |
-|---|------|-----|-----|
+|---|---|---|---|
 | 1 | Offer instant matching based on gap time | Finding company on short notice is unreliable, most days nobody is free to talk | Read the student's class schedule and match with other students who have a free gap at the same time |
 | 2 | Match by shared interests, not just availability | He wants someone who likes the same things, like playing FIFA in the video game room | Let users tag a few interests during setup and use those tags to rank potential matches, not just time overlap |
 | 3 | Suggest a solo activity when no match is found | Even without a match, the gap still needs to feel like something instead of just waiting on his phone | If no match happens after a short wait, show one or two simple things he could do alone nearby, like the library or a walk |
@@ -71,13 +88,13 @@ University students often have free time gaps between classes that they spend al
 
 <img width="1600" alt="journey_map_final" src="https://github.com/user-attachments/assets/767fb8c5-5c76-41e1-97a9-fd481db4147e" />
 
-# Problem 2 — Misaligned and Constrained Eating Decisions During the University Day
+## Problem 2 — Misaligned and Constrained Eating Decisions During the University Day
 
-## Problem Statement
+### Problem Statement
 
 University students have to decide what and where to eat several times a day, under conditions that change from one day to the next and that they have little control over. A day with a morning exam, an afternoon training session, and four hours of class in between makes different demands on the body than an ordinary day, but students almost never adjust what they eat to those demands, mostly because they don't know how and have no practical way of finding out. The decision is further constrained by money: most students are working with a small, fixed amount, and the options around campus are limited, repetitive, and often opaque about both price and content. The result is a decision made hurriedly and by default, usually falling back on the same few places, sometimes ending in a skipped meal altogether. Over time this leaves students eating in a way that works against the very activities their day is built around, with lower energy and concentration when they most need them, and with a persistent sense that they are spending money on food without getting what they need from it.
 
-## Interview Structure / Planning
+### Interview Structure / Planning
 
 | # | Question | Purpose |
 |---|---|---|
@@ -102,7 +119,7 @@ University students have to decide what and where to eat several times a day, un
 
 **Note on sequencing:** questions 1–11 are asked before the concept is described. The app is presented immediately before question 12.
 
-## Interview Evidence
+### Interview Evidence
 
 **Interviewee:** Manuela Galarza · **Method:** semi-structured interview, audio recorded (~5 min) · **Language:** English
 
@@ -111,7 +128,7 @@ University students have to decide what and where to eat several times a day, un
 | # | Question | Response |
 |---|---|---|
 | 4 | What she ate yesterday and how she decided | Bought cheese-filled pasta. She usually brings her own food, but hadn't that day; chose it because it looked good and she wanted to try it. |
-| 5 | What weighs most in the decision | Time first — she often has a short window, so the option must be quick or close enough to eat properly. Then price ("I don't want to spend a lot on lunch"), then quality of the food. |
+| 5 | What weighs most in the decision | Time first — she often has a short window, so the option must be quick or close enough to eat properly. Then price, then quality of the food. |
 | 6 | Last time she couldn't decide | Ended up getting a hamburger: her "safe choice" — always good, always the same flavor, no risk. |
 | 7 | New options vs. rotation | Rotates between the same few places. Says she isn't a foodie and doesn't know many options. Tries somewhere new only when there is social proof: a place everyone is talking about, visible queues, or a direct recommendation. |
 | 8 | Does an exam or training day change what she eats | **Yes, in both directions.** On exam days she often skips lunch or eats something small and sweet — anxiety makes a full meal feel heavy and uncomfortable. On training days she deliberately adds carbohydrates: pasta, a sandwich. |
@@ -124,7 +141,7 @@ University students have to decide what and where to eat several times a day, un
 
 **Not covered in this interview:** questions 10 (calendar use), 11 (existing nutrition apps), 12 (first reaction), and 18 (closing). Semester was not captured. These should be covered in the next interview.
 
-### Assumption check
+#### Assumption check
 
 | Assumption | Verdict | Evidence |
 |---|---|---|
@@ -132,7 +149,7 @@ University students have to decide what and where to eat several times a day, un
 | **A2** — choosing where to eat near campus is a real friction | Confirmed | Time is her first criterion, she rotates among a small set of places, and when undecided she defaults to a fixed safe choice rather than evaluating options. |
 | **A3** — budget is a binding constraint | Confirmed, but modelled wrongly | It binds, but weekly rather than daily. The concept as pitched assumes a fixed daily amount, which does not match how she reasons. |
 
-## Insights (What / How / Why / Who)
+### Insights (What / How / Why / Who)
 
 | # | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|---|
@@ -146,7 +163,7 @@ University students have to decide what and where to eat several times a day, un
 | 8 | Reacting to the concept | Willing to grant calendar access, but with reservations | Would connect it despite discomfort about the app knowing her full schedule | Privacy concern about the breadth of data, not about the feature itself | Privacy-aware student user |
 | 9 | Reviewing the concept | Identified dietary preferences as a missing feature | Raised it unprompted, referencing other apps that already offer it | Expects filters for vegan, vegetarian and similar as a baseline, not a bonus | Any user with a dietary restriction or preference |
 
-## Opportunities (What / Why / How)
+### Opportunities (What / Why / How)
 
 | # | What | Why | How |
 |---|---|---|---|
@@ -172,9 +189,27 @@ University students have to decide what and where to eat several times a day, un
 
 ### Problem Statement
 
-### Interview Structure/Planning
+### Interview Structure / Planning
+
+| # | Question | Purpose |
+|---|---|---|
+|   |   |   |
 
 ### Interview Evidence
+
+**Interviewee:** · **Method:** · **Language:** 
+
+**Profile.** 
+
+| # | Question | Response |
+|---|---|---|
+|   |   |   |
+
+#### Assumption check
+
+| Assumption | Verdict | Evidence |
+|---|---|---|
+|   |   |   |
 
 ### Insights (What / How / Why / Who)
 
@@ -194,11 +229,25 @@ University students have to decide what and where to eat several times a day, un
 
 ### Problem Statement
 
-### Interview Evidence
-
-#### Interview Structure (Questions + Purpose)
+### Interview Structure / Planning
 
 | # | Question | Purpose |
+|---|---|---|
+|   |   |   |
+
+### Interview Evidence
+
+**Interviewee:** · **Method:** · **Language:** 
+
+**Profile.** 
+
+| # | Question | Response |
+|---|---|---|
+|   |   |   |
+
+#### Assumption check
+
+| Assumption | Verdict | Evidence |
 |---|---|---|
 |   |   |   |
 
@@ -214,9 +263,11 @@ University students have to decide what and where to eat several times a day, un
 |---|---|---|---|
 |   |   |   |   |
 
+### Journey Map
+
 ## Brainstorming
 
-## Prototypes / Blueprints (Nombre)
+## Prototypes / Blueprints
 
 ### Prototype Images
 
@@ -224,26 +275,4 @@ University students have to decide what and where to eat several times a day, un
 
 #### Scenario A — 
 
-| Step | User action | Screen | System response | Why this helps |
-|---|---|---|---|---|
-|   |   |   |   |   |
-
-#### Scenario B — 
-
-| Step | User action | Screen | System response | Why this helps |
-|---|---|---|---|---|
-|   |   |   |   |   |
-
-#### Scenario C — 
-
-| Step | User action | Screen | System response | Why this helps |
-|---|---|---|---|---|
-|   |   |   |   |   |
-
-#### Scenario D — 
-
-| Step | User action | Screen | System response |
-|---|---|---|---|
-|   |   |   |   |
-
-### Prototype Video
+| Step | User action | Screen | System response | Why
