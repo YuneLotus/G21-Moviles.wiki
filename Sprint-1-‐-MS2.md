@@ -88,6 +88,84 @@ University students often have free time gaps between classes that they spend al
 
 <img width="1600" alt="journey_map_final" src="https://github.com/user-attachments/assets/109a61ad-3189-4c8a-b3da-cd6b349bbcca" />
 
+
+## Interview 2 — Emilia
+
+### Interview Structure / Planning
+
+| # | Question | Purpose |
+|---|---|---|
+| 1 | What do you study, what semester are you in, and how would you describe your university experience so far? | Establish context, build rapport, and understand how the interviewee's university experience has evolved. |
+| 2 | Can you walk me through a typical day at university, including your classes, labs, and free time between them? | Identify where free-time gaps appear and how the academic schedule contributes to the problem. |
+| 3 | What do you usually do during long gaps between classes? | Understand the interviewee's current behavior during unstructured time on campus. |
+| 4 | Can you tell me about the last time you had a long gap and spent it alone? | Obtain a concrete situation showing how the problem occurs in real life. |
+| 5 | How has your social experience at university changed since your first semesters? | Understand how social relationships and sense of belonging change throughout university. |
+| 6 | How would you describe your relationship with the people in your program? | Explore whether knowing classmates translates into having people the interviewee feels comfortable spending free time with. |
+| 7 | When you have a gap and would like company, what do you normally do? | Identify the current process used to find company and its limitations. |
+| 8 | What normally happens when the people you contact are not available? | Understand when and why the interviewee stops searching and decides to spend the gap alone. |
+| 9 | Can you remember a specific time when you wanted company but could not find anyone? | Validate the problem through firsthand experience and understand its emotional impact. |
+| 10 | How do your labs and class schedule affect your ability to meet your friends during free time? | Determine whether schedule mismatch is an important cause of the problem. |
+| 11 | Has there been a time when you unexpectedly found someone to spend a gap with? What made that situation different? | Identify what already works when students successfully connect. |
+| 12 | What would make you feel more comfortable spending a gap with someone you are not already close to? | Understand trust, familiarity, and social barriers when interacting with acquaintances or new people. |
+| 13 | How does the length of the gap or your mood affect whether you want to be alone or with someone? | Understand when being alone becomes a problem and when it is actually preferred. |
+| 14 | If you could change something about how you experience your free time at university, what would you change? | Identify the interviewee's underlying needs without directly proposing a solution. |
+
+### Interview Evidence
+
+**Interviewee:** Emilia · **Method:** Semi-structured interview · **Language:** English
+
+**Profile.** Emilia is a fifth-semester Biology student whose schedule includes long and irregular free-time gaps because of laboratory sessions. She entered university with her boyfriend at the time and initially spent much of her free time with him. After their relationship ended, she realized that she had not developed a strong social circle of her own. She has since become comfortable doing many activities alone, but she still prefers having the option of finding company during longer gaps.
+
+| # | Question | Response |
+|---|---|---|
+| 1 | What do you study, what semester are you in, and how would you describe your university experience so far? | Emilia studies Biology and is in fifth semester. Her university experience has changed significantly. She described herself as much more independent now, sometimes "too independent," because she spends a lot of time alone. |
+| 2 | Can you walk me through a typical day at university, including your classes, labs, and free time between them? | Biology labs create irregular schedules. She may have a morning class, two or three free hours, and then a long afternoon lab. |
+| 3 | What do you usually do during long gaps between classes? | She usually finds somewhere to sit, studies, eats, watches something, or spends time on her phone until the next class. |
+| 4 | Can you tell me about the last time you had a long gap and spent it alone? | She recently had almost three hours between a class ending around 11:00 and a lab beginning at 2:00. She bought lunch alone and later went to the library. |
+| 5 | How has your social experience at university changed since your first semesters? | She entered university with her boyfriend and usually spent her free time with him. After they broke up, she realized she had not built a strong social group of her own. She also feels that by fifth semester many people already have established groups. |
+| 6 | How would you describe your relationship with the people in your program? | She gets along with her classmates and talks to people during classes and labs, but she does not feel strongly connected to most of them outside academic settings. |
+| 7 | When you have a gap and would like company, what do you normally do? | She normally messages one or two people she already feels close to. She does not usually contact classmates she barely knows. |
+| 8 | What normally happens when the people you contact are not available? | She stops searching and does something alone. She does not want to message many people because it feels uncomfortable and makes her feel as if she is desperately searching for company. |
+| 9 | Can you remember a specific time when you wanted company but could not find anyone? | Last semester she had an almost four-hour gap before a lab. One friend was in class and another was not on campus, so she ate alone and stayed in the library. She became lonely as the gap continued. |
+| 10 | How do your labs and class schedule affect your ability to meet your friends during free time? | Her friends may be free while she is in a lab, or in class while she is free. She believes availability mismatch is a major part of the problem. |
+| 11 | Has there been a time when you unexpectedly found someone to spend a gap with? | Yes. She once saw a friend sitting outside a building after finishing class early. Because she could see that her friend was available, she approached her and they got coffee together. |
+| 12 | What would make you feel more comfortable spending a gap with someone you are not already close to? | She would feel more comfortable knowing that the other person also wanted company and having context such as their university affiliation, program, shared classes, or mutual friends. |
+| 13 | How does the length of the gap or your mood affect whether you want to be alone or with someone? | She sometimes genuinely prefers being alone, particularly if she is tired or the gap is short. Longer gaps of several hours are more likely to make her want company. |
+| 14 | If you could change something about how you experience your free time at university, what would you change? | She would like an easier way to know who is available. Her ideal gap could involve studying, eating, getting coffee, or simply talking with someone. The important part is having the option. |
+
+**Not covered in this interview:** exact commute time, exact number of free-time gaps per week, and frequency of participation in university extracurricular activities.
+
+### Insights (What / How / Why / Who)
+
+| # | Situation | What? | How? | Why? | Who? |
+|---|---|---|---|---|---|
+| 1 | Having a long gap before a Biology lab | Has two to four hours of free time between academic activities | Gets food, finds somewhere to sit, studies, watches something, or goes to the library while waiting | Biology labs create long and irregular gaps that are difficult to avoid | Fifth-semester Biology student with a rigid laboratory schedule |
+| 2 | Adjusting to spending more time alone | Has learned to eat, study, and wait alone at university | Gradually adapted after no longer having the person she previously spent most of her free time with | She entered university with her boyfriend and did not initially build a strong social group of her own | Student whose main university social support changed over time |
+| 3 | Knowing classmates without feeling socially connected | Interacts with Biology classmates but rarely spends free time with them | Keeps most interactions within classes and laboratories instead of turning them into friendships outside class | Many students already have established groups, and she does not feel naturally connected to everyone in her program | Later-semester student who knows peers but lacks a strong sense of belonging |
+| 4 | Looking for company during a gap | Messages one or two close friends to see whether they are available | Checks availability individually and stops if those people are unavailable | Messaging many people feels awkward and makes her feel like she is desperately looking for company | Student who wants company but dislikes repeatedly initiating social contact |
+| 5 | Spending a long gap alone after friends are unavailable | Gives up searching and spends several hours alone | Eats alone, goes to the library, studies, watches something, or stays on her phone | Her friends' schedules do not overlap with hers, and loneliness increases as the gap becomes longer | Student with friends whose schedules frequently do not match her own |
+| 6 | Dealing with schedule mismatch | Has people she could spend time with but does not know who is free at the same moment | Relies on asking people individually because their availability is not visible | Biology labs and different class schedules create incompatible availability windows | Student with an irregular and inflexible academic schedule |
+| 7 | Unexpectedly finding an available friend | Meets a friend she did not know was free and spends the gap with her | Sees the friend sitting outside a university building and spontaneously approaches her; they get coffee | Seeing that the friend is available removes the uncertainty and effort involved in asking | Student who socializes easily when another person's availability is visible |
+| 8 | Choosing between solitude and company | Sometimes wants company and sometimes prefers being alone | Considers her mood, tiredness, gap duration, and how much time she has already spent alone that day | The actual need is having a choice; solitude becomes a problem only when she wants company and cannot find it | Independent student whose social needs change depending on context |
+
+### Opportunities (What / Why / How)
+
+| # | What | Why | How |
+|---|---|---|---|
+| 1 | Make overlapping free time visible | Emilia may already know someone who is free, but both people can assume the other is busy | Compare students' schedules and show friends whose free-time gaps overlap |
+| 2 | Show who is currently available without requiring individual messages | Messaging several people is uncomfortable, so Emilia often stops searching after asking only one or two friends | Provide a simple availability view showing which friends are currently free |
+| 3 | Let students indicate whether they want company | Emilia sometimes actively prefers being alone, so every gap should not automatically become a social match | Allow users to select states such as "open to company," "studying," or "alone time" |
+| 4 | Include acquaintances, not only close friends | Emilia knows classmates she could potentially spend time with but does not feel comfortable contacting them directly | Show available students with an existing connection, such as shared classes, same program, or mutual friends |
+| 5 | Show shared context before connecting people | Emilia would not feel comfortable meeting a completely random person | Display information such as program, semester, shared classes, interests, or mutual friends before an interaction |
+| 6 | Reduce the pressure of taking the first step | Initiating several conversations feels awkward and discourages Emilia from continuing to search | Use mutual availability signals or low-pressure invitations where both users indicate interest before a conversation begins |
+| 7 | Adapt suggestions to gap duration and mood | A short gap alone may be relaxing, while a three- or four-hour gap can become boring and lonely | Use gap length and the user's current preference to suggest options such as coffee, lunch, studying, or alone time |
+| 8 | Let users choose what they want to do with someone | Emilia may want to eat, study, get coffee, or simply talk | Let users select a simple activity or intention when indicating that they are available |
+| 9 | Suggest solo activities when company is not wanted or available | Emilia has learned to enjoy some time alone, and solitude should not automatically be treated as a failed outcome | Offer optional individual activities such as studying, walking, eating, or relaxing based on the available time |
+| 10 | Help later-semester students form low-pressure connections | Emilia feels that joining already established social groups is harder in fifth semester | Surface students who are simultaneously free, share some context, and have explicitly indicated that they are open to company |
+
+### Journey Map
+<img width="1600" height="1130" alt="JourneyMap2" src="https://github.com/user-attachments/assets/3c7d4945-eac4-4dc8-a0e6-c30388236ea2" />
+
 ## Problem 2 — Misaligned and Constrained Eating Decisions During the University Day
 
 ### Problem Statement
