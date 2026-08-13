@@ -55,23 +55,93 @@ University students often have free time gaps between classes that they spend al
 
 ### Journey Map
 
-## Problem 2 — (Nombre)
+# Problem 2 — Misaligned and Constrained Eating Decisions During the University Day
 
-### Problem Statement
+## Problem Statement
 
-### Interview Evidence
+University students have to decide what and where to eat several times a day, under conditions that change from one day to the next and that they have little control over. A day with a morning exam, an afternoon training session, and four hours of class in between makes different demands on the body than an ordinary day, but students almost never adjust what they eat to those demands, mostly because they don't know how and have no practical way of finding out. The decision is further constrained by money: most students are working with a small, fixed amount, and the options around campus are limited, repetitive, and often opaque about both price and content. The result is a decision made hurriedly and by default, usually falling back on the same few places, sometimes ending in a skipped meal altogether. Over time this leaves students eating in a way that works against the very activities their day is built around, with lower energy and concentration when they most need them, and with a persistent sense that they are spending money on food without getting what they need from it.
 
-### Insights (What / How / Why / Who)
+## Interview Structure / Planning
+
+| # | Question | Purpose |
+|---|---|---|
+| 1 | What's your name and what semester are you in? | Establish context and rapport. |
+| 2 | How many days a week are you on campus, and how long is a typical day for you? | Determine how much of the student's eating actually happens at the university. |
+| 3 | Do you play a sport or train regularly? How often? | Identify whether the student has physical demands that could make nutrition timing relevant. |
+| 4 | Walk me through what you ate on campus yesterday, and how you decided on each thing. | Capture the real decision process through a concrete recent case rather than a generalization. |
+| 5 | What weighs most when you're deciding where to eat at university — price, distance, time, taste, something else? | Rank the criteria that actually drive the decision. |
+| 6 | Tell me about the last time you were on campus and couldn't figure out what to eat. What did you end up doing? | Validate the problem with a firsthand instance of the friction and its outcome. |
+| 7 | Do you find it hard to find new options, or do you rotate between the same few places? | Measure how repetitive the current option set is and whether that bothers the student. |
+| 8 | On a day with an exam, a match, or a heavy training session — does what you eat change? On purpose, or does it just happen? | Test the central assumption: that daily activities should change what a student eats, and currently don't. |
+| 9 | How do you decide how much you're willing to spend on food in a day? Is there a number in your head? | Determine whether budget is a binding constraint and what the real figure is. |
+| 10 | Do you keep a calendar for your week? What goes in it? | Assess whether calendar data exists and is complete enough to drive a recommendation. |
+| 11 | Do you use any app for food, nutrition, or fitness right now? And if you stopped using one, why did you stop? | Identify current solutions and, more importantly, why they were abandoned. |
+| 12 | What's your first reaction to the app? | Capture an unfiltered initial reaction to the concept. |
+| 13 | Which part would you actually use? And which part sounds useless to you? | Separate the features with real value from the ones that only sound appealing. |
+| 14 | Would you connect your calendar to it? What would make you hesitant? | Test willingness to grant the data access the concept depends on, and surface privacy concerns. |
+| 15 | When in a normal week would you open this — and how often? | Establish the usage moment and expected frequency. |
+| 16 | If it told you what to eat and you didn't like the suggestion, what would you do? | Probe how much authority the student would grant the app and how it should handle rejection. |
+| 17 | What's the most likely reason you'd delete it after a week? | Identify the retention risks before they are designed in. |
+| 18 | Is there anything about eating on campus we didn't cover that you think matters? | Surface anything the interview structure failed to anticipate. |
+
+**Note on sequencing:** questions 1–11 are asked before the concept is described. The app is presented immediately before question 12.
+
+## Interview Evidence
+
+**Interviewee:** Manuela Galarza · **Method:** semi-structured interview, audio recorded (~5 min) · **Language:** English
+
+**Profile.** On campus three days a week, 8:00 a.m. to 3:00 p.m. Trains irregularly — climbing, occasional running, dance. Normally brings food from home; buying on campus is the exception rather than the rule.
+
+| # | Question | Response |
+|---|---|---|
+| 4 | What she ate yesterday and how she decided | Bought cheese-filled pasta. She usually brings her own food, but hadn't that day; chose it because it looked good and she wanted to try it. |
+| 5 | What weighs most in the decision | Time first — she often has a short window, so the option must be quick or close enough to eat properly. Then price ("I don't want to spend a lot on lunch"), then quality of the food. |
+| 6 | Last time she couldn't decide | Ended up getting a hamburger: her "safe choice" — always good, always the same flavor, no risk. |
+| 7 | New options vs. rotation | Rotates between the same few places. Says she isn't a foodie and doesn't know many options. Tries somewhere new only when there is social proof: a place everyone is talking about, visible queues, or a direct recommendation. |
+| 8 | Does an exam or training day change what she eats | **Yes, in both directions.** On exam days she often skips lunch or eats something small and sweet — anxiety makes a full meal feel heavy and uncomfortable. On training days she deliberately adds carbohydrates: pasta, a sandwich. |
+| 9 | Budget | Thinks in a **weekly** budget, not a daily one. Overspending one day means spending less the next; she balances across the week and tries to save. |
+| 13 | Which part she would use / which is useless | Would use the calendar-driven suggestions and the "where to eat nearby" part, specifically because she is short on time. Also interested in the photo-based calorie estimate — she sometimes tracks calories and an app would make that easier. Did not identify any part as useless. |
+| 14 | Connecting her calendar | Would connect it, but hesitant about privacy — unsure about an app knowing everything she has going on. Would proceed despite the hesitation. |
+| 15 | When and how often she would open it | Around meal times, when deciding lunch. Estimates two to three times a week. |
+| 16 | If she disliked a suggestion | Would ignore it and choose something else. |
+| 17 | Most likely reason to delete it | Not using it enough, or finding that it doesn't work well. Unprompted, she added a gap in the concept: **no dietary preferences** — vegan, vegetarian, or similar filters that other apps already offer. |
+
+**Not covered in this interview:** questions 10 (calendar use), 11 (existing nutrition apps), 12 (first reaction), and 18 (closing). Semester was not captured. These should be covered in the next interview.
+
+### Assumption check
+
+| Assumption | Verdict | Evidence |
+|---|---|---|
+| **A1** — daily activities change what a student should eat | Confirmed, but already self-managed | She adjusts on her own without any tool: carbohydrates before training, little or nothing before an exam. The connection is intuitive to her, so the app's value is not in teaching it. |
+| **A2** — choosing where to eat near campus is a real friction | Confirmed | Time is her first criterion, she rotates among a small set of places, and when undecided she defaults to a fixed safe choice rather than evaluating options. |
+| **A3** — budget is a binding constraint | Confirmed, but modelled wrongly | It binds, but weekly rather than daily. The concept as pitched assumes a fixed daily amount, which does not match how she reasons. |
+
+## Insights (What / How / Why / Who)
 
 | # | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|---|
-|   |   |   |   |   |   |
+| 1 | Deciding lunch between classes | Time is the first filter, above price and taste | Chooses whatever is fast or close enough to eat properly within the gap | Short windows between classes; wants to eat without rushing | Student on campus 8:00–15:00, three days a week |
+| 2 | Unable to decide what to eat | Falls back on a fixed "safe choice" (hamburger) | Defaults to a known item rather than evaluating options | Predictable quality eliminates the risk of a bad meal when there is no time or energy to choose | Student under time pressure and decision fatigue |
+| 3 | Looking for somewhere to eat | Rotates among a small set of known places | Only breaks the rotation when there is social proof — buzz, visible crowds, a personal recommendation | Doesn't identify as a foodie and doesn't know what else is available; social proof lowers the perceived risk of trying something new | Student with low food-exploration confidence |
+| 4 | Managing food spending | Reasons about a weekly budget, not a daily one | Compensates across days: overspending on one day means spending less on the next | A weekly amount is what she actually receives and controls | Student on a fixed allowance |
+| 5 | Day with an exam | Appetite drops; skips lunch or eats something small and sweet | Avoids full meals that feel heavy | Exam anxiety makes eating uncomfortable, and feeling heavy interferes with performance | Student on an assessment day |
+| 6 | Day with training | Deliberately increases carbohydrates | Chooses pasta or a sandwich instead of the usual option | Already associates carbohydrates with training energy, without any tool telling her to | Student who trains, even irregularly |
+| 7 | Default eating pattern | Brings food from home most days | Buying on campus is the exception, triggered by not having prepared food | Cost and control over what she eats | Student who prepares food in advance |
+| 8 | Reacting to the concept | Willing to grant calendar access, but with reservations | Would connect it despite discomfort about the app knowing her full schedule | Privacy concern about the breadth of data, not about the feature itself | Privacy-aware student user |
+| 9 | Reviewing the concept | Identified dietary preferences as a missing feature | Raised it unprompted, referencing other apps that already offer it | Expects filters for vegan, vegetarian and similar as a baseline, not a bonus | Any user with a dietary restriction or preference |
 
-### Opportunities (What / Why / How)
+## Opportunities (What / Why / How)
 
 | # | What | Why | How |
 |---|---|---|---|
-|   |   |   |   |
+| 1 | Filter suggestions by available time, not just budget | Time was named as the first criterion, ahead of price and taste | Read the gap between calendar events and rank options by walking distance plus expected service time, discarding anything that doesn't fit the window |
+| 2 | Model the budget weekly rather than daily | She reasons in weekly terms and compensates across days; a fixed daily cap would not match her behavior | Let the user set a weekly amount; carry surplus and deficit forward and show the remaining balance for the rest of the week |
+| 3 | Adapt to reduced appetite on exam days | On high-stress days a normal recommendation would be rejected outright, and the app would lose credibility | Detect assessment events and offer small, light, easy-to-eat options presented as alternatives — without insisting on a meal or flagging a skipped one |
+| 4 | Use social proof to break the rotation | She only tries new places when others validate them; novelty alone is not persuasive | Surface popularity signals and peer activity alongside each suggestion, rather than presenting unknown places on the app's authority |
+| 5 | Add dietary preference filters | Raised unprompted as a gap, and treated as table stakes because competing apps already have it | Capture restrictions during onboarding (vegan, vegetarian, allergies, dislikes) and apply them as hard constraints on every suggestion |
+| 6 | Minimize the calendar permission | Privacy was the only hesitation about the core mechanic; reducing the data requested removes the main adoption barrier | Request event times and a coarse type only, not titles or descriptions; process locally where possible and state plainly what is read |
+| 7 | Support food brought from home | Her default behavior is bringing food, so an app that only recommends purchases is irrelevant most days | Allow logging what she brought and build the rest of the day's plan around it, reserving purchase suggestions for the days she has nothing |
+| 8 | Treat photo-based estimation as an independent entry point | She showed interest in it separately from the planning feature, and it is usable without a calendar or budget set up | Ship it as a standalone tool that works from first launch, so the app has value before the user commits to the full setup |
 
 ### Journey Map
 
