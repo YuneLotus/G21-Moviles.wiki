@@ -44,14 +44,28 @@ University students often have free time gaps between classes that they spend al
 ### Insights (What / How / Why / Who)
 
 | # | Situation | What? | How? | Why? | Who? |
-|---|---|---|---|---|---|
-|   |   |   |   |   |   |
+|---|-----------|-------|------|------|------|
+| 1 | Looking for company at the start of a gap | Looks around for someone he already knows | Walks with a friend to their next class for ten or fifteen minutes if he finds one, then continues alone | Finding company on short notice is unreliable because most classmates are busy | Student with two or three long gaps a week, mostly spent alone |
+| 2 | Passing time when no one is around | Falls back on his phone, waiting for the bus, or the library | Avoids going home even though he feels alone, because the commute takes too long | His program has a shy and quiet culture, so meeting people is hard and being alone becomes the default | Student who lives far from campus |
+| 3 | Deciding whether to stay on campus or go home | Chooses to stay, even without company | Weighs the long commute against the small chance of finding someone or something to do | Going home just to be alone feels worse than staying alone on campus | Student with a long commute |
+| 4 | Coping with loneliness near the end of a gap | Calls friends studying abroad to pass the time | Takes advantage of the time difference, since his friends abroad are usually free | It distracts him from feeling lonely, but does not fix it, it just delays the feeling | Student with international friends |
+| 5 | Approaching someone new | Hesitates before starting a conversation with strangers | Worries about whether the other person would enjoy talking to him, instead of just approaching them | Self doubt about being good company matters more to him than any outside barrier | Student who prefers indirect ways of meeting people |
+| 6 | Wanting a specific activity during gaps | Thinks about the video game room as his ideal way to spend free time | Imagines finding someone who likes the same games to play with | Doing something shared feels better to him than just passing time doing nothing | Student who enjoys video games |
+| 7 | Meeting someone through a mutual connection | Made a new friend after an older student introduced them | Let someone else make the first move and open the door | Meeting through a shared connection feels easier and safer than approaching someone alone | Student who prefers being introduced over approaching strangers |
+| 8 | Considering a tool that helps him meet people | Says he would use something that helps him meet new people without taking the first step himself | Sees it as something that could help his confidence | Taking the first step is the hardest part for him, so removing that step feels valuable | Student who struggles to start social contact but is open to help |
 
 ### Opportunities (What / Why / How)
 
 | # | What | Why | How |
-|---|---|---|---|
-|   |   |   |   |
+|---|------|-----|-----|
+| 1 | Offer instant matching based on gap time | Finding company on short notice is unreliable, most days nobody is free to talk | Read the student's class schedule and match with other students who have a free gap at the same time |
+| 2 | Match by shared interests, not just availability | He wants someone who likes the same things, like playing FIFA in the video game room | Let users tag a few interests during setup and use those tags to rank potential matches, not just time overlap |
+| 3 | Suggest a solo activity when no match is found | Even without a match, the gap still needs to feel like something instead of just waiting on his phone | If no match happens after a short wait, show one or two simple things he could do alone nearby, like the library or a walk |
+| 4 | Reduce the pressure of taking the first step | He said he would use something that helps him meet people without having to approach them himself, and that it would help his confidence | Once two users match, let the app send the first message automatically, so neither person has to start the conversation |
+| 5 | Show shared context before a full introduction | He prefers meeting people in an indirect way, through common ground, rather than approaching a stranger directly | Display things like same major, same semester, or mutual friends before showing a full profile, so the first contact feels lower risk |
+| 6 | Send a short message to start the day | Right now the day starts with no plan for the gaps, just uncertainty | Send a short morning message showing which gaps today could have a match, so he starts with a plan instead of guessing |
+| 7 | Send a kind message when a gap ends without a match | After a gap alone he feels frustrated or tired, and does not need a tool that ignores that or makes him feel worse | Send a short, caring message at the end of the gap that recognizes he was alone and reminds him he can try again next time |
+| 8 | Let him choose between waiting for a match or going solo | In the middle of a gap he is often still alone and just defaults to his phone, without really deciding anything | Give him a simple choice in the middle of the gap, keep looking for a match or get a solo activity suggestion instead |
 
 ### Journey Map
 
