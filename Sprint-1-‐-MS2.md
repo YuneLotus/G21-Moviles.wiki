@@ -69,7 +69,7 @@ University students often have free time gaps between classes that they spend al
 
 ### Journey Map
 
-<img alt="journey_map_final" src="https://github.com/user-attachments/assets/767fb8c5-5c76-41e1-97a9-fd481db4147e" />
+<img width="1600" alt="journey_map_final" src="https://github.com/user-attachments/assets/767fb8c5-5c76-41e1-97a9-fd481db4147e" />
 
 # Problem 2 — Misaligned and Constrained Eating Decisions During the University Day
 
