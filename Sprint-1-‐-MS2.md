@@ -2,7 +2,7 @@
 
 - [Selected Problems](#selected-problems)
 - [Problem 1 — (Recurring Social Disconnection in Free Time Gaps)](#problem-1)
-- [Problem 2 — (Nombre)](#problem-2)
+- [Problem 2 — (Misaligned and Constrained Eating Decisions During the University Day](#problem-2)
 - [Problem 3 — (Nombre)](#problem-3)
 - [Problem 4 — (Nombre)](#problem-4)
 - [Brainstorming](#brainstorming)
@@ -11,7 +11,7 @@
 ## Selected Problems
 
 1. Recurring Social Disconnection in Free Time Gaps
-2. 
+2. Misaligned and Constrained Eating Decisions During the University Day
 3. 
 4. 
 
