@@ -40,6 +40,9 @@ University students often have free time gaps between classes that they spend al
 
 ### Interview Evidence
 
+Audio of Jose's Interview: 
+[JoelInterview.mp3](https://github.com/user-attachments/files/31090224/JoelInterview.mp3)
+
 ### Insights (What / How / Why / Who)
 
 | # | Situation | What? | How? | Why? | Who? |
