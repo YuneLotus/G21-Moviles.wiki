@@ -274,14 +274,23 @@ Students frequently struggle to manage mental health challenges like anxiety and
 
 ### Interview Structure / Planning
 
-| # | Question | Purpose |
-|---|---|---|
-|   |   |   |
 
+|# | Question | Purpose |
+|-- | -- | --|
+| 1 | When you feel overwhelmed, stressed, or anxious during the semester, what is your go-to way to cope with it? | To identify students' current coping mechanisms and see if they actively use digital tools or rely on ad-hoc methods.|
+| 2 | Have you ever tried searching for mental health resources or counseling services at the university? How was that experience? | To uncover friction points, logistical barriers, and frustrations related to finding institutional help and information.|
+| 3 | What wellness, mindfulness, or mental health apps have you downloaded in the past? Do you still use them? | To discover past adoption behaviors and understand the drop-off rate for existing market solutions.|
+| 4 | If you stopped using those apps, why did it happen? (e.g., did they feel too boring, like a chore, or too complicated?) | To validate whether existing resources suffer from the "static information repository" or "boring utility" problem.|
+| 5 | What keeps you coming back to an app or digital tool every single day? Can you give an example of an app you actually enjoy using daily? | To pinpoint what constitutes "fun, easy, and engaging" design from the student's perspective to inform the habit-forming aspect of the idea.|
+| 6 | If a wellness app included quick daily self-care exercises, how important would it be for it to also serve as a direct bridge to professional care services? | To test the core value proposition of combining daily engagement tools with clinical navigation.|
+| 7 |	How do you usually figure out when or how to transition from trying to handle stress on your own to seeking actual professional help?	| To understand the decision-making process and tipping points students experience before pursuing clinical care. |
+| 8 | If an app offered gamified features (like streaks, rewards, or interactive micro-challenges) for daily self-care, would that motivate you to stay consistent? | To explore whether gamification effectively combats the tendency to abandon wellness tools. |
+| 9 | What are the biggest privacy or trust concerns you would have when using a mobile app to log your mental state or look for campus help? | To uncover potential adoption blockers related to data privacy, stigma, and institutional confidentiality. |
+| 10 | If you could design the ultimate low-effort, engaging mental health feature for a 5-minute study break, what would it look like? | To gather creative, user-driven design ideas for the daily habit-forming tools.
 
 ### Interview Evidence
 
-**Interviewee:** · **Method:** · **Language:** 
+**Interviewee:** Sara Gabriela Mendez· **Method:** semi-structured interview, audio recorded · **Language:** English
 
 **Profile.** 
 
