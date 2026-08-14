@@ -40,24 +40,6 @@ University students often have free time gaps between classes that they spend al
 
 ### Interview Evidence
 
-**Interviewee:** _(name)_ · **Method:** semi-structured interview · **Language:** _(language)_
-
-**Profile.** _(program, semester, commute, how many gaps per week, social disposition)_
-
-| # | Question | Response |
-|---|---|---|
-|   |   |   |
-
-**Not covered in this interview:** _(list any questions that were skipped)_
-
-#### Assumption check
-
-| Assumption | Verdict | Evidence |
-|---|---|---|
-| **A1** — _(assumption)_ |   |   |
-| **A2** — _(assumption)_ |   |   |
-| **A3** — _(assumption)_ |   |   |
-
 ### Insights (What / How / Why / Who)
 
 | # | Situation | What? | How? | Why? | Who? |
@@ -167,10 +149,8 @@ Audio of Emilia's Interview:
 | 10 | Help later-semester students form low-pressure connections | Emilia feels that joining already established social groups is harder in fifth semester | Surface students who are simultaneously free, share some context, and have explicitly indicated that they are open to company |
 
 ### Journey Map
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/f51256b2-2bed-4b3c-b7a9-37cf7fed62dd" width="1000">
-</p>
 
+<img width="1000" alt="journey_map_final2" src="https://github.com/user-attachments/assets/f51256b2-2bed-4b3c-b7a9-37cf7fed62dd" />
 
 ## Problem 2 — Misaligned and Constrained Eating Decisions During the University Day
 
@@ -260,14 +240,6 @@ University students have to decide what and where to eat several times a day, un
 | 7 | Support food brought from home | Her default behavior is bringing food, so an app that only recommends purchases is irrelevant most days | Allow logging what she brought and build the rest of the day's plan around it, reserving purchase suggestions for the days she has nothing |
 | 8 | Treat photo-based estimation as an independent entry point | She showed interest in it separately from the planning feature, and it is usable without a calendar or budget set up | Ship it as a standalone tool that works from first launch, so the app has value before the user commits to the full setup |
 
-### Journey Map
-
-| Stage of Journey |   |   |   |   |   |
-|---|---|---|---|---|---|
-| **Activities** |   |   |   |   |   |
-| **Feelings and Needs** |   |   |   |   |   |
-| **Pain Points** |   |   |   |   |   |
-| **Opportunities** |   |   |   |   |   |
 
 ## Problem 3 — Mental Health Access and Daily Engagement Problem
 
@@ -383,9 +355,17 @@ Last semester Systems engineering student that has been trough many rough semest
 |---|---|---|---|
 |   |   |   |   |
 
-### Journey Map
 
-## Brainstorming
+
+## **Brainstorming**
+
+<img alt="BRAINSTORM" src="https://github.com/user-attachments/assets/4d2a9421-10d7-44dd-8f9d-ca5df5289495" />
+
+During our brainstorming process, we came up with different ideas to help students use their free time between classes in a better way. The main goal was to make it easier to find people, activities, and plans that match their interests and available time. After generating the ideas, we organized them into four groups to compare how realistic, attractive, and difficult they could be.
+
+For The Rational Choice, we selected the ideas that seem easier to implement with the time and resources we have. These include adding friends, saving favorite activities, finding clubs or activities at the university, controlling what information students share, and keeping the matching system flexible. If there is no good match available, the app could suggest individual activities instead. We also considered showing Decanatura activities inside the app, as long as this does not require a complex connection with their system.
+
+For The Most Likely to Delight, we chose the ideas that could make the app more engaging. These include the Open Table feature, matching students by shared interests and free time, suggesting activities based on the time available, giving conversation starters, and creating short and simple plans like meeting for 20 minutes or walking to the next class together. The app could also show open plans that other students can join instead of only making one-to-one matches.
 
 ## Prototypes / Blueprints
 
