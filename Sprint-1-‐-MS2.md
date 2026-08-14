@@ -133,7 +133,6 @@ University students often have free time gaps between classes that they spend al
 | 13 | How does the length of the gap or your mood affect whether you want to be alone or with someone? | She sometimes genuinely prefers being alone, particularly if she is tired or the gap is short. Longer gaps of several hours are more likely to make her want company. |
 | 14 | If you could change something about how you experience your free time at university, what would you change? | She would like an easier way to know who is available. Her ideal gap could involve studying, eating, getting coffee, or simply talking with someone. The important part is having the option. |
 
-**Not covered in this interview:** exact commute time, exact number of free-time gaps per week, and frequency of participation in university extracurricular activities.
 
 Audio of Emilia's Interview: 
 [Interview-Emilia-and-Sofia-Morato.mp3](https://github.com/user-attachments/files/31089015/Interview-Emilia-and-Sofia-Morato.mp3)
