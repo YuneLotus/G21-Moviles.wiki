@@ -280,43 +280,67 @@ Students frequently struggle to manage mental health challenges like anxiety and
 | 1 | When you feel overwhelmed, stressed, or anxious during the semester, what is your go-to way to cope with it? | To identify students' current coping mechanisms and see if they actively use digital tools or rely on ad-hoc methods.|
 | 2 | Have you ever tried searching for mental health resources or counseling services at the university? How was that experience? | To uncover friction points, logistical barriers, and frustrations related to finding institutional help and information.|
 | 3 | What wellness, mindfulness, or mental health apps have you downloaded in the past? Do you still use them? | To discover past adoption behaviors and understand the drop-off rate for existing market solutions.|
-| 4 | If you stopped using those apps, why did it happen? (e.g., did they feel too boring, like a chore, or too complicated?) | To validate whether existing resources suffer from the "static information repository" or "boring utility" problem.|
-| 5 | What keeps you coming back to an app or digital tool every single day? Can you give an example of an app you actually enjoy using daily? | To pinpoint what constitutes "fun, easy, and engaging" design from the student's perspective to inform the habit-forming aspect of the idea.|
-| 6 | If a wellness app included quick daily self-care exercises, how important would it be for it to also serve as a direct bridge to professional care services? | To test the core value proposition of combining daily engagement tools with clinical navigation.|
-| 7 |	How do you usually figure out when or how to transition from trying to handle stress on your own to seeking actual professional help?	| To understand the decision-making process and tipping points students experience before pursuing clinical care. |
-| 8 | If an app offered gamified features (like streaks, rewards, or interactive micro-challenges) for daily self-care, would that motivate you to stay consistent? | To explore whether gamification effectively combats the tendency to abandon wellness tools. |
-| 9 | What are the biggest privacy or trust concerns you would have when using a mobile app to log your mental state or look for campus help? | To uncover potential adoption blockers related to data privacy, stigma, and institutional confidentiality. |
-| 10 | If you could design the ultimate low-effort, engaging mental health feature for a 5-minute study break, what would it look like? | To gather creative, user-driven design ideas for the daily habit-forming tools.
+| 4 | What keeps you coming back to an app or digital tool every single day? Can you give an example of an app you actually enjoy using daily? | To pinpoint what constitutes "fun, easy, and engaging" design from the student's perspective to inform the habit-forming aspect of the idea.|
+| 5 | If a wellness app included quick daily self-care exercises, how important would it be for it to also serve as a direct bridge to professional care services? | To test the core value proposition of combining daily engagement tools with clinical navigation.|
+| 6 |	How do you usually figure out when or how to transition from trying to handle stress on your own to seeking actual professional help?	| To understand the decision-making process and tipping points students experience before pursuing clinical care. |
+| 7 | If an app offered gamified features (like streaks, rewards, or interactive micro-challenges) for daily self-care, would that motivate you to stay consistent? | To explore whether gamification effectively combats the tendency to abandon wellness tools. |
+| 8 | What are the biggest privacy or trust concerns you would have when using a mobile app to log your mental state or look for campus help? | To uncover potential adoption blockers related to data privacy, stigma, and institutional confidentiality. |
+| 9 | If you could design the ultimate low-effort, engaging mental health feature for a 5-minute study break, what would it look like? | To gather creative, user-driven design ideas for the daily habit-forming tools.
 
 ### Interview Evidence
 
-**Interviewee:** Sara Gabriela Mendez· **Method:** semi-structured interview, audio recorded · **Language:** English
+**Interviewee:** Juan David· **Method:** semi-structured interview, audio recorded · **Language:** English
 
 **Profile.** 
+Last semester Systems engineering student that has been trough many rough semesters and has adapted quickly to become greatly respected among his peers.
 
 | # | Question | Response |
 |---|---|---|
-|   |   |   |
+| 1 | When you feel overwhelmed, stressed, or anxious during the semester, what is your go-to way to cope with it? | Focuses on proactive emotional control before reaching a breaking point; takes immediate 5-minute breaks, grabs a cup of coffee, or takes a walk to reset and prevent escalation.|
+| 2 | Have you ever tried searching for mental health resources or counseling services at the university? How was that experience? | Has never used university resources due to the stigma/discomfort of talking to people; previously did personal Google searches and looked into government programs or health insurance options instead.|
+| 3 | What wellness, mindfulness, or mental health apps have you downloaded in the past? Do you still use them? | Has never downloaded one due to skepticism toward marketing; perceives most wellness apps as offering "false promises" of magical fixes rather than practical help.|
+| 4 | What keeps you coming back to an app or digital tool every single day? Can you give an example of an app you actually enjoy using daily? | Prefers clean, concise, and direct interfaces that get straight to the point without boilerplate, excessive buttons, or cluttered visual noise.|
+| 5 | If a wellness app included quick daily self-care exercises, how important would it be for it to also serve as a direct bridge to professional care services? | Prefers non-intrusive, soft suggestions rather than pushy or aggressive reminders, which make the user feel exploited by the app rather than supported.|
+| 6 |	How do you usually figure out when or how to transition from trying to handle stress on your own to seeking actual professional help?	| Uses personal baseline happiness as a primary metric; realizes help or refreshing time with friends and family is needed when experiencing persistent sadness or feeling that something is missing. |
+| 7 | If an app offered gamified features (like streaks, rewards, or interactive micro-challenges) for daily self-care, would that motivate you to stay consistent? | Believes gamification would be counterproductive and distracting; feels the app should focus purely on internal emotional processing rather than superficial metrics or artificial rewards.|
+| 8 | What are the biggest privacy or trust concerns you would have when using a mobile app to log your mental state or look for campus help? | Highly concerned about cloud storage and user profiling for targeted ads; insists that sensitive data and journaling stay strictly local on-device, using cloud services only for extreme emergency interventions. |
+| 9 | If you could design the ultimate low-effort, engaging mental health feature for a 5-minute study break, what would it look like? | An ephemeral "unanswered" journal/chat box where thoughts can be dumped and visually fade or vanish over time, symbolizing personal emotional release and tangible progress.|
 
 #### Assumption check
 
 | Assumption | Verdict | Evidence |
 |---|---|---|
-|   |   |   |
+| A1 — Students actively use campus-provided mental health channels when overwhelmed  | Refused  | Never considered using university resources due to friction/discomfort around talking to institutional personnel; defaulted to private Google searches, insurance, or independent management.  |
+| A2 — Gamification (streaks, points, challenges) drives daily retention in self-care apps | Counterproductive | Stated that gamification acts as a distraction from genuine emotional work; prefers internal focus and self-improvement over chasing coins, numbers, or artificial goals.|
+| A3 — Frequent push notifications and structured prompts are necessary to build daily habits | Confirmed* | Aggressive alerts feel manipulative ("the app is using me"), whereas subtle, respectful nudges create trust that the app actually has the user's best interest in mind. |
+| A4 - Students rely on quick, low-effort micro-breaks to manage stress rather than complex protocols | Confirmed | When feeling tension rise, he relies on immediate 5-minute pauses—grabbing a cup of coffee or taking a short walk—to reset before reaching a breaking point. |
+| A5 — Visualizing emotional progress is valuable for personal reflection | Confirmed | Expressed strong interest in an unassisted journal where past negative thoughts visually fade away over time, serving as concrete proof of moving forward. |
 
 ### Insights (What / How / Why / Who)
 
 | # | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|---|
-|   |   |   |   |   |   |
+|1 | Onset of stress / emotional tension | Early proactive intervention | Takes a 5-minute break, grabs coffee, or goes for a short walk | Resetting immediately prevents reaching a point of emotional overload or loss of control | Student managing academic pressure independently |
+| 2 | Needing formal mental health support | Bypasses institutional campus services | Conducts private Google searches or looks into government / insurance options | Discomfort and perceived stigma around talking directly to people about personal struggles | Student seeking private, anonymous help channels |
+| 3 | Encountering wellness app advertisements | Dismisses wellness apps entirely | Ignores app store listings and ads as unhelpful "trash" | Slogans promising "magical fixes" feel dishonest and predatory rather than genuinely supportive | Skeptical student user wary of false marketing |
+| 4 | Daily engagement with utility tools | Demands extreme minimalism and efficiency | Uses tools that present functions directly without boilerplate or UI noise | Cluttered interfaces and unnecessary features create visual friction and waste mental energy | Pragmatic student who values direct utility |
+| 5 | App notifications and reminders | Rejects intrusive or demanding daily prompts | Responds well only to subtle, soft suggestions | Aggressive nudges make the user feel exploited by the tool rather than cared for | Student sensitive to app friction and manipulation |
+| 6 | Identifying need for external help | Uses personal happiness level as the primary benchmark | Self-assesses whether feelings of sadness or missing something persist over time | Happiness serves as a clear, intuitive baseline to indicate when internal balance is lost | Self-aware student managing personal well-being |
+| 7 | Logging personal thoughts and emotional states | Demands strict local-only storage (no cloud sync) | Rejects storing reflections remotely, reserving cloud access strictly for life-safety emergency alerts | Fear of commercial data profiling, targeted advertising, and exposure of sensitive thoughts | Highly privacy-conscious student |
 
 ### Opportunities (What / Why / How)
 
 | # | What | Why | How |
 |---|---|---|---|
-|   |   |   |   |
+| 1 | Focus on low-friction micro-breaks (5-minute pauses) | The user's proven coping strategy is taking immediate short breaks (walk, coffee) before stress escalates | Offer ultra-short, frictionless pause timers or grounding prompts designed to fit naturally into short study breaks |
+| 2 | Adopt realistic, grounded marketing | Overpromising slogans create strong skepticism and lead to immediate app rejection | Frame the app strictly as an honest, practical daily utility for self-management rather than a miraculous mental health cure
+| 3 | Implement a minimalist, clutter-free interface | The user explicitly values direct tools and abandons applications filled with boilerplate or cluttered visuals | Build an essentialist UI with few primary actions, zero filler screens, and direct access to core features |
+| 4 | Use respectful, non-intrusive soft nudges | Aggressive notifications feel manipulative and trigger user churn | Replace persistent daily streak reminders with gentle, occasional suggestions that can be dismissed without penalty |
+| 5 | Replace gamification with authentic self-reflection | Streaks and point systems are perceived as distracting gimmicks that pull attention away from true emotional processing | Remove badges, coins, and competitive mechanics in favor of quiet, reflective milestones and self-paced progress tracking |
+| 6 | Guarantee on-device local storage by default | Fear of emotional data being harvested for profiling and ads is a major adoption blocker | Store all journal entries and emotion logs locally on the device; restrict remote network calls strictly to explicit emergency triggers |
+| 7 | Build a one-way "vanishing" ephemeral journal | The user specifically requested an unanswered space to dump thoughts and watch them fade away as a symbol of release | Design a chat-style interface where written vents receive no automated/AI response and visually dissolve over time to reinforce moving on |
 
-### Journey Map
+
 
 ## Problem 4 — (Nombre)
 
