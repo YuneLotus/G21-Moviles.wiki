@@ -3,7 +3,7 @@
 - [Selected Problems](#selected-problems)
 - [Problem 1 — Recurring Social Disconnection in Free Time Gaps](#problem-1--recurring-social-disconnection-in-free-time-gaps)
 - [Problem 2 — Misaligned and Constrained Eating Decisions During the University Day](#problem-2--misaligned-and-constrained-eating-decisions-during-the-university-day)
-- [Problem 3 — (Nombre)](#problem-3--nombre)
+- [Problem 3 — (Mental Health Access and Daily Engagement Problem)](#problem-3--Mental-Health-Access-and-Daily-Engagement-Problem)
 - [Problem 4 — (Nombre)](#problem-4--nombre)
 - [Brainstorming](#brainstorming)
 - [Prototypes / Blueprints](#prototypes--blueprints)
@@ -266,15 +266,18 @@ University students have to decide what and where to eat several times a day, un
 | **Pain Points** |   |   |   |   |   |
 | **Opportunities** |   |   |   |   |   |
 
-## Problem 3 — (Nombre)
+## Problem 3 — Mental Health Access and Daily Engagement Problem
 
 ### Problem Statement
+
+Students frequently struggle to manage mental health challenges like anxiety and depression, yet critical support is often blocked by logistical hurdles and a lack of guidance. However, many existing resources fail because they treat mental health as a static information repository rather than a daily practice. To bridge this gap successfully, an application must combine evidence-based self-care tools (such as breathing exercises, mindfulness, and gratitude practices) with fun, intuitive, and engaging design. By making the app enjoyable and effortless to use every day, it transforms from a forgotten utility into an active daily companion—while simultaneously serving as a direct gateway to professional care services when needed.
 
 ### Interview Structure / Planning
 
 | # | Question | Purpose |
 |---|---|---|
 |   |   |   |
+
 
 ### Interview Evidence
 
