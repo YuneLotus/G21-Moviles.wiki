@@ -493,6 +493,10 @@ For The Rational Choice, we selected the ideas that seem easier to implement wit
 
 For The Most Likely to Delight, we chose the ideas that could make the app more engaging. These include the Open Table feature, matching students by shared interests and free time, suggesting activities based on the time available, giving conversation starters, and creating short and simple plans like meeting for 20 minutes or walking to the next class together. The app could also show open plans that other students can join instead of only making one-to-one matches.
 
+For The Darling, we included ideas that our team personally liked. Some examples are Secret Mission challenges, uploading photos and receiving reactions, using mutual friends to introduce people, showing one-time events, setting goals with friends, and including mental health tips. These ideas could make the experience more fun and complete, but they are not essential for the first version.
+
+Finally, The Long Shot includes ideas that could be very useful but are harder to implement. These include letting students create their own activities or events and connecting the app with external systems like Bookeau, sports center schedules, or Decanatura. These features could add a lot of value, but they depend on moderation, external access, and more technical work.
+
 ## Prototypes / Blueprints
 
 Prototype Video: https://youtu.be/UKtvUyoPaI8
