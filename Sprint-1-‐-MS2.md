@@ -40,9 +40,9 @@ University students often have free time gaps between classes that they spend al
 
 ### Interview Evidence
 
-Profile:
+Interviewee's profile:
 
-Jose is a second-semester Systems Engineering student, not from Bogotá. He described himself as friendly in groups, but shy to approach people on his own. He's alone during his gaps two to three times a week — and that's exactly the problem we set out to solve."
+Jose Cuartas is a second-semester Systems Engineering student, not from Bogotá. He described himself as friendly in groups, but shy to approach people on his own. He's alone during his gaps two to three times a week — and that's exactly the problem we set out to solve."
 
 Audio of Jose's Interview: 
 [JoelInterview.mp3](https://github.com/user-attachments/files/31090224/JoelInterview.mp3)
@@ -103,7 +103,9 @@ Audio of Jose's Interview:
 
 ### Interview Evidence
 
-**Profile.** Emilia is a fifth-semester Biology student whose schedule includes long and irregular free-time gaps because of laboratory sessions. She entered university with her boyfriend at the time and initially spent much of her free time with him. After their relationship ended, she realized that she had not developed a strong social circle of her own. She has since become comfortable doing many activities alone, but she still prefers having the option of finding company during longer gaps.
+Interviewee's profile:
+
+Emilia is a fifth-semester Biology student whose schedule includes long and irregular free-time gaps because of laboratory sessions. She entered university with her boyfriend at the time and initially spent much of her free time with him. After their relationship ended, she realized that she had not developed a strong social circle of her own. She has since become comfortable doing many activities alone, but she still prefers having the option of finding company during longer gaps.
 
 Audio of Emilia's Interview: 
 [Interview-Emilia-and-Sofia-Morato.mp3](https://github.com/user-attachments/files/31089015/Interview-Emilia-and-Sofia-Morato.mp3)
@@ -191,7 +193,9 @@ University students have to decide what and where to eat several times a day, un
 
 ### Interview Evidence
 
-**Profile.** On campus three days a week, 8:00 a.m. to 3:00 p.m. Trains irregularly — climbing, occasional running, dance. Normally brings food from home; buying on campus is the exception rather than the rule.
+Interviewee's profile:
+
+Manuela Galarza (Seventh-semester Systems Engineering student): On campus three days a week, 8:00 a.m. to 3:00 p.m. Trains irregularly: climbing, occasional running, dance. Normally brings food from home; buying on campus is the exception rather than the rule.
 
 | # | Question | Response |
 |---|---|---|
@@ -260,7 +264,8 @@ Students frequently struggle to manage mental health challenges like anxiety and
 
 ### Interview Evidence
 
-**Profile.** 
+Interviewee's profile:
+
 Juan David: Last semester Systems engineering student that has been trough many rough semesters and has adapted quickly to become greatly respected among his peers.
 
 | # | Question | Response |
@@ -314,9 +319,7 @@ Juan David: Last semester Systems engineering student that has been trough many 
 
 ### Interview Evidence
 
-
-
-**Profile.** 
+Interviewee's profile:
 
 
 
