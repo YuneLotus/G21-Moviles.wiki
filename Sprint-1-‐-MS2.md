@@ -126,7 +126,22 @@ Jose Cuartas is a second-semester Systems Engineering student, not from Bogotá.
 Audio of Jose's Interview: 
 [JoelInterview.mp3](https://github.com/user-attachments/files/31090224/JoelInterview.mp3)
 
-
+| # | Question | Response |
+|---|----------|----------|
+| 1 | Tell me about yourself, what you study and how has your experience been so far. | Second semester Systems Engineering student. Comes from outside Bogota, so the university experience feels very different from most people. |
+| 2 | What does a typical day look like between classes and free time? | Commutes by TransMilenio, has one or two free gaps between classes, and spends most of that time alone. |
+| 3 | How would you describe yourself socially? | A mix. Tries to help others interact in group activities, but keeps to himself in individual settings. |
+| 4 | Has it happened that you have a long gap with no one to talk to? | Yes, about two to three times a week. Sometimes runs into someone he knows for 10 to 15 minutes, but is mostly alone. |
+| 5 | What do you usually do during those moments? | Avoids going home since he lives far away. Stays on his phone waiting for the bus, or goes to the library. |
+| 6 | How important is it to meet new people outside your usual group? | Very important. Feels his career is lonely because many people are shy to talk to each other. |
+| 7 | What have you tried to improve this situation? | Tried connecting with a classmate who did not reciprocate. Also tries to participate in group projects so people see a different side of him. |
+| 8 | Have you tried anything else when feeling alone or sad during a gap? | Calls friends abroad. It distracts him but does not really solve the feeling, just delays it. |
+| 9 | What would your ideal gap look like? | Spending time in the video game room, playing something like FIFA, or just talking with someone who shares his interests. |
+| 10 | What holds you back from approaching someone new? | Not about how others think, but how he judges himself and whether the other person would actually enjoy talking to him. |
+| 11 | Would you prefer a safer or more indirect way to meet people? | Yes. Prefers spaces built around shared interests or common goals rather than approaching strangers directly. |
+| 12 | How do you feel after a day spent mostly alone? | Pretty tired and unmotivated, just finishes his day without much else. |
+| 13 | Has there been a time you met someone new during a gap? | Yes. An older student introduced him to new people in his first semester, which greatly improved his experience. |
+| 14 | If something could help you meet new people without taking the first step, would you use it? | Yes. Says it would help his confidence even if it does not fully solve the problem. |
 
 ### Insights (What / How / Why / Who)
 
