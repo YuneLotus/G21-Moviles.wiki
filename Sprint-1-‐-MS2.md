@@ -21,7 +21,78 @@
 
 University students often have free time gaps between classes that they spend alone, without anyone to share that time with. Sharing this time with others is fundamental, not only for studying, but for mental health, emotional support, and making university life more bearable overall. Over time, repeatedly being alone during these moments leads to feelings of sadness, loneliness, and isolation. Of course, some students genuinely enjoy spending this time alone, but for those who don't, being isolated, often due to shyness or a lack of friends, can turn these gaps into a source of unhappiness, making them dislike being at the university altogether. Students currently have no easy way to find someone to share these moments with, leaving many to face this loneliness on their own, which negatively affects both their wellbeing and their overall university experience.
 
-### Interview Structure / Planning
+
+### Interview 1: Structure / Planning
+
+| # | Question | Purpose |
+|---|---|---|
+| 1 | Could you tell me a little about yourself — what do you study, and what does a typical week look like for you? | Establish context and rapport, and understand how routine and workload shape available free time. |
+| 2 | How many different friend groups would you say you regularly spend time with? | Determine the number of separate social circles that need to be coordinated with. |
+| 3 | In general, how do you and your friends usually decide when to hang out? | Identify the default coordination mechanism currently in use. |
+| 4 | Would you say your weekly schedule is pretty fixed, or does it change a lot from week to week? | Determine how much personal schedule volatility complicates planning. |
+| 5 | Can you walk me through the last time you tried to plan something with a group of friends in the university, from the moment the idea came up to when you actually met? | Capture the real, end-to-end coordination process through a concrete recent case. |
+| 6 | What was the hardest part of that whole process? | Pinpoint where the friction is concentrated within the planning process. |
+| 7 | How do you currently keep track of when your friends are free — do you use anything in particular, or is it mostly memory and messaging? | Understand what system, if any, exists for checking availability. |
+| 8 | So if I understood correctly, it wasn't that people didn't want to come, it just took a long time to land on something — is that right? | Confirm that the core problem is coordination friction, not willingness to participate. |
+| 9 | Was there a moment in that story where you almost gave up on planning it? What happened? | Surface the emotional low point in the process, useful for a journey map. |
+| 10 | Has this kind of thing ever actually caused you to miss out on hanging out with friends? | Validate that the friction has real, missed-plan consequences and isn't just an inconvenience. |
+| 11 | Does it get harder to coordinate when the group is bigger? Can you give me a specific example? | Test whether group size acts as a multiplier on coordination difficulty. |
+| 12 | What do you usually end up doing when you can't find a time that works for everyone? | Identify the fallback behavior when full alignment fails. |
+| 13 | Have you ever looked for or used an app or tool to help with this? What happened? | Determine whether existing solutions were tried, and why they were or weren't adopted. |
+
+### Interview Evidence
+
+Interviewee's profile:
+
+Juan Miguel is a second-year Design student. His weekly schedule shifts significantly depending on his plans and course load, so he says he doesn't really know what a given week looks like until he's already living it. He regularly coordinates with about three different friend groups.
+
+Audio of Juan Miguel's Interview: [text](url)
+
+| # | Question | Response |
+|---|---|---|
+| 1 | Tell me about yourself — what you study and what a typical week looks like. | Second-year Designer. His weeks are pretty different depending on the plans he has and his classes — he moves around a lot. |
+| 2 | How many friend groups do you regularly spend time with? | Probably about three that he actually sees regularly. |
+| 3 | How do you and your friends usually decide when to hang out? | Honestly, whoever texts first — someone throws it out in the group chat and they go from there. |
+| 4 | Is your weekly schedule fixed or does it change a lot? | It changes a lot, actually — he doesn't really know his own week until it's happening. |
+| 5 | Walk me through the last time you tried to plan something with a group of friends, from the idea to the meetup. | They were planning a friend's birthday a couple of weeks ago and wanted to celebrate in City U. It started as "let's do it on Thursday," and it ended up taking about four days to actually agree on something, because people kept dropping in and out over time conflicts. |
+| 6 | What was the hardest part of that whole process? | Probably everyone waiting on everyone else. Nobody wants to be the one who picks a time and then has someone turn out to be unavailable. |
+| 7 | How do you currently keep track of when your friends are free? | Mostly just messaging and remembering. They share calendars in the WhatsApp group, but it's hard to remember everyone's schedule, so usually they just write something like "quién está libre" (who's free). |
+| 8 | So it wasn't that people didn't want to come, it just took a long time to land on something — is that right? | Yeah, exactly that. |
+| 9 | Was there a moment where you almost gave up on planning it? What happened? | Yeah — at one point she honestly thought "let's just forget it." Someone ended up just calling a couple of people directly instead of texting. |
+| 10 | Has this kind of thing ever actually caused you to miss out on hanging out with friends? | Yes — it's happened before. Sometimes the plan just gets dropped altogether because it takes too long to land on something everyone can do. |
+| 11 | Does it get harder to coordinate when the group is bigger? Can you give a specific example? | Yes, definitely — the City U birthday plan is a good example. With more people involved, more schedules had to line up, which is a big part of why it dragged on for four days. |
+| 12 | What do you usually end up doing when you can't find a time that works for everyone? | Usually they just go with whoever can make it. Like she mentioned, sometimes someone breaks out of the chat and starts calling people directly instead of waiting on it. |
+| 13 | Have you ever looked for or used an app or tool to help with this? What happened? | No — it hasn't really occurred to her to look for one. Everything defaults to the WhatsApp group and trying to remember, without ever considering a dedicated tool. |
+
+### Insights (What / How / Why / Who)
+
+| # | Situation | What? | How? | Why? | Who? |
+|---|---|---|---|---|---|
+| 1 | Deciding when to hang out with a friend group | Waits for someone to post in the group chat instead of following a set process | Whoever texts first proposes something, then the group replies based on individual availability | There's no established coordination method, so every plan restarts from a blank chat message | Student juggling roughly three regular friend groups |
+| 2 | Planning a group event with a target date (birthday trip to City U) | Took four days to lock in a plan originally proposed for "this Thursday" | People kept dropping in and out of the plan as conflicts surfaced one by one in the chat | Coordinating without a shared view of everyone's availability means conflicts are discovered through trial and error instead of upfront | Student organizing a plan for a sizable friend group with mismatched schedules |
+| 3 | Deciding who commits to a time first | No one wants to be the one to propose a specific time | Everyone waits for someone else to confirm before committing themselves | Being the person whose proposed time falls through feels risky, so the group defaults to inaction until pressure builds | Student in a group where nobody wants to take the coordination risk |
+| 4 | Checking whether friends are free | Relies on memory plus a general "who's free?" message in the chat | Schedules were shared once in the WhatsApp group, but remembering each person's calendar isn't realistic, so she just asks | A one-time static share doesn't function as a live, dependable source of truth | Student without a dedicated way to check availability, relying on outdated chat history |
+| 5 | Nearing the point of abandoning a plan | Reaches a "let's just forget it" moment | Someone breaks out of the group-chat format and starts calling a few people directly | When the asynchronous chat stalls a plan, only a faster, more direct channel can rescue it | Student whose default coordination tool fails under pressure and needs an ad hoc workaround |
+| 6 | Group size increasing | Confirms coordination gets harder as more people are involved | The City U birthday plan illustrates it directly — more people meant more schedules to reconcile, which is part of why it took four days | Each added person adds another schedule that has to individually align with everyone else's, and the chat-based method doesn't absorb that complexity | Student organizing plans for larger groups versus one-on-one hangouts |
+| 7 | A plan that can't align everyone's schedule | Ends up going with whoever can make it, or escalates to a more direct outreach method | Doesn't keep pushing for full attendance once the chat stalls — either compromises on who attends or moves to calling | Waiting indefinitely for full alignment risks losing the plan entirely, so partial attendance or direct calls become the fallback | Student who prioritizes the plan happening at all over getting everyone there |
+| 8 | Looking for a better way to coordinate | Has never looked for or used an app or tool for this | Defaults entirely to WhatsApp and memory without seeking an alternative | It hasn't occurred to her as something worth searching for, since messaging is simply the default habit | Student who has never been exposed to a dedicated coordination tool |
+
+### Opportunities (What / Why / How)
+
+| # | What | Why | How |
+|---|---|---|---|
+| 1 | Give the group a live, shared view of availability instead of static chat history | Calendars get shared once in the chat, but remembering everyone's schedule doesn't work, so she has to keep asking "quién está libre" | Sync each member's class schedule so the group can see live overlaps in a single shared view |
+| 2 | Surface likely conflicts before the group starts proposing dates | The City U trip took four days because conflicts surfaced one at a time as different people replied | Let the plan creator select candidate dates and instantly see which members are unavailable for each one |
+| 3 | Remove the pressure of being "the one" who proposes a time | Nobody wants to commit first, since a wrong guess makes them feel responsible when the plan falls apart | Let members submit availability simultaneously and have the app surface the best-fit time automatically |
+| 4 | Offer an escalation path when the chat stalls | When plans stagnate, the group's actual fix is switching to direct calls — the chat alone doesn't resolve it | Add a low-friction "nudge" or "call" shortcut inside the plan thread so undecided members can be reached directly |
+| 5 | Let plans update dynamically as people drop in or out | The birthday plan changed shape over four days as people's availability shifted | Re-poll the group or flag who's newly free or unavailable, instead of restarting the whole conversation |
+| 6 | Make coordination scale with group size | She confirmed coordination gets measurably harder as more people are added, exactly what happened with the City U plan | Auto-aggregate all members' schedules into one visual overlap instead of relying on each person replying individually |
+| 7 | Support a "who's in so far" partial-commitment view | When full alignment fails, the group ends up going with whoever can make it | Show live RSVP status so the organizer can see, at a glance, who's confirmed and decide whether to proceed |
+| 8 | Position it as an add-on to messaging, not a tool to learn from scratch | She's never sought out or used a coordination tool — everything defaults to WhatsApp out of habit | Integrate with the existing group-chat flow (e.g. a shareable link or WhatsApp-adjacent widget) instead of requiring the group to migrate to a new app |
+
+
+
+### Interview 2: Structure / Planning
 
 | # | Question | Purpose |
 |---|---|---|
