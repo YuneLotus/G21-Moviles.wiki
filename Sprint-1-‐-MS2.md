@@ -4,7 +4,7 @@
 - [Problem 1 — Recurring Social Disconnection in Free Time Gaps](#problem-1--recurring-social-disconnection-in-free-time-gaps)
 - [Problem 2 — Misaligned and Constrained Eating Decisions During the University Day](#problem-2--misaligned-and-constrained-eating-decisions-during-the-university-day)
 - [Problem 3 — (Mental Health Access and Daily Engagement Problem)](#problem-3--Mental-Health-Access-and-Daily-Engagement-Problem)
-- [Problem 4 — (Affordable Campus Meal Planning)](#problem-4--Affordable Campus Meal Planning)
+- [Problem 4 — (Affordable Campus Meal Planning)](#Problem 4 — Affordable Campus Meal Planning)
 - [Brainstorming](#brainstorming)
 - [Prototypes / Blueprints](#prototypes--blueprints)
 
