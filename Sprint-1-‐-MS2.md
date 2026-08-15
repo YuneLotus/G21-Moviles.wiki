@@ -272,6 +272,8 @@ Interviewee's profile:
 
 Juan David: Last semester Systems engineering student that has been trough many rough semesters and has adapted quickly to become greatly respected among his peers.
 
+Interview recording: [Entrevista-moviles.mp3](https://github.com/user-attachments/files/31093337/Entrevista-moviles.mp3)
+
 | # | Question | Response |
 |---|---|---|
 | 1 | When you feel overwhelmed, stressed, or anxious during the semester, what is your go-to way to cope with it? | Focuses on proactive emotional control before reaching a breaking point; takes immediate 5-minute breaks, grabs a cup of coffee, or takes a walk to reset and prevent escalation.|
