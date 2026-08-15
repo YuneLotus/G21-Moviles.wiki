@@ -4,7 +4,7 @@
 - [Problem 1 — Recurring Social Disconnection in Free Time Gaps](#problem-1--recurring-social-disconnection-in-free-time-gaps)
 - [Problem 2 — Misaligned and Constrained Eating Decisions During the University Day](#problem-2--misaligned-and-constrained-eating-decisions-during-the-university-day)
 - [Problem 3 — (Mental Health Access and Daily Engagement Problem)](#problem-3--Mental-Health-Access-and-Daily-Engagement-Problem)
-- [Problem 4 — (Nombre)](#problem-4--nombre)
+- [Problem 4 — (Affordable Campus Meal Planning)](#problem-4--Affordable Campus Meal Planning)
 - [Brainstorming](#brainstorming)
 - [Prototypes / Blueprints](#prototypes--blueprints)
 
@@ -13,7 +13,7 @@
 1. Recurring Social Disconnection in Free Time Gaps
 2. Misaligned and Constrained Eating Decisions During the University Day
 3. Mental Health Access and Daily Engagement Problem
-4. 
+4. Affordable Campus Meal Planning
 
 ## Problem 1 — Recurring Social Disconnection in Free Time Gaps
 
@@ -311,33 +311,82 @@ Juan David: Last semester Systems engineering student that has been trough many 
 
 
 
-## Problem 4 — (Nombre)
+## Problem 4 — Affordable Campus Meal Planning
 
 ### Problem Statement
+
+University students often have limited daily budgets for food while spending long hours on or near campus. Although there may be many nearby dining options, students lack a simple and reliable way to identify meal combinations for breakfast, lunch, and dinner that fit within the amount of money they have available.
+As a result, students must manually compare menus, prices, locations, and their own dietary or food preferences. This process can be time-consuming, especially between classes, and may lead them to overspend, skip meals, or choose options that do not match their preferences. Therefore, students need support to make informed, affordable, and personalized food-budget decisions near their university.
+
 
 ### Interview Structure / Planning
 
 | # | Question | Purpose |
 |---|---|---|
-|   |   |   |
+| 1 | What do you study and how many days a week are you on campus? | Establish context and rapport. |
+| 2 | How do you usually organize meals on a class day? | Understand current meal routine. |
+| 3 | Tell me about the last time you bought food near campus — how did you decide what and where? | Capture the real decision process via a recent case. |
+| 4 | How do you know a meal's price before ordering? | Identify price-information gaps. |
+| 5 | What weighs most in your decision (price, time, distance, taste)? | Rank driving criteria for decisions. |
+| 6 | Describe a time the food cost more than expected. | Validate friction caused by price uncertainty. |
+| 7 | How do you decide how much to spend on food per day/week? | Determine if budget is a fixed, binding constraint. |
+| 8 | What do you do when money is limited? | Identify trade-offs and workarounds. |
+| 9 | How do preferences/restrictions affect your choice? | Test relevance of personalization. |
+| 10 | Do you use any app/maps/friends to choose food? What works or fails? | Identify current alternatives and gaps. |
+| 11 | If you could change one part of this process, what would it be? | Surface an unmet need without prescribing a solution. |
+
 
 ### Interview Evidence
 
 Interviewee's profile:
 
+The interviewee is a Bachelor's degree student in Arts, currently on her fourth semester. She spends four days a week on campus, often with long sessions due to theory classes and studio workshops, which limits her time to plan meals and forces her to make quick food decisions between activities.
+
+Audio of the interview: [Interview_Nicolas_Godoy.mp3](https://github.com/user-attachments/files/31093133/Interview_Nicolas_Godoy.mp3)
+
+| # | Question | Response |
+|---|---|---|
+| 1 | What do you study and how many days a week do you spend on campus? | She studies a Bachelor's degree in Arts and is on campus four days a week. Some days include long sessions because of studio classes and workshops. |
+| 2 | How do you usually organize your meals on a day when you have classes? | She has breakfast at home before coming to campus. She almost always buys lunch nearby, and if she has an evening workshop, she also needs to buy dinner or a snack. |
+| 3 | Could you tell me about the last time you bought food near campus? How did you decide what to eat and where to go? | She had about forty minutes between a theory class and a studio session, so she went with a classmate to the closest place they could find, without checking the menu beforehand. |
+| 4 | How do you usually find out the price of a meal before ordering? | Most of the time she doesn't know the price until she is already ordering. Some places have signs outside, but they don't always show the full menu or updated prices. |
+| 5 | Of all these factors — price, time, distance, or taste — which one matters most when deciding what to eat? | Time is usually the most important factor between classes, but price also matters a lot because she needs her money to last through the week. |
+| 6 | Could you describe a situation when a meal ended up costing more than expected? | Once she ordered a "menu of the day," assuming it included a drink, but it didn't. She ended up spending more than planned and had to be more careful with her spending for the rest of that day. |
+| 7 | How do you decide how much money to spend on food during a day or a week? | She doesn't have an exact amount, but she tries to stay aware of how much she has spent so she doesn't run out of money before the week ends. |
+| 8 | When you have limited money, what do you usually do? | She goes to places she already knows are cheaper, even if that means eating something she doesn't really feel like eating. |
+| 9 | How do your food preferences or dietary needs influence your decisions? | She tries to avoid heavy or fried food, especially before studio classes, because it makes her feel slower. However, lighter or healthier options are usually more expensive, so she doesn't always choose them. |
+| 10 | Do you currently use any application, map, or recommendation from friends to decide where to eat? What works well, and what doesn't? | She usually uses Google Maps to see what's nearby, but it rarely shows updated prices or complete menus. She sometimes asks classmates, but they don't always know current prices either. |
+| 11 | If you could change or improve one part of this process of deciding what to eat near campus, what would it be? | She would like to know in advance which combinations of meals — breakfast, lunch, and dinner — fit the money she has for that day, based on places that are actually close to campus. |
+| 12 | Is there anything else about how you manage your food expenses or decide where to eat near campus that you consider important? | She mentioned it would also help to know which places offer good portions for the price, since sometimes the cheapest option isn't necessarily worth it. |
 
 
 ### Insights (What / How / Why / Who)
 
 | # | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|---|
-|   |   |   |   |   |   |
+| 1 | Choosing food between classes | Buys food at the closest available place without checking menus or prices in advance | Picks based on how short the line looks, since breaks are around forty minutes | Needs to save time between a theory class and a studio session | Arts student with tight and irregular schedules due to workshops |
+| 2 | Finding out the meal price | Only learns the final price once already ordering | Relies on signs outside restaurants, which are often incomplete or outdated | Wants to avoid wasting time comparing menus before choosing | Student under time pressure who cannot verify prices beforehand |
+| 3 | Facing unexpected costs | Ends up paying more than planned when extras (like drinks) are not included | Adjusts spending for the rest of the day after an unexpected expense | Needs to make her weekly budget last despite price uncertainty | Budget-conscious student managing food costs across the week |
+| 4 | Managing a weekly budget | Compensates by spending less on other days instead of following a fixed daily amount | Mentally tracks approximate spending without a specific tool | Wants to avoid running out of money before the week ends | Student without a structured method to plan food expenses |
+| 5 | Deciding under financial constraints | Chooses cheaper, familiar places even when she doesn't want that food | Prioritizes price over preference when money is limited | Needs to prioritize affordability over satisfaction in the short term | Student who sacrifices food preferences to stay within budget |
+| 6 | Balancing preferences and performance | Avoids heavy or fried food before studio classes | Tries to eat lighter meals to stay focused and energetic | Wants to perform well in demanding practical classes | Student aware of how food affects academic performance |
+| 7 | Searching for food options | Uses Google Maps to find nearby places | Finds that prices and full menus are rarely shown or updated | Wants quick, reliable information to make faster decisions | Student relying on generic tools not designed for budgeting |
+| 8 | Evaluating value for money | Considers portion size, not only price, when judging if a meal is worth it | Compares based on personal experience and word of mouth from classmates | Wants to avoid low-value meals that are cheap but insufficient | Student seeking both affordability and adequate portions |
+
 
 ### Opportunities (What / Why / How)
 
 | # | What | Why | How |
 |---|---|---|---|
-|   |   |   |   |
+| 1 | Students choose food quickly without comparing prices or menus in advance | They need to make fast decisions during short breaks between classes | Provide a pre-loaded view of nearby meal options with prices, ready to check in seconds |
+| 2 | Prices are usually unknown until the moment of ordering | Students need certainty to avoid unplanned overspending | Show updated, itemized prices per meal, including extras like drinks, before the student leaves campus |
+| 3 | Students manage their budget informally, compensating across days without a clear plan | They need a way to plan food spending that matches their real weekly budget | Allow students to set a total budget and receive suggested combinations of breakfast, lunch, and dinner that fit within it |
+| 4 | Limited money often forces students to sacrifice their food preferences | They want to stay within budget without giving up taste or health preferences entirely | Add filters for preferences (light meals, no fried food, etc.) combined with price ranges, so recommendations respect both constraints |
+| 5 | Generic tools like Google Maps do not show reliable menus or prices | Students need a tool built specifically for comparing affordable food options near campus | Curate a campus-focused database of nearby food places with prices, portions, and menus kept up to date |
+| 6 | Cheap options are not always good value, since portion size also matters | Students want to avoid meals that are inexpensive but leave them still hungry | Include portion-size indicators or student reviews focused on value for money, not only price |
+| 7 | Food choices before demanding classes are not adjusted for energy or performance needs | Students want to eat in a way that supports focus during workshops or labs | Add tags such as "light meal" or "energy-friendly" to help students choose food suited to their next activity |
+
+[text](url)
 
 
 ## **Brainstorming**
