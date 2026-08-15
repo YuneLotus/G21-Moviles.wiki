@@ -42,7 +42,7 @@ University students often have free time gaps between classes that they spend al
 
 Interviewee's profile:
 
-Jose Cuartas is a second-semester Systems Engineering student, not from Bogotá. He described himself as friendly in groups, but shy to approach people on his own. He's alone during his gaps two to three times a week — and that's exactly the problem we set out to solve."
+Jose Cuartas is a second-semester Systems Engineering student, not from Bogotá. He described himself as friendly in groups, but shy to approach people on his own. He's alone during his gaps two to three times a week, and that's exactly the problem we set out to solve."
 
 Audio of Jose's Interview: 
 [JoelInterview.mp3](https://github.com/user-attachments/files/31090224/JoelInterview.mp3)
