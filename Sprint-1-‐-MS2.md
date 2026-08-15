@@ -11,7 +11,7 @@
 
 ## Selected Problems
 
-1. Recurring Social Disconnection in Free Time Gaps
+1. Recurring Social Disconnection in Free Time Gaps (Joel Niño - Sofia Morato - Miguel Cabrera)
 2. Misaligned and Constrained Eating Decisions During the University Day
 3. Mental Health Access and Daily Engagement Problem
 4. Affordable Campus Meal Planning
