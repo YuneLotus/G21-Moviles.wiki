@@ -29,7 +29,7 @@ Link:
 University students often have free time gaps between classes that they spend alone, without anyone to share that time with. Sharing this time with others is fundamental, not only for studying, but for mental health, emotional support, and making university life more bearable overall. Over time, repeatedly being alone during these moments leads to feelings of sadness, loneliness, and isolation. Of course, some students genuinely enjoy spending this time alone, but for those who don't, being isolated, often due to shyness or a lack of friends, can turn these gaps into a source of unhappiness, making them dislike being at the university altogether. Students currently have no easy way to find someone to share these moments with, leaving many to face this loneliness on their own, which negatively affects both their wellbeing and their overall university experience.
 
 
-### Interview 1: Structure / Planning
+### Interview 1: Structure / Planning **Miguel Cabrera**
 
 | # | Question | Purpose |
 |---|---|---|
@@ -84,7 +84,7 @@ Audio of Juan Miguel's Interview:
 
 
 
-### Interview 2: Structure / Planning
+### Interview 2: Structure / Planning **Joel Niño**
 
 | # | Question | Purpose |
 |---|---|---|
@@ -143,7 +143,7 @@ Audio of Jose's Interview:
 <img width="1600" alt="journey_map_final" src="https://github.com/user-attachments/assets/109a61ad-3189-4c8a-b3da-cd6b349bbcca" />
 
 
-## Interview 2 — Emilia
+## Interview 3 — Sofía Morato
 
 ### Interview Structure / Planning
 
@@ -231,7 +231,7 @@ Audio of Emilia's Interview:
 
 University students have to decide what and where to eat several times a day, under conditions that change from one day to the next and that they have little control over. A day with a morning exam, an afternoon training session, and four hours of class in between makes different demands on the body than an ordinary day, but students almost never adjust what they eat to those demands, mostly because they don't know how and have no practical way of finding out. The decision is further constrained by money: most students are working with a small, fixed amount, and the options around campus are limited, repetitive, and often opaque about both price and content. The result is a decision made hurriedly and by default, usually falling back on the same few places, sometimes ending in a skipped meal altogether. Over time this leaves students eating in a way that works against the very activities their day is built around, with lower energy and concentration when they most need them, and with a persistent sense that they are spending money on food without getting what they need from it.
 
-### Interview Structure / Planning
+### Interview Structure / Planning **Sofía Arias**
 
 | # | Question | Purpose |
 |---|---|---|
