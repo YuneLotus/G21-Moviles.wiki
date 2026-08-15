@@ -12,9 +12,9 @@
 ## Selected Problems
 
 1. Recurring Social Disconnection in Free Time Gaps (Joel Niño - Sofia Morato - Miguel Cabrera)
-2. Misaligned and Constrained Eating Decisions During the University Day
-3. Mental Health Access and Daily Engagement Problem
-4. Affordable Campus Meal Planning
+2. Misaligned and Constrained Eating Decisions During the University Day (Sofia Arias)
+3. Mental Health Access and Daily Engagement Problem (Daniela Martinez)
+4. Affordable Campus Meal Planning (Nicolas Godoy)
 
 ## Full Interviews audio summary
 
@@ -258,6 +258,7 @@ Audio of Emilia's Interview:
 
 ## Problem 2 — Misaligned and Constrained Eating Decisions During the University Day
 
+**Sofia Arias**
 ### Problem Statement
 
 University students have to decide what and where to eat several times a day, under conditions that change from one day to the next and that they have little control over. A day with a morning exam, an afternoon training session, and four hours of class in between makes different demands on the body than an ordinary day, but students almost never adjust what they eat to those demands, mostly because they don't know how and have no practical way of finding out. The decision is further constrained by money: most students are working with a small, fixed amount, and the options around campus are limited, repetitive, and often opaque about both price and content. The result is a decision made hurriedly and by default, usually falling back on the same few places, sometimes ending in a skipped meal altogether. Over time this leaves students eating in a way that works against the very activities their day is built around, with lower energy and concentration when they most need them, and with a persistent sense that they are spending money on food without getting what they need from it.
@@ -341,6 +342,7 @@ Audio of Manuela's Interview:
 
 ## Problem 3 — Mental Health Access and Daily Engagement Problem
 
+**Daniela Martinez**
 ### Problem Statement
 
 Students frequently struggle to manage mental health challenges like anxiety and depression, yet critical support is often blocked by logistical hurdles and a lack of guidance. However, many existing resources fail because they treat mental health as a static information repository rather than a daily practice. To bridge this gap successfully, an application must combine evidence-based self-care tools (such as breathing exercises, mindfulness, and gratitude practices) with fun, intuitive, and engaging design. By making the app enjoyable and effortless to use every day, it transforms from a forgotten utility into an active daily companion—while simultaneously serving as a direct gateway to professional care services when needed.
@@ -408,6 +410,7 @@ Interview recording: [Entrevista-moviles.mp3](https://github.com/user-attachment
 
 
 ## Problem 4 — Affordable Campus Meal Planning
+**Nicolas Godoy**
 
 ### Problem Statement
 
