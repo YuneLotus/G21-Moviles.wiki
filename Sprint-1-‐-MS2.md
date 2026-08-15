@@ -197,6 +197,10 @@ Interviewee's profile:
 
 Manuela Galarza (Seventh-semester Systems Engineering student): On campus three days a week, 8:00 a.m. to 3:00 p.m. Trains irregularly: climbing, occasional running, dance. Normally brings food from home; buying on campus is the exception rather than the rule.
 
+Audio of Manuela's Interview: 
+
+[Interview_Manuela_Galarza_Problem_2.mp3](https://github.com/user-attachments/files/31090487/Interview_Manuela_Galarza_Problem_2.mp3)
+
 | # | Question | Response |
 |---|---|---|
 | 4 | What she ate yesterday and how she decided | Bought cheese-filled pasta. She usually brings her own food, but hadn't that day; chose it because it looked good and she wanted to try it. |
@@ -211,9 +215,6 @@ Manuela Galarza (Seventh-semester Systems Engineering student): On campus three 
 | 16 | If she disliked a suggestion | Would ignore it and choose something else. |
 | 17 | Most likely reason to delete it | Not using it enough, or finding that it doesn't work well. Unprompted, she added a gap in the concept: **no dietary preferences** — vegan, vegetarian, or similar filters that other apps already offer. |
 
-Audio of Manuela's Interview: 
-
-[Interview_Manuela_Galarza_Problem_2.mp3](https://github.com/user-attachments/files/31090487/Interview_Manuela_Galarza_Problem_2.mp3)
 
 
 ### Insights (What / How / Why / Who)
