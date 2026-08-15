@@ -40,8 +40,14 @@ University students often have free time gaps between classes that they spend al
 
 ### Interview Evidence
 
+Profile:
+
+Jose is a second-semester Systems Engineering student, not from Bogotá. He described himself as friendly in groups, but shy to approach people on his own. He's alone during his gaps two to three times a week — and that's exactly the problem we set out to solve."
+
 Audio of Jose's Interview: 
 [JoelInterview.mp3](https://github.com/user-attachments/files/31090224/JoelInterview.mp3)
+
+
 
 ### Insights (What / How / Why / Who)
 
@@ -97,9 +103,10 @@ Audio of Jose's Interview:
 
 ### Interview Evidence
 
-**Interviewee:** Emilia · **Method:** Semi-structured interview · **Language:** English
-
 **Profile.** Emilia is a fifth-semester Biology student whose schedule includes long and irregular free-time gaps because of laboratory sessions. She entered university with her boyfriend at the time and initially spent much of her free time with him. After their relationship ended, she realized that she had not developed a strong social circle of her own. She has since become comfortable doing many activities alone, but she still prefers having the option of finding company during longer gaps.
+
+Audio of Emilia's Interview: 
+[Interview-Emilia-and-Sofia-Morato.mp3](https://github.com/user-attachments/files/31089015/Interview-Emilia-and-Sofia-Morato.mp3)
 
 | # | Question | Response |
 |---|---|---|
@@ -119,8 +126,6 @@ Audio of Jose's Interview:
 | 14 | If you could change something about how you experience your free time at university, what would you change? | She would like an easier way to know who is available. Her ideal gap could involve studying, eating, getting coffee, or simply talking with someone. The important part is having the option. |
 
 
-Audio of Emilia's Interview: 
-[Interview-Emilia-and-Sofia-Morato.mp3](https://github.com/user-attachments/files/31089015/Interview-Emilia-and-Sofia-Morato.mp3)
 
 
 ### Insights (What / How / Why / Who)
@@ -184,11 +189,7 @@ University students have to decide what and where to eat several times a day, un
 | 17 | What's the most likely reason you'd delete it after a week? | Identify the retention risks before they are designed in. |
 | 18 | Is there anything about eating on campus we didn't cover that you think matters? | Surface anything the interview structure failed to anticipate. |
 
-**Note on sequencing:** questions 1–11 are asked before the concept is described. The app is presented immediately before question 12.
-
 ### Interview Evidence
-
-**Interviewee:** Manuela Galarza · **Method:** semi-structured interview, audio recorded (~5 min) · **Language:** English
 
 **Profile.** On campus three days a week, 8:00 a.m. to 3:00 p.m. Trains irregularly — climbing, occasional running, dance. Normally brings food from home; buying on campus is the exception rather than the rule.
 
@@ -206,15 +207,7 @@ University students have to decide what and where to eat several times a day, un
 | 16 | If she disliked a suggestion | Would ignore it and choose something else. |
 | 17 | Most likely reason to delete it | Not using it enough, or finding that it doesn't work well. Unprompted, she added a gap in the concept: **no dietary preferences** — vegan, vegetarian, or similar filters that other apps already offer. |
 
-**Not covered in this interview:** questions 10 (calendar use), 11 (existing nutrition apps), 12 (first reaction), and 18 (closing). Semester was not captured. These should be covered in the next interview.
 
-#### Assumption check
-
-| Assumption | Verdict | Evidence |
-|---|---|---|
-| **A1** — daily activities change what a student should eat | Confirmed, but already self-managed | She adjusts on her own without any tool: carbohydrates before training, little or nothing before an exam. The connection is intuitive to her, so the app's value is not in teaching it. |
-| **A2** — choosing where to eat near campus is a real friction | Confirmed | Time is her first criterion, she rotates among a small set of places, and when undecided she defaults to a fixed safe choice rather than evaluating options. |
-| **A3** — budget is a binding constraint | Confirmed, but modelled wrongly | It binds, but weekly rather than daily. The concept as pitched assumes a fixed daily amount, which does not match how she reasons. |
 
 ### Insights (What / How / Why / Who)
 
@@ -267,10 +260,8 @@ Students frequently struggle to manage mental health challenges like anxiety and
 
 ### Interview Evidence
 
-**Interviewee:** Juan David· **Method:** semi-structured interview, audio recorded · **Language:** English
-
 **Profile.** 
-Last semester Systems engineering student that has been trough many rough semesters and has adapted quickly to become greatly respected among his peers.
+Juan David: Last semester Systems engineering student that has been trough many rough semesters and has adapted quickly to become greatly respected among his peers.
 
 | # | Question | Response |
 |---|---|---|
@@ -284,15 +275,6 @@ Last semester Systems engineering student that has been trough many rough semest
 | 8 | What are the biggest privacy or trust concerns you would have when using a mobile app to log your mental state or look for campus help? | Highly concerned about cloud storage and user profiling for targeted ads; insists that sensitive data and journaling stay strictly local on-device, using cloud services only for extreme emergency interventions. |
 | 9 | If you could design the ultimate low-effort, engaging mental health feature for a 5-minute study break, what would it look like? | An ephemeral "unanswered" journal/chat box where thoughts can be dumped and visually fade or vanish over time, symbolizing personal emotional release and tangible progress.|
 
-#### Assumption check
-
-| Assumption | Verdict | Evidence |
-|---|---|---|
-| A1 — Students actively use campus-provided mental health channels when overwhelmed  | Refused  | Never considered using university resources due to friction/discomfort around talking to institutional personnel; defaulted to private Google searches, insurance, or independent management.  |
-| A2 — Gamification (streaks, points, challenges) drives daily retention in self-care apps | Counterproductive | Stated that gamification acts as a distraction from genuine emotional work; prefers internal focus and self-improvement over chasing coins, numbers, or artificial goals.|
-| A3 — Frequent push notifications and structured prompts are necessary to build daily habits | Confirmed* | Aggressive alerts feel manipulative ("the app is using me"), whereas subtle, respectful nudges create trust that the app actually has the user's best interest in mind. |
-| A4 - Students rely on quick, low-effort micro-breaks to manage stress rather than complex protocols | Confirmed | When feeling tension rise, he relies on immediate 5-minute pauses—grabbing a cup of coffee or taking a short walk—to reset before reaching a breaking point. |
-| A5 — Visualizing emotional progress is valuable for personal reflection | Confirmed | Expressed strong interest in an unassisted journal where past negative thoughts visually fade away over time, serving as concrete proof of moving forward. |
 
 ### Insights (What / How / Why / Who)
 
@@ -332,19 +314,11 @@ Last semester Systems engineering student that has been trough many rough semest
 
 ### Interview Evidence
 
-**Interviewee:** · **Method:** · **Language:** 
+
 
 **Profile.** 
 
-| # | Question | Response |
-|---|---|---|
-|   |   |   |
 
-#### Assumption check
-
-| Assumption | Verdict | Evidence |
-|---|---|---|
-|   |   |   |
 
 ### Insights (What / How / Why / Who)
 
@@ -357,7 +331,6 @@ Last semester Systems engineering student that has been trough many rough semest
 | # | What | Why | How |
 |---|---|---|---|
 |   |   |   |   |
-
 
 
 ## **Brainstorming**
