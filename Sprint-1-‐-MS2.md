@@ -18,7 +18,9 @@
 
 ## Full Interviews audio summary
 
-Link: [Full Interviews audio summary](#)
+Link: 
+[Resumen_Entrevistas.mp3](https://github.com/user-attachments/files/31094056/Resumen_Entrevistas.mp3)
+
 
 ## Problem 1 — Recurring Social Disconnection in Free Time Gaps
 
