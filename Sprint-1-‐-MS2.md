@@ -51,7 +51,9 @@ Interviewee's profile:
 
 Juan Miguel is a second-year Design student. His weekly schedule shifts significantly depending on his plans and course load, so he says he doesn't really know what a given week looks like until he's already living it. He regularly coordinates with about three different friend groups.
 
-Audio of Juan Miguel's Interview: [text](url)
+Audio of Juan Miguel's Interview: 
+[AudioEntrevistaJuanmi.mp3](https://github.com/user-attachments/files/31093883/AudioEntrevistaJuanmi.mp3)
+
 
 | # | Question | Response |
 |---|---|---|
