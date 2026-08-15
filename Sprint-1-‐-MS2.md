@@ -386,8 +386,6 @@ Audio of the interview: [Interview_Nicolas_Godoy.mp3](https://github.com/user-at
 | 6 | Cheap options are not always good value, since portion size also matters | Students want to avoid meals that are inexpensive but leave them still hungry | Include portion-size indicators or student reviews focused on value for money, not only price |
 | 7 | Food choices before demanding classes are not adjusted for energy or performance needs | Students want to eat in a way that supports focus during workshops or labs | Add tags such as "light meal" or "energy-friendly" to help students choose food suited to their next activity |
 
-[text](url)
-
 
 ## **Brainstorming**
 
