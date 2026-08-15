@@ -1,6 +1,7 @@
 ## Table of Contents
 
 - [Selected Problems](#selected-problems)
+- [Full Interviews audio summary](#full-interviews-audio-summary)
 - [Problem 1 — Recurring Social Disconnection in Free Time Gaps](#problem-1--recurring-social-disconnection-in-free-time-gaps)
 - [Problem 2 — Misaligned and Constrained Eating Decisions During the University Day](#problem-2--misaligned-and-constrained-eating-decisions-during-the-university-day)
 - [Problem 3 — Mental Health Access and Daily Engagement Problem](#problem-3--Mental-Health-Access-and-Daily-Engagement-Problem)
@@ -14,6 +15,10 @@
 2. Misaligned and Constrained Eating Decisions During the University Day
 3. Mental Health Access and Daily Engagement Problem
 4. Affordable Campus Meal Planning
+
+## Full Interviews audio summary
+
+Link: [Full Interviews audio summary](#)
 
 ## Problem 1 — Recurring Social Disconnection in Free Time Gaps
 
