@@ -56,6 +56,22 @@ Juan Miguel is a second-year Design student. His weekly schedule shifts signific
 Audio of Juan Miguel's Interview: 
 [AudioEntrevistaJuanmi.mp3](https://github.com/user-attachments/files/31093883/AudioEntrevistaJuanmi.mp3)
 
+| # | Question | Response |
+|---|---|---|
+| 1 | Tell me about yourself — what you study and what a typical week looks like. | Second-year Designer. His weeks are pretty different depending on the plans he has and his classes — he moves around a lot. |
+| 2 | How many friend groups do you regularly spend time with? | Probably about three that he actually sees regularly. |
+| 3 | How do you and your friends usually decide when to hang out? | Honestly, whoever texts first — someone throws it out in the group chat and they go from there. |
+| 4 | Is your weekly schedule fixed or does it change a lot? | It changes a lot, actually — he doesn't really know his own week until it's happening. |
+| 5 | Walk me through the last time you tried to plan something with a group of friends, from the idea to the meetup. | They were planning a friend's birthday a couple of weeks ago and wanted to celebrate in City U. It started as "let's do it on Thursday," and it ended up taking about four days to actually agree on something, because people kept dropping in and out over time conflicts. |
+| 6 | What was the hardest part of that whole process? | Probably everyone waiting on everyone else. Nobody wants to be the one who picks a time and then has someone turn out to be unavailable. |
+| 7 | How do you currently keep track of when your friends are free? | Mostly just messaging and remembering. They share calendars in the WhatsApp group, but it's hard to remember everyone's schedule, so usually they just write something like "quién está libre" (who's free). |
+| 8 | So it wasn't that people didn't want to come, it just took a long time to land on something — is that right? | Yeah, exactly that. |
+| 9 | Was there a moment where you almost gave up on planning it? What happened? | Yeah — at one point she honestly thought "let's just forget it." Someone ended up just calling a couple of people directly instead of texting. |
+| 10 | Has this kind of thing ever actually caused you to miss out on hanging out with friends? | Yes — it's happened before. Sometimes the plan just gets dropped altogether because it takes too long to land on something everyone can do. |
+| 11 | Does it get harder to coordinate when the group is bigger? Can you give a specific example? | Yes, definitely — the City U birthday plan is a good example. With more people involved, more schedules had to line up, which is a big part of why it dragged on for four days. |
+| 12 | What do you usually end up doing when you can't find a time that works for everyone? | Usually they just go with whoever can make it. Like she mentioned, sometimes someone breaks out of the chat and starts calling people directly instead of waiting on it. |
+| 13 | Have you ever looked for or used an app or tool to help with this? What happened? | No — it hasn't really occurred to her to look for one. Everything defaults to the WhatsApp group and trying to remember, without ever considering a dedicated tool. |
+
 ### Insights (What / How / Why / Who)
 
 | # | Situation | What? | How? | Why? | Who? |
@@ -143,7 +159,7 @@ Audio of Jose's Interview:
 <img width="1600" alt="journey_map_final" src="https://github.com/user-attachments/assets/109a61ad-3189-4c8a-b3da-cd6b349bbcca" />
 
 
-## Interview 3 — Sofía Morato
+## Interview 3 — **Sofía Morato**
 
 ### Interview Structure / Planning
 
@@ -314,7 +330,7 @@ Audio of Manuela's Interview:
 
 Students frequently struggle to manage mental health challenges like anxiety and depression, yet critical support is often blocked by logistical hurdles and a lack of guidance. However, many existing resources fail because they treat mental health as a static information repository rather than a daily practice. To bridge this gap successfully, an application must combine evidence-based self-care tools (such as breathing exercises, mindfulness, and gratitude practices) with fun, intuitive, and engaging design. By making the app enjoyable and effortless to use every day, it transforms from a forgotten utility into an active daily companion—while simultaneously serving as a direct gateway to professional care services when needed.
 
-### Interview Structure / Planning
+### Interview Structure / Planning  **Daniela Martínez**
 
 
 |# | Question | Purpose |
@@ -384,7 +400,7 @@ University students often have limited daily budgets for food while spending lon
 As a result, students must manually compare menus, prices, locations, and their own dietary or food preferences. This process can be time-consuming, especially between classes, and may lead them to overspend, skip meals, or choose options that do not match their preferences. Therefore, students need support to make informed, affordable, and personalized food-budget decisions near their university.
 
 
-### Interview Structure / Planning
+### Interview Structure / Planning **Nicolas Godoy**
 
 | # | Question | Purpose |
 |---|---|---|
