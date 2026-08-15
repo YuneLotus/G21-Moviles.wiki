@@ -211,6 +211,9 @@ Manuela Galarza (Seventh-semester Systems Engineering student): On campus three 
 | 16 | If she disliked a suggestion | Would ignore it and choose something else. |
 | 17 | Most likely reason to delete it | Not using it enough, or finding that it doesn't work well. Unprompted, she added a gap in the concept: **no dietary preferences** — vegan, vegetarian, or similar filters that other apps already offer. |
 
+Audio of Manuela's Interview: 
+
+[Interview_Manuela_Galarza_Problem_2.mp3](https://github.com/user-attachments/files/31090487/Interview_Manuela_Galarza_Problem_2.mp3)
 
 
 ### Insights (What / How / Why / Who)
