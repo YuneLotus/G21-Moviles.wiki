@@ -399,8 +399,6 @@ For The Rational Choice, we selected the ideas that seem easier to implement wit
 
 For The Most Likely to Delight, we chose the ideas that could make the app more engaging. These include the Open Table feature, matching students by shared interests and free time, suggesting activities based on the time available, giving conversation starters, and creating short and simple plans like meeting for 20 minutes or walking to the next class together. The app could also show open plans that other students can join instead of only making one-to-one matches.
 
-##Full Interviews Audio Summary
-
 ## Prototypes / Blueprints
 
 Prototype Video: https://youtu.be/UKtvUyoPaI8
