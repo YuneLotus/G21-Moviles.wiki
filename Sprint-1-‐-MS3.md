@@ -61,7 +61,7 @@ _As a team of 6, at least **5 empathy maps** must be submitted, each correspondi
 
 Empathy Map 1 – William – First semester student
 
-<img width="3127" height="4178" alt="Empathy map Nicolas Godoy" src="https://github.com/user-attachments/assets/a6f46fff-9518-402a-ac5c-b5d3afc229df" />
+<img width="1300" height="2000" alt="Empathy map Nicolas Godoy" src="https://github.com/user-attachments/assets/a6f46fff-9518-402a-ac5c-b5d3afc229df" />
 
 
 **WHO are we empathizing with?**
