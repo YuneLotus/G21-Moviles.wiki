@@ -128,15 +128,72 @@ Empathy Map 1 – William – First semester student
 | 4 | What makes them feel successful/relieved? | Unexpectedly running into an available friend, or being introduced to new people through a mutual connection. |
 
 
-### Empathy Map 2 - [User Name / Role]
-| Section | Description |
-|---------|--------------|
-| Says |  |
-| Thinks |  |
-| Does |  |
-| Feels |  |
-| Pains |  |
-| Gains |  |
+## Empathy Map 2 – Juan Miguel – Second-year Industrial Engineering student
+
+<img width="650" height="1000" alt="Empathy map Juan Miguel" src="ADD_IMAGE_LINK_HERE" />
+
+**WHO are we empathizing with?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | Who is the person we want to understand? | A second-year Industrial Engineering student who regularly coordinates plans across about three different friend groups, on top of a weekly schedule that changes so much he says he doesn't know what a given week looks like until he's already living it. |
+| 2 | What is the situation they are in? | They're trying to lock in a group plan (e.g. a friend's birthday), but landing on a date/time everyone can make takes days of back-and-forth in a group chat, and sometimes it falls apart before it happens. |
+| 3 | What is their role in the situation? | They're mostly a participant, not a driver — they wait for someone else to propose a time rather than taking charge of the coordination themselves. |
+| 4 | What relationships/social context surround them? | Roughly three regular friend groups, each coordinated informally over WhatsApp, where availability gets shared once as a screenshot and after that everyone just relies on memory. |
+
+**What do they need to DO?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What do they need to do differently? | Get a real, at-a-glance view of who's actually free instead of asking "¿quién está libre?" and waiting on replies to trickle in. |
+| 2 | What job do they want or need to get done? | Land on a time the whole group can do without several days of back-and-forth, and without anyone having to risk proposing a time that falls through. |
+| 3 | What decision do they need to make? | Whether to keep holding out for full agreement, or settle for going ahead with whoever's actually available. |
+| 4 | How will we know they succeeded? | When a plan gets confirmed in a day or so instead of dragging out over four, and fewer plans get quietly dropped altogether. |
+
+**What do they SEE?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What do they see in their immediate environment? | A WhatsApp group chat with messages piling up, replies trickling in slowly, and conflicts surfacing one at a time as people respond. |
+| 2 | What do they see friends/peers doing? | Friends dropping in and out of a plan over several days as their individual schedule conflicts come up one by one. |
+| 3 | What do they see in the market/marketplace? | WhatsApp for messaging and a calendar screenshot shared once in the group — nothing built specifically to keep everyone's free time visible and current. |
+| 4 | What do they see others struggling with? | Other people in the group also hesitating to be the one who commits to a specific time, so the whole group stalls waiting for someone else to go first. |
+
+**What do they SAY?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What have we heard them say? | "¿Quién está libre?" "Nobody wants to be the one who picks a time and then it turns out someone can't make it." |
+| 2 | What can we imagine them saying? | "I wish we didn't have to spend four days just agreeing on when to hang out." |
+| 3 | What do they say about their attitude in public? | They go along with whatever the group eventually lands on, without pushing back or insisting everyone show up. |
+| 4 | What do they say about their needs? | They'd rather have visibility into everyone's schedule up front than keep asking around message by message. |
+
+**What do they DO?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What have we observed them doing? | Waiting for someone else to send the first message in the group chat rather than proposing a time themselves. |
+| 2 | What can we imagine them doing? | Scrolling back through old chat messages hunting for a schedule screenshot instead of checking a live, current source. |
+| 3 | What do they do to solve the problem today? | Nothing structured — everything defaults to group messaging and memory; it's never occurred to him to look for a dedicated tool. |
+| 4 | What do they tell others about their behaviors? | He frames the four-day negotiation as just how it goes, not as a problem worth fixing on its own. |
+
+**What do they HEAR?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What do they hear their friends/peers saying? | "¿Quién está libre?" messages sitting unanswered while people are in class or otherwise unavailable. |
+| 2 | What do they hear from people who influence them? | Friends casually dropping out one by one, days after a plan was first floated, saying they can't make the proposed date after all. |
+| 3 | What do they hear in their environment? | Not much beyond the group chat itself — mostly notification pile-up as the conversation drags on without resolving. |
+| 4 | What media/channels influence them? | The WhatsApp group chat is effectively the only channel shaping how the group coordinates. |
+
+**What do they THINK and FEEL?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What are their pains (fears, frustrations, anxieties)? | Frustration at waiting on everyone else to commit; at one point ready to just give up on the plan entirely ("let's just forget it"). |
+| 2 | What are their gains (wants, needs, hopes, dreams)? | Wants a faster, lower-effort way to land on a workable time without days of back-and-forth. |
+| 3 | What worries them most? | Being the one blamed if they propose a time that ends up not working for someone else. |
+| 4 | What makes them feel successful/relieved? | Relief when someone finally breaks the stalemate and takes direct action, like calling people instead of continuing to text. |
 
 ### Empathy Map 3 - [User Name / Role]
 | Section | Description |
