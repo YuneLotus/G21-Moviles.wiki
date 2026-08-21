@@ -129,7 +129,7 @@ Empathy Map 1 – William – First semester student
 
 Empathy Map 2 – Juan Miguel – Second-year Industrial Engineering student
 
-
+<img width="794" height="446" alt="Captura de pantalla 2026-08-21 164710" src="https://github.com/user-attachments/assets/aa362273-eb28-4a42-9d2a-dd4422a1cd98" />
 
 **WHO are we empathizing with?**
 
