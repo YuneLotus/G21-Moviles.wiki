@@ -2,7 +2,7 @@
 
 ## Brainstorming Process, Convergent Filtering, and Smart Features
 
-Once **Problem 1 — Recurring Social Disconnection in Free Time Gaps** was selected as the direction for the app, the team ran a two-stage ideation process: a **divergent** phase to generate as many candidate ideas as possible, followed by a **convergent** phase to filter them down using a feasibility/desirability matrix. This mirrors the divergence–convergence cycle taught in class, where idea generation and idea selection are treated as two separate, deliberately non-overlapping activities so that judgment doesn't shut down creativity too early.
+**Problem 1 — Recurring Social Disconnection in Free Time Gaps** was selected as the direction for the app, the team ran a two-stage ideation process: a **divergent** phase to generate as many candidate ideas as possible, followed by a **convergent** phase to filter them down using a feasibility/desirability matrix. This mirrors the divergence–convergence cycle taught in class, where idea generation and idea selection are treated as two separate, deliberately non-overlapping activities so that judgment doesn't shut down creativity too early.
 
 ### Procedure Followed
 
