@@ -127,10 +127,9 @@ Empathy Map 1 – William – First semester student
 | 3 | What worries them most? | Being perceived as "desperate" for company if they message too many people. |
 | 4 | What makes them feel successful/relieved? | Unexpectedly running into an available friend, or being introduced to new people through a mutual connection. |
 
+Empathy Map 2 – Juan Miguel – Second-year Industrial Engineering student
 
-## Empathy Map 2 – Juan Miguel – Second-year Industrial Engineering student
 
-<img width="650" height="1000" alt="Empathy map Juan Miguel" src="ADD_IMAGE_LINK_HERE" />
 
 **WHO are we empathizing with?**
 
