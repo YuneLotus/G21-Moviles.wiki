@@ -1,25 +1,83 @@
 # MS3 - Defining a Solution: Problem, Solution, Empathy Maps, and Personas
 
-## 1. Brainstorming Process
+## Brainstorming Process, Convergent Filtering, and Smart Features
 
-### 1.1 Methodology
-_Describe the brainstorming technique(s) used by the team (e.g., Crazy 8s, SCAMPER, mind mapping, Round Robin, etc.), and how the session was organized (who participated, duration, tools used)._
+Once **Problem 1 — Recurring Social Disconnection in Free Time Gaps** was selected as the direction for the app, the team ran a two-stage ideation process: a **divergent** phase to generate as many candidate ideas as possible, followed by a **convergent** phase to filter them down using a feasibility/desirability matrix. This mirrors the divergence–convergence cycle taught in class, where idea generation and idea selection are treated as two separate, deliberately non-overlapping activities so that judgment doesn't shut down creativity too early.
 
-### 1.2 Ideas Generated
-_List and briefly describe all the solution ideas that came out of the brainstorming session. Include how smart/intelligent features (AI, sensors, context-awareness, automation, etc.) could be incorporated into each idea._
+### Procedure Followed
 
-| # | Idea | Description | Smart Features |
-|---|------|-------------|-----------------|
-| 1 |  |  |  |
-| 2 |  |  |  |
-| 3 |  |  |  |
+1. **Individual review of evidence.** Each team member started from their own interview data — Joel from Jose Cuartas' interview, Sofía Morato from Emilia's interview, Miguel from Juan Miguel's interview, plus Daniela, Sofía Arias, and Nicolás from Problems 3 and 4 — and re-read the *Insights* and *Opportunities* tables already documented for their interview before writing anything down. This kept the ideation grounded in observed behavior rather than assumptions.
+2. **Divergent sticky-noting.** Each member wrote ideas on individually color-coded sticky notes (see the name tags in the top-left of the board: Joel, Sofía Morato, Daniela, Sofía Arias, Nicolás, Miguel), following classic brainstorming rules — quantity over quality, no criticism during generation, and building on others' notes rather than replacing them. The dashed arrows on the board (e.g., linking "conversation starters" → "activity ideas" → "shared-interest matching") show ideas being clustered and extended in real time rather than generated in isolation.
+3. **Cross-referencing back to Problem 1.** Since the app direction was Problem 1, ideas originating from other problems were kept only if they translated into a feature relevant to free-time coordination (e.g., Daniela's mental-health angle became a lightweight "mental health tips" note rather than a full wellness app).
+4. **Convergent filtering.** The team then plotted every idea on a two-dimensional grid — **feasibility** (how realistic/easy it is to build with the team's current time and resources) on one axis, and **attractiveness/desirability** (how much it would delight users) on the other — and grouped the results into four buckets: **Rational Choice** (high feasibility), **Most Likely to Delight** (high desirability), **The Darling** (ideas the team personally liked, independent of validation), and **The Long Shot** (high potential value, low feasibility).
+5. **Extracting cross-cutting principles.** A few notes didn't describe a discrete feature but a requirement that applies across the whole product (usability across semesters, retention/motivation, unified notifications, privacy controls). These were pulled out separately instead of being forced into one quadrant.
+6. **Layering in smart features.** For the highest-desirability ideas, the team discussed where an AI/data-driven mechanism could reduce manual effort or increase match quality, directly targeting the root causes named in the interviews (static screenshots, one-by-one conflict discovery, generic reminders).
 
-### 1.3 Evidence
-_Insert screenshots of the brainstorming session (physical/digital whiteboard, Miro/FigJam board, sticky notes, etc.)._
+### Convergent Filtering — The Four Quadrants
 
-`[Screenshot placeholder]`
+#### 1. The Rational Choice (high feasibility)
 
----
+| Idea | Traces back to |
+|---|---|
+| Add friends to a friend list | Juan Miguel — coordinates with ~3 regular friend groups (Insight #1) |
+| Save favorite activities | Jose Cuartas — ideal gap involves a specific activity, e.g. the video game room (Insight #6) |
+| Find clubs/activities of interest at the university | Jose Cuartas — Opportunity #1 (instant matching) extended to structured, recurring groups |
+| Control what information is shared, and with whom | Emilia — wants shared context (program, mutual friends) before connecting, not a fully open profile (Opportunity #5) |
+| Keep the matching system flexible / suggest a solo activity when no good match exists | Jose Cuartas — Opportunity #3; Emilia — Opportunity #9 |
+| Show Decanatura activities inside the app (simple listing, no deep integration) | Supports the general goal of filling gaps with something structured, without requiring institutional API access |
+
+#### 2. Most Likely to Delight (high desirability)
+
+| Idea | Traces back to |
+|---|---|
+| **Open Table** — mark yourself as open to company, drop a pin, others just walk over (no request, no chat, no match) | Emilia — Opportunity #1/#2 (make overlapping free time visible without messaging); Jose Cuartas — Opportunity #4 (remove the pressure of taking the first step) |
+| Match by shared interests, favorite activities, and available time | Jose Cuartas — Opportunity #2; Emilia — Opportunity #1 |
+| Suggest activity ideas based on time and people available | Jose Cuartas — Opportunity #3; Emilia — Opportunity #7 |
+| Conversation starters for new people | Jose Cuartas — Insight #5 (hesitates before approaching strangers, self-doubt about being good company) |
+| Short, simple plans — "20 minutes" or "walk to your next class together" | Jose Cuartas — Insight #1 (currently walks with a friend for 10–15 minutes if he finds one) |
+| Show open plans others can join, instead of only 1:1 matches | Emilia — Opportunity #10 (help later-semester students form low-pressure connections) |
+
+#### 3. The Darling (team's personal favorites, not essential for v1)
+
+| Idea | Traces back to |
+|---|---|
+| Secret Mission — a mini challenge during your gap | General engagement/retention goal, not tied to a single interview quote |
+| Upload photos of the free time you spent with people you met, get reactions | Extension of Jose Cuartas' Opportunity #7 (soft check-in messages) into a shareable format |
+| Mutual-friend introductions instead of direct matching | Jose Cuartas — Insight #7 (made a friend after an older student introduced them) |
+| One-time-events news section, filtered to your registered free time | Extension of the Open Table / activity-suggestion ideas |
+| Set goals with friends (e.g. meet at least once a week) | Juan Miguel — the coordination friction that led to a missed birthday plan; framed here as a proactive fix |
+| Mental health tips for facing loneliness at university | Cross-problem link to Problem 3 (Daniela / Juan David), adapted lightly for this app rather than built as a full feature |
+
+#### 4. The Long Shot (high value, harder to implement)
+
+| Idea | Traces back to |
+|---|---|
+| Let students create their own activities or events | Extension beyond Emilia/Jose's data — a natural next step once basic matching works, but needs moderation |
+| Connect the app with Decanatura's real system, Bookeau, or sports-center schedules | Institutional-integration idea that goes beyond simply listing activities (contrast with the lightweight version in Rational Choice) |
+
+### Cross-Cutting Guiding Principles
+
+A few ideas didn't fit a single quadrant because they describe requirements for the whole product rather than one feature:
+- **Usable in both first and last semesters** — the app needs to work whether a student has an established friend group (like Juan Miguel) or almost none (like Jose Cuartas, a second-semester student new to Bogotá).
+- **Centralized, organized notification system** — a direct response to the risk that Open Table, matches, and plan updates could otherwise flood a user with separate pings.
+- **Easy enough to motivate continued use** — a retention constraint driving the choice of "Most Likely to Delight" features over purely technical ones.
+- **Every student can share only what they want, with whom they want** — the privacy principle behind the "control what information is shared" feature above, made explicit as a design rule rather than a single toggle.
+
+### Smart Features
+
+For several of the "Most Likely to Delight" ideas, the team identified where a data-driven or AI-assisted mechanism would remove manual effort at exactly the point where the interviews showed the current process breaking down:
+
+- **Smart matching engine.** Instead of a simple filter, matches are scored using a weighted combination of live schedule overlap, tagged shared interests, and mutual-connection proximity — directly replacing the manual "¿quién está libre?" messaging Juan Miguel described, and the one-by-one interest-checking Jose Cuartas and Emilia go through today.
+- **Automatic conflict/overlap detection for group plans.** Rather than conflicts surfacing one reply at a time (which is what stretched Juan Miguel's birthday plan to four days), the system computes the best common time slot(s) across everyone's schedule up front and ranks them, so the group sees a short list instead of negotiating from zero.
+- **Adaptive escalation timing.** Instead of a fixed reminder, the app can learn from response-time patterns when a group chat has effectively stalled and proactively surface the "call someone directly" shortcut at that moment — the same fallback the group already improvises on its own today.
+- **Personalized conversation starters.** Rather than generic icebreakers, starters are generated from the two matched students' actual shared attributes (program, semester, mutual activities), addressing Jose Cuartas' specific hesitation — not knowing whether the other person would enjoy talking to him.
+- **Context-aware solo-activity fallback.** When no match is found, the suggested individual activity accounts for gap length and time of day, echoing Emilia's point that whether she wants company or solitude depends heavily on how long the gap is and her mood, not just availability.
+- **Relevance-ranked notification center.** All match, plan-update, and reminder notifications are consolidated and ranked by relevance rather than sent as separate pushes, addressing the "centralized and organized notifications" requirement above.
+
+### Evidence
+
+<img width="1530" height="784" alt="Brainstorm" src="https://github.com/user-attachments/assets/55758eba-4060-4cdd-82f2-a78a5efb8fe9" />
+
 
 ## 2. Problem Description and Decision Process
 
