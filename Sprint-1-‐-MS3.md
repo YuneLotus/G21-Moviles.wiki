@@ -252,15 +252,73 @@ Empathy Map 2 – Juan Miguel – Second-year Industrial Engineering student
 | 3 | What worries them most? | Being the one blamed if they propose a time that ends up not working for someone else. |
 | 4 | What makes them feel successful/relieved? | Relief when someone finally breaks the stalemate and takes direct action, like calling people instead of continuing to text. |
 
-### Empathy Map 3 - [User Name / Role]
-| Section | Description |
-|---------|--------------|
-| Says |  |
-| Thinks |  |
-| Does |  |
-| Feels |  |
-| Pains |  |
-| Gains |  |
+### Empathy Map 3 – Emilia – Fifth-semester Biology student
+
+<img width="794" height="446" alt="Black and Blue Modern AI and Machine Learning Presentation" src="https://github.com/user-attachments/assets/ce4d339b-1f68-4444-8181-0904e86fc3e0" />
+
+
+**WHO are we empathizing with?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | Who is the person we want to understand? | A fifth-semester Biology student who frequently has long and irregular free-time gaps because of classes and laboratory sessions. |
+| 2 | What is the situation they are in? | She often has two to four hours between academic activities. Although she knows people at university, their schedules frequently do not match, so she often spends these gaps alone. |
+| 3 | What is their role in the situation? | She checks whether one or two close friends are available, but usually stops searching if they are busy and adapts to spending the remaining time alone. |
+| 4 | What relationships/social context surround them? | She has friends and knows classmates from Biology, but does not feel strongly connected to most classmates outside academic settings. Many students around her already have established social groups. |
+
+**What do they need to DO?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What do they need to do differently? | Find an easier and less uncomfortable way to know who is available during the same gap instead of contacting people individually. |
+| 2 | What job do they want or need to get done? | Decide how to spend a long gap and, when she wants company, find someone available to eat, study, get coffee, or simply talk with. |
+| 3 | What decision do they need to make? | Decide whether she wants to spend the gap alone or with someone, and whether it is worth contacting friends to look for company. |
+| 4 | How will we know they succeeded? | When she can choose how to spend her gap and find company when she wants it without repeatedly asking different people who is free. |
+
+**What do they SEE?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What do they see in their immediate environment? | Long breaks created by her Biology schedule, libraries and campus spaces where she waits, and groups of students spending their free time together. |
+| 2 | What do they see friends/peers doing? | Friends following different class schedules and classmates usually spending time with already established social groups. |
+| 3 | What do they see in the market/marketplace? | Messaging and schedule tools that allow her to contact people or check her own schedule, but do not directly show which people she knows are currently free. |
+| 4 | What do they see others struggling with? | People may be physically close and available at the same time without knowing that the other person is also free. |
+
+**What do they SAY?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What have we heard them say? | "I've gotten used to doing things by myself." "I don't want to text five or ten people asking if someone wants to hang out." |
+| 2 | What can we imagine them saying? | "Maybe someone I know is free right now, but I don't know who." |
+| 3 | What do they say about their attitude in public? | She explains that being alone is not always a problem and that sometimes she genuinely prefers having time to herself. |
+| 4 | What do they say about their needs? | She would like it to be easier to know who is available and wants to have the option of finding company when she feels like it. |
+
+**What do they DO?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What have we observed them doing? | Messages one or two close friends when she wants company and stops searching when those people are unavailable. |
+| 2 | What can we imagine them doing? | Checking how long the gap is and deciding whether to study, eat, relax, or look for someone depending on her mood and available time. |
+| 3 | What do they do to solve the problem today? | Eats alone, goes to the library, studies, watches something, or uses her phone when she cannot find someone available. |
+| 4 | What do they tell others about their behaviors? | She describes herself as having become more independent and accustomed to spending university free time alone. |
+
+**What do they HEAR?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What do they hear their friends/peers saying? | Friends tell her they are in class, busy, or not on campus when she asks whether they are available. |
+| 2 | What do they hear from people who influence them? | Conversations with classmates mainly remain related to classes and labs rather than becoming invitations to spend free time together. |
+| 3 | What do they hear in their environment? | Conversations from groups of students eating, studying, and spending time together around campus while she is sometimes alone. |
+| 4 | What media/channels influence them? | Messaging apps are her main way of checking whether close friends are available, which means she has to ask people individually. |
+
+**What do they THINK and FEEL?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What are their pains (fears, frustrations, anxieties)? | She feels awkward about messaging many people, finds it difficult to enter already established social groups, and can become bored or lonely during long gaps when she wanted company. |
+| 2 | What are their gains (wants, needs, hopes, dreams)? | She wants an easy way to know who is free, have the option to find company, and connect with people who share some interests or university context. |
+| 3 | What worries them most? | Not knowing whether someone she knows might actually be available and feeling as though she is desperately searching for company if she asks too many people. |
+| 4 | What makes them feel successful/relieved? | Clearly knowing that another person is free and open to spending time together, as happened when she unexpectedly saw an available friend and they went for coffee. |
 
 ### Empathy Map 4 - [User Name / Role]
 | Section | Description |
@@ -288,43 +346,7 @@ Empathy Map 2 – Juan Miguel – Second-year Industrial Engineering student
 
 _As a team of 6, at least **3 personas** must be submitted. Use the template provided by the course._
 
-### Persona 1
-| Field | Description |
-|-------|--------------|
-| Name |  |
-| Photo |  |
-| Age |  |
-| Occupation |  |
-| Bio |  |
-| Goals |  |
-| Frustrations |  |
-| Technology Use |  |
-| Quote |  |
-
-### Persona 2
-| Field | Description |
-|-------|--------------|
-| Name |  |
-| Photo |  |
-| Age |  |
-| Occupation |  |
-| Bio |  |
-| Goals |  |
-| Frustrations |  |
-| Technology Use |  |
-| Quote |  |
-
-### Persona 3
-| Field | Description |
-|-------|--------------|
-| Name |  |
-| Photo |  |
-| Age |  |
-| Occupation |  |
-| Bio |  |
-| Goals |  |
-| Frustrations |  |
-| Technology Use |  |
-| Quote |  |
-
+<img width="750"  alt="Persona1 drawio (1)" src="https://github.com/user-attachments/assets/84a7cffc-07b5-40d9-88f7-860cc6272e50" />
+<img width="750"  alt="MS3_Personas-Persona 2 - Design student drawio" src="https://github.com/user-attachments/assets/779ef73f-6e14-455a-ba35-bc32dc391c2c" />
+<img width="750"  alt="MS3_Personas-Persona 1 - Juan Jose drawio" src="https://github.com/user-attachments/assets/3b4c9873-91af-4efa-95d2-361d601eb24c" />
 
