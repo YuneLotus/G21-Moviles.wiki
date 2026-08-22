@@ -410,14 +410,11 @@ _As a team of 6, at least **5 empathy maps** must be submitted, each correspondi
 **What do they THINK and FEEL?**
 
 | # | Question | Answer |
-|---|---|---|
-
-
+|---|----------|--------|
 | 1 | What are their pains (fears, frustrations, anxieties)? | She feels awkward about messaging many people, finds it difficult to enter already established social groups, and can become bored or lonely during long gaps when she wanted company. |
 | 2 | What are their gains (wants, needs, hopes, dreams)? | She wants an easy way to know who is free, have the option to find company, and connect with people who share some interests or university context. |
 | 3 | What worries them most? | Not knowing whether someone she knows might actually be available and feeling as though she is desperately searching for company if she asks too many people. |
 | 4 | What makes them feel successful/relieved? | Clearly knowing that another person is free and open to spending time together, as happened when she unexpectedly saw an available friend and they went for coffee. |
-
 
 
 ### Empathy Map 5 – Valentina – Transfer student, third semester, new to Bogotá
