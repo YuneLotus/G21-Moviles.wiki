@@ -495,15 +495,11 @@ _As a team of 6, at least **3 personas** must be submitted. Use the template pro
 
 ## 5. Description of the solution,
 
-## 5. Description of the Solution
 
-### 5.1 The Problem Being Solved
-
-As a team, we conducted 6 interviews in total, exploring 4 different candidate problems related to the university student experience. Out of those 4 candidate problems, Problem A, Recurring Social Disconnection in Free Time Gaps, was selected because once the interviews were analyzed, the team confirmed it was a real and grounded problem, not just an assumption. Three of the interviewees, Juan Miguel, Jose Cuartas, and Emilia, ended up describing this same situation from very different personal perspectives, each with a different routine, a different social context, and a different way of experiencing their free time between classes. Seeing the same core problem appear from these different angles gave the team confidence that this was something happening broadly across the university, and something that offered several different opportunities to work on depending on the angle each student experienced it from.
 
 University students regularly have long, unstructured gaps between classes, sometimes caused by laboratory sessions, sometimes by irregular schedules, and sometimes simply because two friends timetables no longer line up the way they used to. During these gaps, students often end up alone, not necessarily because they want to be, but because there is no simple way to find out who else is free at that same moment, and coordinating through WhatsApp messages, memory, or guesswork is slow, unreliable, and often uncomfortable.
 
-### 5.2 General Explanation of How the Solution Works
+### 5.1 General Explanation of How the Solution Works
 
 The proposed solution is a mobile application built to reduce this recurring disconnection, by making free time visible, by lowering the social risk of reaching out to someone, and by giving students something meaningful to do even when no one else is available.
 
@@ -517,7 +513,7 @@ The third part of the solution is making sure every gap has something meaningful
 
 The final layer of the solution focuses on making the interaction itself easier once it happens. It can suggest a personalized conversation starter based on shared interests, addressing the hesitation students feel about whether starting a conversation is even worth it. It also gives every match a natural ending, such as a fixed short window or a walk to the next class together, so neither person is responsible for awkwardly ending the interaction.
 
-### 5.3 Why the Solution Is Built This Way
+### 5.2 Why the Solution Is Built This Way
 
 The structure of the solution follows directly from how the ideas were generated and prioritized in the brainstorming process. During divergence, every idea placed on the board came from a specific interview finding rather than a generic assumption, and during convergence, the team voted and grouped the strongest ideas into three categories that shaped the final solution.
 
@@ -525,6 +521,6 @@ The Rational Choice ideas, such as adding friends, discovering clubs of shared i
 
 On top of this, the solution is designed to get smarter over time rather than staying static. This is reflected in the smart features paired with the base solutions, such as generating personalized icebreakers automatically instead of relying on the student to think of one, recommending activities based on a student's own past behavior instead of showing the same generic list to everyone, and notifying a student automatically when someone relevant becomes available nearby instead of requiring them to check manually. These smart features were generated in the same brainstorming session as their base solutions, voted on with the same criteria, and traced back to the same interview findings, which keeps the entire solution grounded in what real students described rather than in assumptions made by the team.
 
-### 5.4 Overall Outcome
+### 5.3 Overall Outcome
 
 Taken together, the solution reframes free time gaps from empty, unpredictable moments that a student has to individually manage, into moments the app actively helps fill, either with people or with activities, depending on what the student actually wants at that time. This matches what the interviews ultimately pointed to across different personal situations, the need for visibility instead of slow back and forth coordination, the option to find company without the discomfort of asking many people individually, and an indirect way to meet people that does not depend on taking the first uncomfortable step alone. The solution answers this by making availability visible, lowering the social risk of connecting, and always leaving the student in control of how their gap is spent.
