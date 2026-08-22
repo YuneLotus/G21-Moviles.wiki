@@ -132,17 +132,8 @@ _State clearly which problem/solution was selected and why, referencing the conv
 
 ---
 
-## 3. Solution Description
 
-_Provide a general, clear description of how the selected problem will be solved. Include:_
-- Overview of the proposed solution
-- Main features/functionalities
-- How it addresses the identified problem
-- Any relevant diagrams, mockups or flow sketches
-
----
-
-## 4. Empathy Maps
+## 3. Empathy Maps
 
 _As a team of 6, at least **5 empathy maps** must be submitted, each corresponding to a different prospective user. Use the template provided by the course._
 
@@ -443,7 +434,7 @@ _As a team of 6, at least **5 empathy maps** must be submitted, each correspondi
 
 ---
 
-## 5. Personas
+## 4. Personas
 
 _As a team of 6, at least **3 personas** must be submitted. Use the template provided by the course._
 
@@ -451,3 +442,7 @@ _As a team of 6, at least **3 personas** must be submitted. Use the template pro
 <img width="750"  alt="MS3_Personas-Persona 2 - Design student drawio" src="https://github.com/user-attachments/assets/779ef73f-6e14-455a-ba35-bc32dc391c2c" />
 <img width="750"  alt="MS3_Personas-Persona 1 - Juan Jose drawio" src="https://github.com/user-attachments/assets/3b4c9873-91af-4efa-95d2-361d601eb24c" />
 
+## 5. Description of the solution,
+
+Provide a description of the solution for the problem that you have
+selected. You must explain in a general way how it would be solved
