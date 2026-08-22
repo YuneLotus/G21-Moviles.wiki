@@ -137,7 +137,7 @@ Problem A stood out clearly because it was independently validated by three sepa
 
 ### 2.3 Final Decision
 
-The team selected **Problem A — Recurring Social Disconnection in Free Time Gaps** as the primary problem to solve, since it received the clear majority of votes and was the only problem validated by multiple, independent interviews. This decision directly grounds the brainstorming and solution ideas developed in Section 1, all of which trace back to the interviews with Juan Miguel, Jose Cuartas, and Emilia. Problems B, C, and D were set aside for this sprint but may be revisited as complementary or future features ideas.
+The team selected **Problem A** as the primary problem to solve. This decision directly grounds the brainstorming and solution ideas developed in Section 1, all of which trace back to the interviews with Juan Miguel, Jose Cuartas, and Emilia. Problems B, C, and D were set aside for this sprint but may be revisited as complementary or future features ideas.
 ---
 
 
@@ -418,29 +418,72 @@ _As a team of 6, at least **5 empathy maps** must be submitted, each correspondi
 
 
 
-### Empathy Map 5 - [User Name / Role]
+### Empathy Map 5 – Valentina – Transfer student, third semester, new to Bogotá
 
 
-| Section | Description |
-|---------|--------------|
-| Says |  |
-| Thinks |  |
-| Does |  |
-| Feels |  |
-| Pains |  |
-| Gains |  |
 
-### Empathy Map 5 - [User Name / Role]
-| Section | Description |
-|---------|--------------|
-| Says |  |
-| Thinks |  |
-| Does |  |
-| Feels |  |
-| Pains |  |
-| Gains |  |
+**WHO are we empathizing with?**
 
----
+| # | Question | Answer |
+|---|---|---|
+| 1 | Who is the person we want to understand? | A third-semester student who transferred from another city/university and has no established friend group yet, unlike most of her classmates who already know each other from earlier semesters. |
+| 2 | What is the situation they are in? | She has several free-time gaps every day but does not know anyone well enough to reach out to during them, since she is still new to the program and the city. |
+| 3 | What is their role in the situation? | She is an outside observer, watching how existing friend groups coordinate their time without having a way to join in. |
+| 4 | What relationships/social context surround them? | She has classmates who are polite in class but already belong to tight-knit groups formed in earlier semesters, making her feel like an outsider looking in. |
+
+**What do they need to DO?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What do they need to do differently? | Find a way to meet people gradually, without the pressure of breaking into an already-formed group all at once. |
+| 2 | What job do they want or need to get done? | Build a small social circle at the university from scratch while still keeping up with a demanding transfer-student course load. |
+| 3 | What decision do they need to make? | Whether to keep spending gaps alone while waiting to "naturally" make friends, or actively look for ways to meet people sooner. |
+| 4 | How will we know they succeeded? | When she has at least a few people she can casually spend a free-time gap with, without having to explain that she is new every time. |
+
+**What do they SEE?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What do they see in their immediate environment? | Established friend groups sitting together at lunch, in hallways, and in common areas, clearly familiar with each other. |
+| 2 | What do they see friends/peers doing? | Classmates greeting each other by name and making plans that reference shared history she was not part of. |
+| 3 | What do they see in the market/marketplace? | General social or messaging apps, but nothing designed to help a newcomer specifically identify who else might be open to meeting someone new. |
+| 4 | What do they see others struggling with? | Other transfer or exchange students who also seem to eat alone or leave campus immediately after class. |
+
+**What do they SAY?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What have we heard them say? | "Everyone already has their group, I don't know where I'd even fit in." |
+| 2 | What can we imagine them saying? | "I wish there was a way to meet people without having to explain my whole transfer story every time." |
+| 3 | What do they say about their attitude in public? | "I'm fine on my own for now, I just need time to settle in." |
+| 4 | What do they say about their needs? | "I'd rather meet one or two people slowly than try to join a big group all at once." |
+
+**What do they DO?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What have we observed them doing? | Eating lunch alone, reviewing class material during gaps, and leaving campus as soon as her last class ends. |
+| 2 | What can we imagine them doing? | Watching how other groups interact from a distance, looking for an opening to join a conversation. |
+| 3 | What do they do to solve the problem today? | Relies mostly on small talk with classmates before/after class, hoping it eventually turns into something more. |
+| 4 | What do they tell others about their behaviors? | She frames it as "still getting used to the new university" rather than admitting she feels isolated. |
+
+**What do they HEAR?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What do they hear their friends/peers saying? | Classmates making plans among themselves that she is not included in, simply because she was not part of the group from the start. |
+| 2 | What do they hear from people who influence them? | Occasional friendly small talk from classmates, but nothing that leads to a concrete invitation to hang out. |
+| 3 | What do they hear in their environment? | Laughter and conversation from established groups nearby, reminding her of the social circle she has not yet built. |
+| 4 | What media/channels influence them? | Messages from friends back in her previous city/university, which she relies on for social connection in the meantime. |
+
+**What do they THINK and FEEL?**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What are their pains (fears, frustrations, anxieties)? | Fear of being seen as an outsider, frustration that friendships elsewhere seem to form "automatically" while hers do not, anxiety about approaching an already-established group. |
+| 2 | What are their gains (wants, needs, hopes, dreams)? | Wants a low-pressure way to be introduced to people who are also open to meeting someone new, rather than trying to break into a closed group. |
+| 3 | What worries them most? | That she will finish the semester still without a real friend group, despite attending all her classes regularly. |
+| 4 | What makes them feel successful/relieved? | Finding even one person in a similar situation (new, without an established group) to share free-time gaps with. |
 
 ## 4. Personas
 
