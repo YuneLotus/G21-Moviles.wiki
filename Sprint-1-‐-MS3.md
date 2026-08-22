@@ -419,7 +419,8 @@ _As a team of 6, at least **5 empathy maps** must be submitted, each correspondi
 
 ### Empathy Map 5 – Valentina – Transfer student, third semester, new to Bogotá
 
-![alt](https://github.com/user-attachments/assets/f59c4584-2862-479d-a7fb-e8664e5518cf)
+
+<img width="600" height="1000" alt="Empathy map Daniela_page-0001" src="https://github.com/user-attachments/assets/adf56a64-a703-4da5-8638-fa4b988ca708" />
 
 **WHO are we empathizing with?**
 
