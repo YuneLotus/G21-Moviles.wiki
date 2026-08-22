@@ -493,9 +493,7 @@ _As a team of 6, at least **3 personas** must be submitted. Use the template pro
 <img width="750"  alt="MS3_Personas-Persona 2 - Design student drawio" src="https://github.com/user-attachments/assets/779ef73f-6e14-455a-ba35-bc32dc391c2c" />
 <img width="750"  alt="MS3_Personas-Persona 1 - Juan Jose drawio" src="https://github.com/user-attachments/assets/3b4c9873-91af-4efa-95d2-361d601eb24c" />
 
-## 5. Description of the solution,
-
-
+## 5. Description of the solution
 
 University students regularly have long, unstructured gaps between classes, sometimes caused by laboratory sessions, sometimes by irregular schedules, and sometimes simply because two friends timetables no longer line up the way they used to. During these gaps, students often end up alone, not necessarily because they want to be, but because there is no simple way to find out who else is free at that same moment, and coordinating through WhatsApp messages, memory, or guesswork is slow, unreliable, and often uncomfortable.
 
