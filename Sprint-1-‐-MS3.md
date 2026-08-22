@@ -1,82 +1,111 @@
-# MS3 - Defining a Solution: Problem, Solution, Empathy Maps, and Personas
+# Brainstorming Process and Resulting Solutions
 
-## Brainstorming Process, Convergent Filtering, and Smart Features
+## 1. Divergence Process
 
-**Problem 1 — Recurring Social Disconnection in Free Time Gaps** was selected as the direction for the app, the team ran a two-stage ideation process: a **divergent** phase to generate as many candidate ideas as possible, followed by a **convergent** phase to filter them down using a feasibility/desirability matrix. This mirrors the divergence–convergence cycle taught in class, where idea generation and idea selection are treated as two separate, deliberately non-overlapping activities so that judgment doesn't shut down creativity too early.
+Following the Design Thinking methodology covered in class, the team ran a divergence session focused on generating as many ideas as possible. The session took place on a shared Mural board, where each member added ideas using post-its.
 
-### Procedure Followed
+Every idea on the board comes from something found in the interviews with Juan Miguel, Jose Cuartas, and Emilia, and from their journey maps. Each idea responds to a problem, need, or behavior observed in the interviewed users.
 
-1. **Individual review of evidence.** Each team member started from their own interview data — Joel from Jose Cuartas' interview, Sofía Morato from Emilia's interview, Miguel from Juan Miguel's interview, plus Daniela, Sofía Arias, and Nicolás from Problems 3 and 4 — and re-read the *Insights* and *Opportunities* tables already documented for their interview before writing anything down. This kept the ideation grounded in observed behavior rather than assumptions.
-2. **Divergent sticky-noting.** Each member wrote ideas on individually color-coded sticky notes (see the name tags in the top-left of the board: Joel, Sofía Morato, Daniela, Sofía Arias, Nicolás, Miguel), following classic brainstorming rules — quantity over quality, no criticism during generation, and building on others' notes rather than replacing them. The dashed arrows on the board (e.g., linking "conversation starters" → "activity ideas" → "shared-interest matching") show ideas being clustered and extended in real time rather than generated in isolation.
-3. **Cross-referencing back to Problem 1.** Since the app direction was Problem 1, ideas originating from other problems were kept only if they translated into a feature relevant to free-time coordination (e.g., Daniela's mental-health angle became a lightweight "mental health tips" note rather than a full wellness app).
-4. **Convergent filtering.** The team then plotted every idea on a two-dimensional grid — **feasibility** (how realistic/easy it is to build with the team's current time and resources) on one axis, and **attractiveness/desirability** (how much it would delight users) on the other — and grouped the results into four buckets: **Rational Choice** (high feasibility), **Most Likely to Delight** (high desirability), **The Darling** (ideas the team personally liked, independent of validation), and **The Long Shot** (high potential value, low feasibility).
-5. **Extracting cross-cutting principles.** A few notes didn't describe a discrete feature but a requirement that applies across the whole product (usability across semesters, retention/motivation, unified notifications, privacy controls). These were pulled out separately instead of being forced into one quadrant.
-6. **Layering in smart features.** For the highest-desirability ideas, the team discussed where an AI/data-driven mechanism could reduce manual effort or increase match quality, directly targeting the root causes named in the interviews (static screenshots, one-by-one conflict discovery, generic reminders).
+During this same divergence session, the team also added smart feature ideas directly on the board, marked with a star to tell them apart from the rest of the post-its.
 
-### Convergent Filtering — The Four Quadrants
+![brainstromFinal](https://github.com/user-attachments/assets/44b2f3d3-a8ee-4cc1-9609-128066fba0e7)
 
-#### 1. The Rational Choice (high feasibility)
+## 2. Convergence Process, Voting on Favorite Ideas
 
-| Idea | Traces back to |
-|---|---|
-| Add friends to a friend list | Juan Miguel — coordinates with ~3 regular friend groups (Insight #1) |
-| Save favorite activities | Jose Cuartas — ideal gap involves a specific activity, e.g. the video game room (Insight #6) |
-| Find clubs/activities of interest at the university | Jose Cuartas — Opportunity #1 (instant matching) extended to structured, recurring groups |
-| Control what information is shared, and with whom | Emilia — wants shared context (program, mutual friends) before connecting, not a fully open profile (Opportunity #5) |
-| Keep the matching system flexible / suggest a solo activity when no good match exists | Jose Cuartas — Opportunity #3; Emilia — Opportunity #9 |
-| Show Decanatura activities inside the app (simple listing, no deep integration) | Supports the general goal of filling gaps with something structured, without requiring institutional API access |
+After divergence, each team member voted to mark their favorite ideas across the whole board. The ideas that received the fewest votes were left out of the categorization step that followed, since the team moved forward only with the ideas that had clearly stood out to the group.
 
-#### 2. Most Likely to Delight (high desirability)
+![image](https://github.com/user-attachments/assets/7e67fa86-5f87-4dd2-8abd-fa87714d995e)
 
-| Idea | Traces back to |
-|---|---|
-| **Open Table** — mark yourself as open to company, drop a pin, others just walk over (no request, no chat, no match) | Emilia — Opportunity #1/#2 (make overlapping free time visible without messaging); Jose Cuartas — Opportunity #4 (remove the pressure of taking the first step) |
-| Match by shared interests, favorite activities, and available time | Jose Cuartas — Opportunity #2; Emilia — Opportunity #1 |
-| Suggest activity ideas based on time and people available | Jose Cuartas — Opportunity #3; Emilia — Opportunity #7 |
-| Conversation starters for new people | Jose Cuartas — Insight #5 (hesitates before approaching strangers, self-doubt about being good company) |
-| Short, simple plans — "20 minutes" or "walk to your next class together" | Jose Cuartas — Insight #1 (currently walks with a friend for 10–15 minutes if he finds one) |
-| Show open plans others can join, instead of only 1:1 matches | Emilia — Opportunity #10 (help later-semester students form low-pressure connections) |
 
-#### 3. The Darling (team's personal favorites, not essential for v1)
+### General Ideas
 
-| Idea | Traces back to |
-|---|---|
-| Secret Mission — a mini challenge during your gap | General engagement/retention goal, not tied to a single interview quote |
-| Upload photos of the free time you spent with people you met, get reactions | Extension of Jose Cuartas' Opportunity #7 (soft check-in messages) into a shareable format |
-| Mutual-friend introductions instead of direct matching | Jose Cuartas — Insight #7 (made a friend after an older student introduced them) |
-| One-time-events news section, filtered to your registered free time | Extension of the Open Table / activity-suggestion ideas |
-| Set goals with friends (e.g. meet at least once a week) | Juan Miguel — the coordination friction that led to a missed birthday plan; framed here as a proactive fix |
-| Mental health tips for facing loneliness at university | Cross-problem link to Problem 3 (Daniela / Juan David), adapted lightly for this app rather than built as a full feature |
-
-#### 4. The Long Shot (high value, harder to implement)
-
-| Idea | Traces back to |
-|---|---|
-| Let students create their own activities or events | Extension beyond Emilia/Jose's data — a natural next step once basic matching works, but needs moderation |
-| Connect the app with Decanatura's real system, Bookeau, or sports-center schedules | Institutional-integration idea that goes beyond simply listing activities (contrast with the lightweight version in Rational Choice) |
-
-### Cross-Cutting Guiding Principles
-
-A few ideas didn't fit a single quadrant because they describe requirements for the whole product rather than one feature:
-- **Usable in both first and last semesters** — the app needs to work whether a student has an established friend group (like Juan Miguel) or almost none (like Jose Cuartas, a second-semester student new to Bogotá).
-- **Centralized, organized notification system** — a direct response to the risk that Open Table, matches, and plan updates could otherwise flood a user with separate pings.
-- **Easy enough to motivate continued use** — a retention constraint driving the choice of "Most Likely to Delight" features over purely technical ones.
-- **Every student can share only what they want, with whom they want** — the privacy principle behind the "control what information is shared" feature above, made explicit as a design rule rather than a single toggle.
+| Idea | Votes | Selected |
+|---|---|---|
+| Users can add friends to their friend list | 5 | Yes |
+| Users can find clubs or activities of interest on the university | 4 | Yes |
+| The app should adapt to be flexible in case of low compatibility be able to find matches | 4 | Yes |
+| Open table: mark yourself as open to company, and drop a pin where you're sitting. Anyone with a gap can just walk over. No request, no chat, no match | 6 | Yes |
+| The app could give you activity ideas to do during your free time, based on the time and people available | 5 | Yes |
+| The app can suggest conversation starters for new people | 5 | Yes |
+| Every match has a built-in ending: 20 minutes, or "walk to your next class together." The app closes it, so nobody has to | 4 | Yes |
+| Instead of matching you with a person, show open plans you can join. The activity is the invitation, not the person | 4 | Yes |
+| Secret Mission: the app gives you a mini challenge during your gap | 3 | Yes |
+| You could upload photos of the things you did during your free time with the people you met, and get reactions | 3 | Yes |
+| The app could have a news section for one time events that only shows you the ones that match with your registered free time | 3 | Yes |
+| You could set goals with your friends such as meeting at least once a week | 3 | Yes |
+| If there's no one available to match with, the app could also suggest individual activities | 3 | Yes |
+| Users can propose activities or events to get to know new people | 2 | No |
+| The app should have a centralized and organized sistem of notifications | 2 | No |
+| Mental health tips for facing loneliness in University | 1 | No |
+| The app should be usable in the first and last semesters | 1 | No |
+| Students should be able to send requests to join different teams | 1 | No |
+| The app should be easy enough to use to motivate the students to keep using it | 1 | No |
+| The app could make students more entusiast on going to the University | 1 | No |
+| The app could be linked to bookeau resources such as sports center schedules | 1 | No |
 
 ### Smart Features
 
-For several of the "Most Likely to Delight" ideas, the team identified where a data-driven or AI-assisted mechanism would remove manual effort at exactly the point where the interviews showed the current process breaking down:
+| Smart Feature | Votes | Selected |
+|---|---|---|
+| Automatically generates a personalized icebreaker based on both users' profiles and shared interests | 4 | Yes |
+| Learns from users' past interactions and interests to automatically suggest activities they are likely to enjoy | 4 | Yes |
+| Combines location, schedule, and match history to automatically notify users when a relevant nearby person is available | 5 | Yes |
+| Uses similar users' interests and activity history to automatically recommend relevant clubs and events | 3 | Yes |
+| Analyzes match success rates to automatically adjust search criteria when too few relevant matches are found | 3 | Yes |
+| Detects changes in usage patterns to automatically send personalized suggestions when a user becomes less active | 3 | Yes |
 
-- **Smart matching engine.** Instead of a simple filter, matches are scored using a weighted combination of live schedule overlap, tagged shared interests, and mutual-connection proximity — directly replacing the manual "¿quién está libre?" messaging Juan Miguel described, and the one-by-one interest-checking Jose Cuartas and Emilia go through today.
-- **Automatic conflict/overlap detection for group plans.** Rather than conflicts surfacing one reply at a time (which is what stretched Juan Miguel's birthday plan to four days), the system computes the best common time slot(s) across everyone's schedule up front and ranks them, so the group sees a short list instead of negotiating from zero.
-- **Adaptive escalation timing.** Instead of a fixed reminder, the app can learn from response-time patterns when a group chat has effectively stalled and proactively surface the "call someone directly" shortcut at that moment — the same fallback the group already improvises on its own today.
-- **Personalized conversation starters.** Rather than generic icebreakers, starters are generated from the two matched students' actual shared attributes (program, semester, mutual activities), addressing Jose Cuartas' specific hesitation — not knowing whether the other person would enjoy talking to him.
-- **Context-aware solo-activity fallback.** When no match is found, the suggested individual activity accounts for gap length and time of day, echoing Emilia's point that whether she wants company or solitude depends heavily on how long the gap is and her mood, not just availability.
-- **Relevance-ranked notification center.** All match, plan-update, and reminder notifications are consolidated and ranked by relevance rather than sent as separate pushes, addressing the "centralized and organized notifications" requirement above.
 
-### Evidence
+## 3. Classification into the Four Categories
 
-<img width="1530" height="784" alt="Brainstorm" src="https://github.com/user-attachments/assets/55758eba-4060-4cdd-82f2-a78a5efb8fe9" />
+Once the winning ideas were identified through voting, the team discussed them as a group and placed each one into the four categories covered in class.
+
+| Category | Ideas included |
+|---|---|
+| **The Rational Choice** | Users can add friends to their friend list. Users can find clubs or activities of interest on the university. The app should adapt to be flexible in case of low compatibility be able to find matches. If there's no one available to match with, the app could also suggest individual activities. |
+| **The Most Likely to Delight** | Open table: mark yourself as open to company, and drop a pin where you're sitting. Anyone with a gap can just walk over. No request, no chat, no match. The app could give you activity ideas to do during your free time, based on the time and people available. The app can suggest conversation starters for new people. Every match has a built-in ending: 20 minutes, or "walk to your next class together." The app closes it, so nobody has to. Instead of matching you with a person, show open plans you can join. The activity is the invitation, not the person. |
+| **The Darling** | Secret Mission: the app gives you a mini challenge during your gap. You could upload photos of the things you did during your free time with the people you met, and get reactions. The app could have a news section for one time events that only shows you the ones that match with your registered free time. You could set goals with your friends such as meeting at least once a week. |
+| **The Long Shot** | None of the ideas selected through voting landed here, since the higher-risk ideas (letting students create their own events, connecting the app to Decanatura's system) did not get enough votes in this round. |
+
+## 4. Verification and Traceability of the Solutions
+
+Before finalizing the list, the team reviewed every solution to confirm it actually came from something found in the interviews, the situations described by users, or the journey maps, rather than being a random idea from the brainstorm. To do this, a traceability table was built, matching each solution against the specific finding that supports it.
+
+| Solution | Category | Finding from interview, situation, or journey map that supports it |
+|---|---|---|
+| Users can add friends to their friend list | Rational Choice | Juan Miguel regularly coordinates with about three different friend groups, and today relies on remembering who belongs to which group chat, with no centralized way to see them. |
+| Users can find clubs or activities of interest on the university | Rational Choice | Jose Cuartas prefers connecting with people through shared interests, like playing FIFA in the video game room, and Emilia needs shared context before approaching someone. |
+| The app should adapt to be flexible in case of low compatibility be able to find matches | Rational Choice | Jose Cuartas mentioned that even without a match, the gap still needs to feel like something. Emilia explained that she sometimes genuinely prefers being alone, so being alone should not always be treated as a failed outcome. |
+| If there's no one available to match with, the app could also suggest individual activities | Rational Choice | Same finding above from Jose Cuartas and Emilia about not forcing a social match every time. |
+| Open table: mark yourself as open to company, and drop a pin where you're sitting. Anyone with a gap can just walk over. No request, no chat, no match | Most Likely to Delight | Emilia described how uncomfortable it feels to message several people just to see who's free. Jose Cuartas said something that removes the need to take the first step would help his confidence. |
+| The app could give you activity ideas to do during your free time, based on the time and people available | Most Likely to Delight | Jose Cuartas wants to see something to do when there's no match. Emilia said her longer gaps could involve studying, eating, getting coffee, or just talking to someone, depending on the gap's length and her mood. |
+| The app can suggest conversation starters for new people | Most Likely to Delight | Jose Cuartas explained that what holds him back most isn't what others think, but his own doubt about whether the other person would enjoy talking to him. |
+| Every match has a built-in ending: 20 minutes, or "walk to your next class together." The app closes it, so nobody has to | Most Likely to Delight | Reflects what Jose Cuartas already does on his own, walking with a friend for 10 to 15 minutes when he runs into one. |
+| Instead of matching you with a person, show open plans you can join. The activity is the invitation, not the person | Most Likely to Delight | Emilia pointed out how hard it is for a later-semester student to join already established groups. |
+| Secret Mission: the app gives you a mini challenge during your gap | The Darling | Tied to the team's general engagement and retention goal, not to one specific interview moment. |
+| You could upload photos of the things you did during your free time with the people you met, and get reactions | The Darling | Extends Jose Cuartas' idea of receiving a message that acknowledges how he felt during the gap, turning it into a shareable format. |
+| The app could have a news section for one time events that only shows you the ones that match with your registered free time | The Darling | Extends the Open Table and activity-suggestion ideas into a more passive discovery format. |
+| You could set goals with your friends such as meeting at least once a week | The Darling | Responds to Juan Miguel's situation, where difficulty coordinating with his three friend groups nearly caused a birthday plan to fall through entirely. |
+
+As shown in the table, every solution selected through voting could be backed by at least one concrete finding from the interviews or journey maps, confirming that the divergence and convergence process stayed grounded in user research throughout.
+
+## 5. How Smart Features Were Included in the Process
+
+Smart features were generated during the same divergence session described in Section 1, not as a separate exercise. Each one was written right next to the base solution it enhances, and marked with a star to set it apart from the rest of the post-its. This means that, from the moment ideas were generated, the team was already thinking about which solution could become smarter through data and automation, instead of adding that layer later as a disconnected idea.
+
+During the voting round in Section 2, smart features went through the exact same process as every other idea, using the same three votes per member, which confirms they were also evaluated for real user relevance and not simply included by default.
+
+Finally, each selected smart feature was checked against the same traceability table from Section 4, confirming that the base solution it enhances also comes from a concrete interview finding.
+
+| Smart Feature | Description | Base solution it enhances | Finding that supports the base solution |
+|---|---|---|---|
+| **Personalized icebreakers** | Automatically generates a personalized icebreaker based on both users' profiles and shared interests | The app can suggest conversation starters for new people | Jose Cuartas hesitates before approaching someone because he doubts whether the other person would enjoy talking to him |
+| **Activity suggestions** | Learns from users' past interactions and interests to automatically suggest activities they are likely to enjoy | The app could give you activity ideas to do during your free time, based on the time and people available | Emilia adjusts what she wants to do based on the gap's length and her mood, and Jose Cuartas wants something to do when there's no match |
+| **Nearby availability** | Combines location, schedule, and match history to automatically notify users when a relevant nearby person is available | Open table: mark yourself as open to company, and drop a pin where you're sitting | Emilia avoids messaging several people to check who's free because it feels uncomfortable |
+| **Club and event recommendations** | Uses similar users' interests and activity history to automatically recommend relevant clubs and events | Users can find clubs or activities of interest on the university | Jose Cuartas wants to connect through shared interests, like video games |
+| **Adaptive matching** | Analyzes match success rates to automatically adjust search criteria when too few relevant matches are found | The app should adapt to be flexible in case of low compatibility be able to find matches | Emilia sometimes prefers being alone, so a forced match isn't always the right answer |
+| **Re-engagement** | Detects changes in usage patterns to automatically send personalized suggestions when a user becomes less active | Secret Mission: the app gives you a mini challenge during your gap | Tied to the team's general retention goal |
+
+This way, no smart feature was left floating as an idea. Each one was born alongside a concrete solution, was voted on using the same criteria as every other idea, and was verified to be backed by a real finding from the interviews or journey maps, matching the class definition of a smart feature: improving user experience, being data-driven, and requiring automation.
 
 
 ## 2. Problem Description and Decision Process
