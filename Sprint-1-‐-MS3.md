@@ -411,6 +411,8 @@ _As a team of 6, at least **5 empathy maps** must be submitted, each correspondi
 
 | # | Question | Answer |
 |---|---|---|
+
+
 | 1 | What are their pains (fears, frustrations, anxieties)? | She feels awkward about messaging many people, finds it difficult to enter already established social groups, and can become bored or lonely during long gaps when she wanted company. |
 | 2 | What are their gains (wants, needs, hopes, dreams)? | She wants an easy way to know who is free, have the option to find company, and connect with people who share some interests or university context. |
 | 3 | What worries them most? | Not knowing whether someone she knows might actually be available and feeling as though she is desperately searching for company if she asks too many people. |
@@ -420,8 +422,7 @@ _As a team of 6, at least **5 empathy maps** must be submitted, each correspondi
 
 ### Empathy Map 5 – Valentina – Transfer student, third semester, new to Bogotá
 
-<img width="6605" height="9270" alt="Empathy map Daniela_page-0001" src="https://github.com/user-attachments/assets/7a5ba761-cb4f-41b8-b836-fcf04783fcc5" />
-
+![alt](https://github.com/user-attachments/assets/f59c4584-2862-479d-a7fb-e8664e5518cf)
 
 **WHO are we empathizing with?**
 
@@ -512,7 +513,7 @@ The second part of the solution focuses on lowering the social risk of reaching 
 
 The third part of the solution is making sure every gap has something meaningful attached to it, with or without a match. Not every gap will end in finding company, and the solution treats that as a normal outcome rather than a failure, since interviews also showed that some students genuinely prefer being alone at times, and that a gap without company should still feel like time well spent rather than empty waiting. Because of this, the app also suggests individual activities, relevant events, or nearby clubs that match the student's registered interests and the amount of time they actually have.
 
-The final layer of the solution focuses on making the interaction itself easier once it happens. It can suggest a personalized conversation starter based on shared interests, addressing the hesitation students feel about whether starting a conversation is even worth it. It also gives every match a natural ending, such as a walk to the next class together, so neither person is responsible for awkwardly ending the interaction.
+The final layer of the solution focuses on making the interaction itself easier once it happens. It can suggest a personalized conversation starter based on shared interests, addressing the hesitation students feel about whether starting a conversation is even worth it. It also gives every match a natural ending, such as a fixed short window or a walk to the next class together, so neither person is responsible for awkwardly ending the interaction.
 
 ### 5.2 Why the Solution Is Built This Way
 
