@@ -216,6 +216,9 @@ _As a team of 6, at least **5 empathy maps** must be submitted, each correspondi
 
 ### Empathy Map 2 – Juan José – Second semester student
 
+![jose](https://github.com/user-attachments/assets/59af5d9f-fae6-4b0c-b7a0-afc37786695a)
+
+
 ## WHO are we empathizing with?
 
 | # | Question | Answer |
@@ -418,7 +421,6 @@ _As a team of 6, at least **5 empathy maps** must be submitted, each correspondi
 
 ### Empathy Map 5 - [User Name / Role]
 
-![jose](https://github.com/user-attachments/assets/59af5d9f-fae6-4b0c-b7a0-afc37786695a)
 
 | Section | Description |
 |---------|--------------|
