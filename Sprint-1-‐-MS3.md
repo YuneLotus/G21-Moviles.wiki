@@ -1,6 +1,6 @@
 # Brainstorming Process and Resulting Solutions
 
-## 1. Divergence Process
+## 1.1 Divergence Process
 
 Following the Design Thinking methodology covered in class, the team ran a divergence session focused on generating as many ideas as possible. The session took place on a shared Mural board, where each member added ideas using post-its.
 
@@ -10,7 +10,7 @@ During this same divergence session, the team also added smart feature ideas dir
 
 ![brainstromFinal](https://github.com/user-attachments/assets/44b2f3d3-a8ee-4cc1-9609-128066fba0e7)
 
-## 2. Convergence Process, Voting on Favorite Ideas
+## 1.2 Convergence Process, Voting on Favorite Ideas
 
 After divergence, each team member voted to mark their favorite ideas across the whole board. The ideas that received the fewest votes were left out of the categorization step that followed, since the team moved forward only with the ideas that had clearly stood out to the group.
 
@@ -55,7 +55,7 @@ After divergence, each team member voted to mark their favorite ideas across the
 | Detects changes in usage patterns to automatically send personalized suggestions when a user becomes less active | 3 | Yes |
 
 
-## 3. Classification into the Four Categories
+## 1.3 Classification into the Four Categories
 
 Once the winning ideas were identified through voting, the team discussed them as a group and placed each one into the four categories covered in class.
 
@@ -66,7 +66,7 @@ Once the winning ideas were identified through voting, the team discussed them a
 | **The Darling** | Secret Mission: the app gives you a mini challenge during your gap. You could upload photos of the things you did during your free time with the people you met, and get reactions. The app could have a news section for one time events that only shows you the ones that match with your registered free time. You could set goals with your friends such as meeting at least once a week. |
 | **The Long Shot** | None of the ideas selected through voting landed here, since the higher-risk ideas (letting students create their own events, connecting the app to Decanatura's system) did not get enough votes in this round. |
 
-## 4. Verification and Traceability of the Solutions
+## 1.4 Verification and Traceability of the Solutions
 
 Before finalizing the list, the team reviewed every solution to confirm it actually came from something found in the interviews, the situations described by users, or the journey maps, rather than being a random idea from the brainstorm. To do this, a traceability table was built, matching each solution against the specific finding that supports it.
 
@@ -88,7 +88,7 @@ Before finalizing the list, the team reviewed every solution to confirm it actua
 
 As shown in the table, every solution selected through voting could be backed by at least one concrete finding from the interviews or journey maps, confirming that the divergence and convergence process stayed grounded in user research throughout.
 
-## 5. How Smart Features Were Included in the Process
+## 1.5 How Smart Features Were Included in the Process
 
 Smart features were generated during the same divergence session described in Section 1, not as a separate exercise. Each one was written right next to the base solution it enhances, and marked with a star to set it apart from the rest of the post-its. This means that, from the moment ideas were generated, the team was already thinking about which solution could become smarter through data and automation, instead of adding that layer later as a disconnected idea.
 
