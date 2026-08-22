@@ -512,7 +512,7 @@ The second part of the solution focuses on lowering the social risk of reaching 
 
 The third part of the solution is making sure every gap has something meaningful attached to it, with or without a match. Not every gap will end in finding company, and the solution treats that as a normal outcome rather than a failure, since interviews also showed that some students genuinely prefer being alone at times, and that a gap without company should still feel like time well spent rather than empty waiting. Because of this, the app also suggests individual activities, relevant events, or nearby clubs that match the student's registered interests and the amount of time they actually have.
 
-The final layer of the solution focuses on making the interaction itself easier once it happens. It can suggest a personalized conversation starter based on shared interests, addressing the hesitation students feel about whether starting a conversation is even worth it. It also gives every match a natural ending, such as a fixed short window or a walk to the next class together, so neither person is responsible for awkwardly ending the interaction.
+The final layer of the solution focuses on making the interaction itself easier once it happens. It can suggest a personalized conversation starter based on shared interests, addressing the hesitation students feel about whether starting a conversation is even worth it. It also gives every match a natural ending, such as a walk to the next class together, so neither person is responsible for awkwardly ending the interaction.
 
 ### 5.2 Why the Solution Is Built This Way
 
