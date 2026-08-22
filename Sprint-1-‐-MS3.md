@@ -111,25 +111,33 @@ This way, no smart feature was left floating as an idea. Each one was born along
 ## 2. Problem Description and Decision Process
 
 ### 2.1 Problem Statements
-_Describe the candidate problems identified, grounded in the situations, journey maps, and interviews from the previous deliverable._
 
-1. **Problem A:** 
-2. **Problem B:** 
-3. **Problem C:** 
+Based on the situations, journey maps, and interview insights gathered in MS2, the team identified four candidate problems:
+
+- **1. Problem A — Recurring Social Disconnection in Free Time Gaps:** University students often have long, unstructured gaps between classes that they end up spending alone. Coordinating plans with friends is slow and inefficient (relying on WhatsApp messages and memory of schedules), and shy or new students struggle to meet people outside their existing circles. Repeated isolation during these gaps contributes to loneliness and a worse overall university experience.
+
+- **2. Problem B — Misaligned and Constrained Eating Decisions During the University Day:** Students' fluctuating schedules, workloads, and budgets make it hard to find food near campus that is both affordable and appropriate for the time they have. Without a practical way to evaluate options quickly, they default to repetitive "safe" choices, skip meals, or overspend, which affects their energy and concentration.
+
+- **3. Problem C — Mental Health Access and Daily Engagement:** Existing mental health resources tend to be static repositories rather than tools students can engage with daily. Logistical barriers (time, awareness, stigma) keep students from managing their mental health proactively, and there is no simple, engaging companion that combines evidence-based self-care with an easy path to professional support.
+
+- **4. Problem D — Affordable Campus Meal Planning:** Students who spend long hours on campus lack a simple way to identify meal combinations that fit their limited daily budgets, forcing them to manually compare menus and prices. This time-consuming process often leads to overspending, skipping meals, or choosing food that does not match their dietary needs.
 
 ### 2.2 Decision / Convergence Process
-_Explain the convergence technique used to select the final idea (e.g., dot voting, feasibility-viability-desirability matrix, weighted criteria matrix, affinity diagram). Show the evidence of the process (table, image, or diagram)._
 
-| Criteria | Idea 1 | Idea 2 | Idea 3 |
-|----------|--------|--------|--------|
-| Feasibility |  |  |  |
-| Desirability |  |  |  |
-| Viability |  |  |  |
-| **Total** |  |  |  |
+Following the same convergence approach used later for the solution ideas (see Section 1.2), the team used a **dot-voting technique**: each member voted for their favorite problem(s) across the four candidates, based on how strongly each one was supported by the interview evidence and journey maps gathered in MS2. Problems that received the fewest votes were left out of the deeper analysis that followed, since the team moved forward only with the problem that had clearly stood out to the group.
+
+| Problem | Votes | Selected |
+|---|---|---|
+| Problem A — Recurring Social Disconnection in Free Time Gaps | 5 | Yes |
+| Problem B — Misaligned and Constrained Eating Decisions | 2 | No |
+| Problem C — Mental Health Access and Daily Engagement | 1 | No |
+| Problem D — Affordable Campus Meal Planning | 1 | No |
+
+Problem A stood out clearly because it was independently validated by three separate interviews (Juan Miguel, Jose Cuartas, and Emilia), each describing the same underlying pain: unreliable coordination and recurring loneliness during free-time gaps. This consistency across multiple, unrelated interviewees gave the team confidence to prioritize it over the other candidates, which were each backed by only a single interview.
 
 ### 2.3 Final Decision
-_State clearly which problem/solution was selected and why, referencing the convergence results above._
 
+The team selected **Problem A — Recurring Social Disconnection in Free Time Gaps** as the primary problem to solve, since it received the clear majority of votes and was the only problem validated by multiple, independent interviews. This decision directly grounds the brainstorming and solution ideas developed in Section 1, all of which trace back to the interviews with Juan Miguel, Jose Cuartas, and Emilia. Problems B, C, and D were set aside for this sprint but may be revisited as complementary or future features ideas.
 ---
 
 
