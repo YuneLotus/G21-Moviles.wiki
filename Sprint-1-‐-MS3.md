@@ -146,7 +146,7 @@ _Provide a general, clear description of how the selected problem will be solved
 
 _As a team of 6, at least **5 empathy maps** must be submitted, each corresponding to a different prospective user. Use the template provided by the course._
 
-Empathy Map 1 – William – First semester student
+### Empathy Map 1 – William – First semester student
 
 <img width="650" height="1000" alt="Empathy map Nicolas Godoy" src="https://github.com/user-attachments/assets/a6f46fff-9518-402a-ac5c-b5d3afc229df" />
 
@@ -214,9 +214,74 @@ Empathy Map 1 – William – First semester student
 | 3 | What worries them most? | Being perceived as "desperate" for company if they message too many people. |
 | 4 | What makes them feel successful/relieved? | Unexpectedly running into an available friend, or being introduced to new people through a mutual connection. |
 
-Empathy Map 2 – Juan Miguel – Second-year Industrial Engineering student
+### Empathy Map 2 – Juan José – Second semester student
 
-<img width="794" height="446" alt="Captura de pantalla 2026-08-21 164710" src="https://github.com/user-attachments/assets/aa362273-eb28-4a42-9d2a-dd4422a1cd98" />
+## WHO are we empathizing with?
+
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | Who is the person we want to understand? | A second semester Systems Engineering student who commutes daily from far away by TransMilenio and has several free time gaps between classes. |
+| 2 | What is the situation they are in? | He often has one or two long gaps between classes and spends most of that time alone since many of his old friends have drifted into different groups. |
+| 3 | What is their role in the situation? | He tries to be helpful and social in group activities, but tends to withdraw and stay quiet when it is an individual task or he does not feel like talking. |
+| 4 | What relationships/social context surround them? | He has old friends from school whose paths have drifted apart and describes his career as a lonely one because many classmates are too shy to talk to each other. |
+
+## What do they need to DO?
+
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | What do they need to do differently? | Find an indirect way to meet new people without always having to take the first step himself. |
+| 2 | What job do they want or need to get done? | Decide how to spend a long gap and find someone to talk with, share time with, or play games with instead of waiting alone. |
+| 3 | What decision do they need to make? | Decide whether to look for company such as an old friend nearby or simply accept spending the gap alone with his phone. |
+| 4 | How will we know they succeeded? | When he can meet new people easily and enjoy his free time gaps with company instead of feeling alone and tired afterward. |
+
+## What do they SEE?
+
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | What do they see in their immediate environment? | Long gaps between classes, the daily TransMilenio commute, and the video game room he used to enjoy but no longer visits. |
+| 2 | What do they see friends/peers doing? | Classmates who are shy and do not talk to each other, and old friendships fading as people find new social groups. |
+| 3 | What do they see in the market/marketplace? | Shared spaces like the library or the video game room that he can go to, but nothing that shows him who else is free at the same time. |
+| 4 | What do they see others struggling with? | First semester students who mostly only know each other through mutual friends, showing how hard it is to build new connections. |
+
+## What do they SAY?
+
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | What have we heard them say? | "It's been pretty good, but I just, I'm alone." "I don't even bother anymore." |
+| 2 | What can we imagine them saying? | "Maybe there is someone I know nearby who also has some free time right now." |
+| 3 | What do they say about their attitude in public? | He explains that he may look serious at first but is actually very different once people get to know him. |
+| 4 | What do they say about their needs? | He says something that helped him meet people indirectly would boost his own confidence. |
+
+## What do they DO?
+
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | What have we observed them doing? | Joins group projects to show he is more than just serious, avoids going home during gaps, and calls friends abroad for a short distraction. |
+| 2 | What can we imagine them doing? | Checking his phone while waiting for the next bus and deciding whether to go to the library or just stay alone on campus. |
+| 3 | What do they do to solve the problem today? | Eats lunch alone, spends his gaps on his phone, waits for the bus, or goes to the library. |
+| 4 | What do they tell others about their behaviors? | He says he has gotten used to spending most gaps alone and feels tired and unmotivated after a day spent mostly by himself. |
+
+## What do they HEAR?
+
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | What do they hear their friends/peers saying? | He rarely hears from his old friends since their schedules changed and they found new social groups over time. |
+| 2 | What do they hear from people who influence them? | An older student once introduced him to new people, and that experience helped him enjoy university a lot more. |
+| 3 | What do they hear in their environment? | Conversations among students who already know each other, usually because they share mutual friends. |
+| 4 | What media/channels influence them? | Calls with friends abroad are his main way of connecting when he feels alone, since he has no easy way to find company nearby. |
+
+## What do they THINK and FEEL?
+
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | What are their pains (fears, frustrations, anxieties)? | He feels insecure approaching new people, worries more about how he comes across than how others react, and feels alone during most gaps. |
+| 2 | What are their gains (wants, needs, hopes, dreams)? | He wants something that helps him meet people indirectly, someone to share his free time with, and a boost to his own confidence. |
+| 3 | What worries them most? | Whether the other person will actually enjoy talking with him, more than what that person thinks about him at first. |
+| 4 | What makes them feel successful/relieved? | Feeling more confident and comfortable, like the time a friend introduced him to new people in his first semester. |
+
+### Empathy Map 3 – Juan Miguel – Second-year Industrial Engineering student
+
+![juan](https://github.com/user-attachments/assets/5fd89dc8-a07c-4ad4-a05a-a25094e6f1c6)
 
 **WHO are we empathizing with?**
 
@@ -281,10 +346,10 @@ Empathy Map 2 – Juan Miguel – Second-year Industrial Engineering student
 | 3 | What worries them most? | Being the one blamed if they propose a time that ends up not working for someone else. |
 | 4 | What makes them feel successful/relieved? | Relief when someone finally breaks the stalemate and takes direct action, like calling people instead of continuing to text. |
 
-### Empathy Map 3 – Emilia – Fifth-semester Biology student
+### Empathy Map 4 – Emilia – Fifth-semester Biology student
 
-<img width="794" height="446" alt="Black and Blue Modern AI and Machine Learning Presentation" src="https://github.com/user-attachments/assets/ce4d339b-1f68-4444-8181-0904e86fc3e0" />
 
+![emilia](https://github.com/user-attachments/assets/7468bfd6-c7dc-4fe5-9ea6-f35018232a01)
 
 **WHO are we empathizing with?**
 
@@ -349,7 +414,12 @@ Empathy Map 2 – Juan Miguel – Second-year Industrial Engineering student
 | 3 | What worries them most? | Not knowing whether someone she knows might actually be available and feeling as though she is desperately searching for company if she asks too many people. |
 | 4 | What makes them feel successful/relieved? | Clearly knowing that another person is free and open to spending time together, as happened when she unexpectedly saw an available friend and they went for coffee. |
 
-### Empathy Map 4 - [User Name / Role]
+
+
+### Empathy Map 5 - [User Name / Role]
+
+![jose](https://github.com/user-attachments/assets/59af5d9f-fae6-4b0c-b7a0-afc37786695a)
+
 | Section | Description |
 |---------|--------------|
 | Says |  |
