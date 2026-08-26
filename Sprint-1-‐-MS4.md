@@ -11,18 +11,9 @@ _Short description of the proposed solution addressing the problem above._
 ## 2. Analytics Persona
 
 _Submit one extra persona for the problem. This must be an **analytics persona**, different from a prospective user persona. Use the template provided by the course (Chapter 3 of the book)._
+<img width="1522" alt="Persona4 drawio" src="https://github.com/user-attachments/assets/be650634-5de9-4050-a182-1e384b42ef3f" />
 
-| Field | Description |
-|---|---|
-| Name | |
-| Photo | |
-| Role / Type of analytics user | |
-| Goals (what decisions/insights they need) | |
-| Key Questions they need answered | |
-| Data they interact with | |
-| Tools/Frequency of use | |
-| Frustrations | |
-| Quote | |
+
 
 ## 3. PAS (Problem - Alternative - Solution) Hypotheses
 
