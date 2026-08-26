@@ -26,12 +26,10 @@ _Submit one extra persona for the problem. This must be an **analytics persona**
 
 ## 3. PAS (Problem - Alternative - Solution) Hypotheses
 
-_At least two PAS per teammate (e.g., team of 6 → at least 12 PAS)._
-
 | # | Problem | Alternative(s) | Solution |
 |---|---|---|---|
-| 1 |We believe students often have free gaps and want to spend time with someone, but they do not know who is free at the same time. |Right now, they usually text a few friends, ask in group chats, or just assume everyone is busy. | We believe the app could show which students have a free gap at the same time, making it easier to find someone without asking everyone one by one.|
-| 2 |We believe long gaps can become boring or lonely when students do not know what to do or do not have someone to spend that time with. |They normally go on their phone, study, eat alone, or wait until their next class. |We believe the app could suggest activities depending on how much free time they have, their interests, and whether they want to be alone or with someone. |
+| 1 | University students frequently lose touch with their core friend groups due to conflicting class timetables, commute times, and study blocks | Trying to coordinate meetups manually in large chat groups is tedious. Messages get buried, asking "who is free?" is frequently met with silence, and students feel ignored or discouraged from initiating social plans. | Create automated private social circles that overlay friends' recurring schedules. The platform identifies overlapping free time instantly, showing exactly when the group is available without requiring back-and-forth messaging. |
+| 2 | University events, lectures, study groups, and faculty office hours are distributed across incompatible calendar ecosystems (e.g., Microsoft Outlook for institutional email, Google Calendar for personal use). | Students end up with fragmented schedules split across multiple apps. Juggling disconnected platforms causes missed commitments, double bookings, and the manual friction of exporting .ics files or copying event details between accounts. | A unified synchronization layer that aggregates institutional Outlook invites, personal Google calendars, and local campus events into a single, consolidated timeline. Students manage their entire academic and personal life from one centralized schedule. |
 | 3 | | | |
 | 4 | | | |
 | 5 | | | |
