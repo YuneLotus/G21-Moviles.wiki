@@ -30,8 +30,8 @@ _At least two PAS per teammate (e.g., team of 6 → at least 12 PAS)._
 
 | # | Problem | Alternative(s) | Solution |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
+| 1 |We believe students often have free gaps and want to spend time with someone, but they do not know who is free at the same time. |Right now, they usually text a few friends, ask in group chats, or just assume everyone is busy. | We believe the app could show which students have a free gap at the same time, making it easier to find someone without asking everyone one by one.|
+| 2 |We believe long gaps can become boring or lonely when students do not know what to do or do not have someone to spend that time with. |They normally go on their phone, study, eat alone, or wait until their next class. |We believe the app could suggest activities depending on how much free time they have, their interests, and whether they want to be alone or with someone. |
 | 3 | | | |
 | 4 | | | |
 | 5 | | | |
