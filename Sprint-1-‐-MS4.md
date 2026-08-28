@@ -55,7 +55,7 @@ Each question indicates the data source required to answer it.
 
 | # | Question | Required data |
 |---|----------|---------------|
-| 1 | What proportion of published availability signals results in a confirmed meetup, and how does that proportion vary across time slots? | Published signals, confirmed matches, timestamp |
+| 1 | What is the average matching processing time, measured in milliseconds, when a student requests a connection?| Timestamp of match request sent, timestamp of match result returned (both in milliseconds), per request, aggregated to compute the average. |
 
 ### Type 2 — Direct user experience improvement
 
