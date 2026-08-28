@@ -51,13 +51,13 @@ _Provide the Context Canvas for the proposed solution, following the MS3-O1 temp
 The following are the 10 business questions defined for Gap, classified by type.
 Each question indicates the data source required to answer it.
 
-### Type 1 — Descriptive
+### Type 1 — App's telemetry
 
 | # | Question | Required data |
 |---|----------|---------------|
 | 1 | What proportion of published availability signals results in a confirmed meetup, and how does that proportion vary across time slots? | Published signals, confirmed matches, timestamp |
 
-### Type 2 — Diagnostic
+### Type 2 — Direct user experience improvement
 
 | # | Question | Required data |
 |---|----------|---------------|
@@ -66,7 +66,7 @@ Each question indicates the data source required to answer it.
 | 4 | Do users who receive the first signal from the other side participate more than those who must initiate contact? | Match initiator, subsequent participation rate |
 | 5 | Does physical distance within campus explain match acceptance? | Location of both users, match acceptance |
 
-### Type 3 — Predictive
+### Type 3 — New or deprecated/updated features
 
 | # | Question | Required data |
 |---|----------|---------------|
@@ -74,13 +74,13 @@ Each question indicates the data source required to answer it.
 | 7 | Which users are at highest risk of abandoning the app after a streak of attempts without a meetup? | Attempt sequence per user, last active session |
 | 8 | Which time slots are expected to reach sufficient critical mass of available users next week? | Uploaded schedules, historical availability per slot |
 
-### Type 4 — Prescriptive
+### Type 4 — Benefits from data
 
 | # | Question | Required data |
 |---|----------|---------------|
 | 9 | At which point in the flow should the app suggest a concrete activity in order to reduce drop-off between acceptance and meetup? | Drop-off point in the flow, effect of previous suggestions |
 
-### Type * — Not answerable with available data
+### Type * — Combination of two or more types
 
 | # | Question | Reason |
 |---|----------|--------|
