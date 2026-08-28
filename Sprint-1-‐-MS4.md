@@ -78,7 +78,7 @@ Each question indicates the data source required to answer it.
 
 | # | Question | Required data |
 |---|----------|---------------|
-| 9 | At which point in the flow should the app suggest a concrete activity in order to reduce drop-off between acceptance and meetup? | Drop-off point in the flow, effect of previous suggestions |
+| 9 | Of the students with a gap during lunch time, how many end up going to a restaurant proposed by Gap? |Registered gap start and end time per student, lunch time window (e.g. 12-2pm), proposed activity type (restaurant/food), attend confirmation per match, aggregated per day. |
 
 ### Type * — Combination of two or more types
 
