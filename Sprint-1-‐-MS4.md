@@ -62,7 +62,7 @@ Each question indicates the data source required to answer it.
 | # | Question | Required data |
 |---|----------|---------------|
 | 2 | What percentage of match requests result in a completed match? | Match request sent per student, match result (successful/no match found) per request, aggregated per day. |
-| 3 | How long does it take, on average, for a student to get a match after requesting one? |Timestamp of match request sent, timestamp of match result delivered, per request. |
+| 3 | For a student who just requested a match, how long will they have to wait to get a result? |Timestamp of match request sent, timestamp of match result delivered, per request. |
 | 4 | Do users who receive the first signal from the other side participate more than those who must initiate contact? | Match initiator, subsequent participation rate |
 | 5 | Does physical distance within campus explain match acceptance? | Location of both users, match acceptance |
 
