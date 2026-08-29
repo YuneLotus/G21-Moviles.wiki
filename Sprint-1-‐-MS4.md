@@ -44,7 +44,8 @@ _Submit one extra persona for the problem. This must be an **analytics persona**
 
 _Provide the Context Canvas for the proposed solution, following the MS3-O1 template. Include all required sections (actors, environment, technology, constraints, etc.)._
 
-`[Context Canvas image/diagram placeholder]`
+<img width="2398" height="1321" alt="contextcanvas_final" src="https://github.com/user-attachments/assets/b709eddc-4304-435b-a114-d0878ed9aef6" />
+
 
 ## 5. Business Questions
 
