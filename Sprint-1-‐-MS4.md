@@ -42,9 +42,9 @@ _Submit one extra persona for the problem. This must be an **analytics persona**
 
 ## 4. Context Canvas
 
-_Provide the Context Canvas for the proposed solution, following the MS3-O1 template. Include all required sections (actors, environment, technology, constraints, etc.)._
+Context Canvas for the proposed solution (actors, environment, technology, constraints).
 
-<img width="4100" height="1221" alt="contextcanvas_final" src="https://github.com/user-attachments/assets/b709eddc-4304-435b-a114-d0878ed9aef6" />
+<img width="5100" height="921" alt="contextcanvas_final" src="https://github.com/user-attachments/assets/b709eddc-4304-435b-a114-d0878ed9aef6" />
 
 [contextcanvas_final.drawio](https://github.com/user-attachments/files/31581208/contextcanvas_final.drawio)
 
