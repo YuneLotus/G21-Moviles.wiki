@@ -498,19 +498,10 @@ _Team of 6: at least 12 quality scenarios. Format: Scenario Name, Quality Attrib
 | 11 |  |  |  |  |  |
 | 12 |  |  |  |  |  |
 
----
-
-## 10. Business Model and Value Proposition (Canvas)
-
-_Include the Business Model Canvas and/or Value Proposition Canvas for the solution._
-
-`[Business Model Canvas image placeholder]`
-
-`[Value Proposition Canvas image placeholder]`
 
 ---
 
-## 11. Ethics Video
+## 10. Ethics Video
 
 _Link to the 5-10 minute team video on ethical considerations for this sprint._
 
@@ -518,7 +509,7 @@ _Link to the 5-10 minute team video on ethical considerations for this sprint._
 
 ---
 
-## 12. Repository Evidence / Collaboration
+## 11. Repository Evidence / Collaboration
 
 _Include evidence of repository management and collaboration practices: issues, milestones, Kanban board/project, pull requests, verbose commits, etc._
 
