@@ -72,6 +72,7 @@ over before anything is confirmed. When those friends are unavailable, the
 search stops there. Shared calendars solve a different problem: they show what
 is already scheduled, not who is free right now and open to company, and they
 still require someone to take the initiative. 
+
 Gap's specific promise is that a student never has to expose themselves to a
 personal rejection to use a gap well. Availability is published only for the
 duration of that gap and only to the audience the student chooses. Accounts are
