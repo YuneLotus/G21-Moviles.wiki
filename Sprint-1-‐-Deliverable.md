@@ -18,11 +18,69 @@ These base features are paired with smart, data driven features from the same br
 
 
 ### 1.3 Revenue Model
-_Describe how the solution would generate revenue (e.g., freemium, subscription, ads, marketplace commission, etc.)._
+
+Gap depends on network effects: the app only works if enough students in the
+same place publish their availability at the same time. Charging students for
+access would break exactly that, since every student who does not pay is a
+student someone else cannot match with. For that reason the individual user is
+never the primary payer. Revenue comes from the actors who benefit from the
+connections Gap produces.
+
+**Institutional licensing (primary).** The university pays an annual license per
+active student to deploy Gap under its own institutional email domain. The
+incentive is direct: social isolation during the first semesters is a known
+driver of dropout, and Bienestar Universitario currently has no instrument to
+detect or act on it. Gap gives the institution both an intervention and, through
+BQ 11, aggregated evidence of when and where students are free on campus, which
+informs decisions about opening spaces and scheduling activities.
+
+**Promoted activities for student organizations (secondary).** When no social
+match is found, Gap already suggests clubs, one-time events, and individual
+activities filtered by gap duration and interests. Student organizations and
+campus services can pay to have their events prioritized within that suggestion
+feed, reaching students precisely during the window when they are free, nearby,
+and looking for something to do. Promoted entries are always labeled as such and
+are still filtered by relevance, so a paid placement never overrides the
+duration and interest match.
+
+**Optional premium tier (tertiary).** Non-essential conveniences (extended gap
+history, additional visibility audiences, richer profile customization) are sold
+as an individual subscription. Every feature that affects whether a match can
+happen at all stays free, so the paid tier never fragments the availability
+network.
+
+The team explicitly rejects two models that are common in this space. Selling
+individual behavioral or location data is incompatible with the granular,
+time-bounded visibility control described in PAS 8, which is the reason students
+would trust the app with their availability in the first place. General
+third-party advertising is also rejected: a gap is short, and interrupting it
+with unrelated ads would directly undermine the value the app is meant to
+deliver.
 
 ### 1.4 Value Proposition
-_Describe the compelling value proposition of the solution for its target users._
 
+For university students who spend their free-time gaps alone, the obstacle is
+not the absence of people nearby. It is that no one knows who else is free, and
+that being the one to reach out first carries the risk of being ignored. Gap
+makes availability visible without anyone having to ask, and turns the activity
+itself into the invitation, so a student can join a plan instead of having to
+approach a person.
+
+The current alternative is to message one or two close friends in a group chat
+and wait. That process is slow, replies arrive unevenly, and the gap is often
+over before anything is confirmed. When those friends are unavailable, the
+search stops there. Shared calendars solve a different problem: they show what
+is already scheduled, not who is free right now and open to company, and they
+still require someone to take the initiative.
+
+Gap's specific promise is that a student never has to expose themselves to a
+personal rejection to use a gap well. Availability is published only for the
+duration of that gap and only to the audience the student chooses. Accounts are
+verified through institutional email and profiles surface shared context, so an
+approach is never toward a complete stranger. Every meetup has a built-in
+ending, which removes the anxiety of deciding when it is over. And when no match
+happens, the gap still ends with something worth doing, because being alone by
+choice is a valid outcome and only an empty gap is a failure.
 ---
 
 ## 2. PAS (Problems, Alternatives, Solutions)
