@@ -71,8 +71,7 @@ and wait. That process is slow, replies arrive unevenly, and the gap is often
 over before anything is confirmed. When those friends are unavailable, the
 search stops there. Shared calendars solve a different problem: they show what
 is already scheduled, not who is free right now and open to company, and they
-still require someone to take the initiative.
-
+still require someone to take the initiative. 
 Gap's specific promise is that a student never has to expose themselves to a
 personal rejection to use a gap well. Availability is published only for the
 duration of that gap and only to the audience the student chooses. Accounts are
@@ -81,6 +80,7 @@ approach is never toward a complete stranger. Every meetup has a built-in
 ending, which removes the anxiety of deciding when it is over. And when no match
 happens, the gap still ends with something worth doing, because being alone by
 choice is a valid outcome and only an empty gap is a failure.
+
 ---
 
 ## 2. PAS (Problems, Alternatives, Solutions)
