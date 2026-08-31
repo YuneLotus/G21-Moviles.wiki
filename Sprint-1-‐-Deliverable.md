@@ -483,23 +483,26 @@ _Team of 6: at least 3 prospective personas + 1 analytics persona (4 total)._
 
 _14 business questions total, distributed as: at least 2 type 1, 4 type 2, 4 type 3, 2 type 4, 2 type 5._
 
-| # | Type | Business Question |
-|---|------|--------------------|
+## 6. Business Questions
+
+_14 business questions total, distributed as: at least 2 type 1, 4 type 2, 4 type 3, 2 type 4, 2 type *._
+
+| # | Business Question | Type | Data Source | Rationale |
+|---|-------------------|------|-------------|-----------|
 | 1 | Which calendar provider fails to synchronize most often? | Type 1 | Sync service logs: provider, error code, timestamp | The subject is the system reporting on itself. Developers consume the answer to fix a connector, not to redesign anything users see. |
-| 2 | Type 1 |  |
+| 2 | At which step of institutional email verification do accounts most often fail to complete, and with which error? | Type 1 | Verification flow logs: step reached, error code, retry attempts, time to completion | The system reporting on its own onboarding process. The consumer is the development team and the decision is where to fix the verification connector. Nothing the student sees is redesigned. |
 | 3 | At which step do students most often leave the gap-publishing process? | Type 2 | Screen and event tracking across the publishing flow | Points to friction inside a flow that already exists. The decision is how to simplify that flow. |
 | 4 | How long after a gap starts do students open the app? | Type 2 | Imported schedules + session start events | Shows whether the app reaches students while the gap is still usable. The decision is when to prompt within the current experience. |
 | 5 | Which gap durations most often end without a match? | Type 2 | Published gaps (duration) + match outcomes | Tunes how the existing matching experience behaves for short and long gaps. No new functionality is implied. |
 | 6 | Which parts of the app do students spend the most time in during a gap? | Type 2 | Screen-level time and navigation events | Reveals where attention actually goes inside the current interface, guiding what to prioritize on screen. |
 | 7 | Which connection method leads to more accepted meetups: open plans or direct invitations? | Type 3 | Match events labeled by connection mechanism + acceptance outcome | Two competing mechanisms; the answer decides which one is reinforced and which may be deprecated. |
-| 8 | Which GAPS features do students stop using after their first week? | Type 3 | Feature usage events per user cohort over time | The answer decides whether a feature is kept, reworked, or removed. |
+| 8 | Which Gap features do students stop using after their first week? | Type 3 | Feature usage events per user cohort over time | The answer decides whether a feature is kept, reworked, or removed. |
 | 9 | Which visibility option leads to the most accepted connections? | Type 3 | Visibility configuration per published gap + accepted connections | Determines whether visibility options are kept, changed, or reduced. |
-| 10 | Type 3 |  |
+| 10 | Which published gaps do students cancel or let expire without acting on them, and what do those gaps have in common? | Type 3 | Published gaps + cancellation and expiry events + gap attributes (duration, visibility audience, location, time of day) | Cancelled and expired gaps are already observable today. The answer decides whether publishing needs to be reworked, whether some visibility options should be deprecated, or whether a reminder mechanism has to be added. |
 | 11 | When and where do the most students have free time on campus? | Type 4 | Aggregated imported schedules + location of published gaps | The consumer is campus administration and student organizations. The decision — where to open spaces, when to program activities — happens entirely outside the app. |
-| 12 | Type 4 |  |
+| 12 | Which faculties and semesters concentrate the highest amount of unmatched free time on campus? | Type 4 | Aggregated published gaps + match outcomes, joined with faculty and semester from the verified institutional profile | The consumer is Bienestar Universitario, not the app. The decision — which cohorts to target with wellbeing programming and where to concentrate resources — happens entirely outside Gap. Data is aggregated by cohort, never individual. |
 | 13 | Which interests are shared by the largest groups of students who are free at the same time? | Type * | User interest profiles + overlapping gap windows | Combines Type 2 and Type 4: it improves recommendations and group suggestions inside the app, and the aggregated interest clusters are valuable to clubs planning their offering. |
-| 14 | Type 5 |  |
-
+| 14 | Which campus locations are suggested often but rarely accepted by students with a mobility preference set? | Type * | Location suggestions + acceptance outcomes, filtered by private mobility preference, joined with publicly available campus accessibility data | Combines Type 2 and Type 4. Inside the app it recalibrates which locations are ever suggested to these students, addressing PAS 12. Outside it, the aggregated mismatch between suggested and accepted locations is evidence campus administration can use to prioritize accessibility work. |
 ---
 
 ## 7. VD Map (Visualization-Data Map) * se debe actualizar con las nuevas BQ
