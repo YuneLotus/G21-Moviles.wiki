@@ -61,44 +61,14 @@ Context Canvas for the proposed solution (actors, environment, technology, const
 
 _Team of 6: at least 3 prospective personas + 1 analytics persona (4 total)._
 
-### Persona 1 (Prospective)
-| Field | Description |
-|-------|--------------|
-| Name |  |
-| Photo |  |
-| Age |  |
-| Occupation |  |
-| Bio |  |
-| Goals |  |
-| Frustrations |  |
-| Technology Use |  |
-| Quote |  |
+### Persona 1 
+<img width="750"  alt="Persona1 drawio (1)" src="https://github.com/user-attachments/assets/84a7cffc-07b5-40d9-88f7-860cc6272e50" />
 
-### Persona 2 (Prospective)
-| Field | Description |
-|-------|--------------|
-| Name |  |
-| Photo |  |
-| Age |  |
-| Occupation |  |
-| Bio |  |
-| Goals |  |
-| Frustrations |  |
-| Technology Use |  |
-| Quote |  |
+### Persona 2 
+<img width="750"  alt="MS3_Personas-Persona 2 - Design student drawio" src="https://github.com/user-attachments/assets/779ef73f-6e14-455a-ba35-bc32dc391c2c" />
 
-### Persona 3 (Prospective)
-| Field | Description |
-|-------|--------------|
-| Name |  |
-| Photo |  |
-| Age |  |
-| Occupation |  |
-| Bio |  |
-| Goals |  |
-| Frustrations |  |
-| Technology Use |  |
-| Quote |  |
+### Persona 3 
+<img width="750"  alt="MS3_Personas-Persona 1 - Juan Jose drawio" src="https://github.com/user-attachments/assets/3b4c9873-91af-4efa-95d2-361d601eb24c" />
 
 ### Persona 4 (Analytics Persona)
 
