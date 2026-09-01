@@ -525,19 +525,19 @@ _The VD Map must display all 14 business questions above, and the data sources m
 _Team of 6: at least 12 functional scenarios. Format: User Action, System Response, Execution Context._
 
 | # | User Action | System Response | Execution Context |
-|---|--------------|-------------------|---------------------|
-| 1 |  |  |  |
-| 2 |  |  |  |
-| 3 |  |  |  |
-| 4 |  |  |  |
-| 5 |  |  |  |
-| 6 |  |  |  |
-| 7 |  |  |  |
-| 8 |  |  |  |
-| 9 |  |  |  |
-| 10 |  |  |  |
-| 11 |  |  |  |
-| 12 |  |  |  |
+|---|---|---|---|
+| 1 | Laura Gómez publishes her current free-time gap because she wants to spend it with someone. | Gap publishes her availability for the selected time and makes it visible to students who fit her visibility preferences. | Laura has just finished class and has almost three hours before her next lab. She wants company but does not want to text several friends one by one to ask who is free. |
+| 2 | Laura Gómez checks which of her friends are free during her current gap. | Gap compares Laura's availability with her friends' schedules and shows the people whose free time overlaps with hers. | Laura already has friends she would like to see, but because of her irregular class and lab schedule, she usually does not know who is actually free at the same time. |
+| 3 | Valentina Rojas checks when the members of her friend group are free at the same time. | Gap compares the group's schedules and shows the time periods where the highest number of members have overlapping availability. | Valentina usually organizes plans with several friends. Right now, they depend on WhatsApp messages and schedule screenshots, which makes finding a time that works for everyone slow and confusing. |
+| 4 | Juan José Pérez creates an Open Table at the place where he is already sitting. | Gap creates a temporary Open Table with its location, remaining duration, and optional activity, making it visible to compatible students nearby. | Juan has a 90-minute gap and would like company, but inviting someone directly or approaching a stranger makes him uncomfortable. Creating an Open Table lets him show that he is open to company without having to contact someone first. |
+| 5 | Juan José Pérez joins an Open Table created by another student. | Gap confirms that Juan joined the table and shows him the location, remaining time, activity, and basic information needed to find the other student. | Juan has a long gap and sees an Open Table nearby that fits his available time. Joining an interaction that someone else already opened feels easier for him than starting one himself. |
+| 6 | Laura Gómez chooses who can see the gap she is publishing. | Gap applies the selected privacy settings and only shows Laura's availability to the audience she selected, such as friends or students with shared university context. | Laura wants to find company but does not feel comfortable showing her availability to every student on campus. She wants control over who can discover that she is free. |
+| 7 | Juan José Pérez checks what he has in common with another student before deciding to join them. | Gap shows limited shared information such as interests, faculty, classes, clubs, or mutual connections. | Juan is interested in meeting someone new, but approaching a complete stranger feels uncomfortable. Knowing that they have something in common makes the interaction feel safer and gives him an easier way to start talking. |
+| 8 | Valentina Rojas creates an open lunch plan during a free period she shares with several friends. | Gap creates the plan with its activity, time, location, and available spots, and makes it visible to the friends Valentina selected. | Valentina notices that several people in her group are free around lunchtime. Instead of starting another long group-chat conversation, she creates one clear plan that everyone can join. |
+| 9 | Laura Gómez connects her university calendar to Gap. | Gap imports her classes and labs, organizes them into her weekly schedule, and identifies the free periods between them. | Laura has an irregular Biology schedule with classes and long lab sessions throughout the day. She wants Gap to detect her gaps automatically instead of having to enter or calculate them every time. |
+| 10 | Juan José Pérez asks for help starting a conversation after joining a plan with someone new. | Gap generates a short icebreaker based on information the two students have in common, such as an interest, class, program, or activity. | Juan and another student have already agreed to meet, but they have never spoken before. The hardest part for Juan is starting the interaction, so having a simple conversation starter reduces that pressure. |
+| 11 | Valentina Rojas publishes a free-time gap she will have the next day. | Gap saves the future availability and makes it visible to the audience Valentina selected before the gap begins. | Valentina already knows she will be free from 1:00 PM to 3:00 PM tomorrow. She wants to give her friends enough time to notice the overlap and organize something before everyone makes other plans. |
+| 12 | Laura Gómez stops sharing her availability after deciding she wants to spend the rest of the gap alone. | Gap removes her active availability immediately and stops showing her as available to other students. | Laura originally wanted company, but after spending some time studying she decides she would rather stay alone. Since being alone is sometimes her preference, she needs to be able to leave the social flow at any moment without having to explain why. |
 
 ---
 
