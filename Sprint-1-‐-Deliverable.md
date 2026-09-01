@@ -121,17 +121,20 @@ Context Canvas for the proposed solution (actors, environment, technology, const
 _Team of 6: at least 3 prospective personas + 1 analytics persona (4 total)._
 
 ### Persona 1 
-<img width="750"  alt="Persona1 drawio (1)" src="https://github.com/user-attachments/assets/84a7cffc-07b5-40d9-88f7-860cc6272e50" />
+<img width="750" alt="Persona1 drawio (3)" src="https://github.com/user-attachments/assets/54661651-998a-4003-8db1-50aff9b15684" />
+
 
 ### Persona 2 
-<img width="750"  alt="MS3_Personas-Persona 2 - Design student drawio" src="https://github.com/user-attachments/assets/779ef73f-6e14-455a-ba35-bc32dc391c2c" />
+<img width="750" alt="Persona2 drawio" src="https://github.com/user-attachments/assets/71047325-c9b9-4491-ac5a-0b26d9e417ab" />
+
 
 ### Persona 3 
-<img width="750"  alt="MS3_Personas-Persona 1 - Juan Jose drawio" src="https://github.com/user-attachments/assets/3b4c9873-91af-4efa-95d2-361d601eb24c" />
+<img width="750" alt="Persona3- Juan Jose drawio" src="https://github.com/user-attachments/assets/dfacaffe-d5c5-44d8-b3ab-c4eb2941548b" />
+
 
 ### Persona 4 (Analytics Persona)
 
-<img width="1522" alt="Persona4 drawio" src="https://github.com/user-attachments/assets/be650634-5de9-4050-a182-1e384b42ef3f" />
+<img width="750" alt="Persona4 drawio" src="https://github.com/user-attachments/assets/be650634-5de9-4050-a182-1e384b42ef3f" />
 
 ---
 
