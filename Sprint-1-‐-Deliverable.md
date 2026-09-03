@@ -547,21 +547,20 @@ _The VD Map must display all 14 business questions above, and the data sources m
 ## 9. Quality Scenarios
 
 _Team of 6: at least 12 quality scenarios. Format: Scenario Name, Quality Attribute, App Status and Context, Change in Context, System Reaction._
-
-| # | Scenario Name | Quality Attribute | App Status and Context | Change in Context | System Reaction |
-|---|-----------------|---------------------|---------------------------|----------------------|--------------------|
-| 1 |  |  |  |  |  |
-| 2 |  |  |  |  |  |
-| 3 |  |  |  |  |  |
-| 4 |  |  |  |  |  |
-| 5 |  |  |  |  |  |
-| 6 |  |  |  |  |  |
-| 7 |  |  |  |  |  |
-| 8 |  |  |  |  |  |
-| 9 |  |  |  |  |  |
-| 10 |  |  |  |  |  |
-| 11 |  |  |  |  |  |
-| 12 |  |  |  |  |  |
+| Scenario Name | Quality Attribute | App Status and Context | Change in Context | System Reaction |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Instant Free-Gap Discovery** | **Performance** | The student is on campus with the app running in the background under normal cellular or Wi-Fi connectivity. | The student finishes class, opens the app, and taps the "Free Right Now" feed to see who is available. | The system queries mutual friends' overlapping schedules and displays the list of available peers and general campus zones in **less than 1.2 seconds** |
+| **2. Spontaneous Free-Time Toggle** | **Usability** | The student has the app open on her phone while walking out of an early biology lab. | The student decides to announce she is free for the next 45 minutes by activating a quick status broadcast. | The system enables and broadcasts her free status to mutual contacts in under 2 taps and 4 seconds of user effort. |
+| **3. Zone-Level Privacy Shielding** | **Privacy** | The user has active location permissions enabled and is marked as "Free on Campus" during an afternoon gap. | An approved contact views the user's current status and campus availability on the discovery feed. | The system displays only general zones ( Central Library, Engineering Labs, etc), completely omitting raw GPS coordinates from network payloads and API responses. |
+| **4. Dismissal Hour Traffic Surge** | **Scalability** | The backend is operating at standard daytime capacity | At 1:50, thousands of students across campus finish classes simultaneously, causing a spike in concurrent queries within 3 minutes. | The infrastructure automatically balances the load and serves cached schedule snapshots, maintaining 0% dropped requests. |
+| **5. Campus Wi-Fi Blindspot Resilience** | **Offline Resilience** | The student is browsing friends' schedules while moving through campus buildings. | Network connection drops abruptly | The app immediately displays cached schedule data with a "Last updated" timestamp without freezing or crashing, queues any outgoing interaction pings, and automatically resyncs within 2 seconds of signal restoration. |
+| **6. All-Day Passive Battery Efficiency** | **Energy Efficiency** | The app is installed on a student's phone, running background services for geofence | The student moves across campus between classes over an **8-hour period** with typical device usage. | The system relies on passive OS geofencing and push triggers instead of continuous GPS polling, consuming less than 3% of total battery discharge across the 8-hour period. |
+| **7. Academic Schedule Ingestion** | **Interoperability** | The student is setting up their profile during the first week of the semester. | The student imports an institutional `.ics` calendar file or links their Google Calendar containing a full semester schedule. | The system parses recurring classes, extracts mutual free gap intervals across the entire semester, and updates the profile in under 9 seconds. |
+| **8. Institutional Domain Validation** | **Security** | A new user opens the registration screen on the mobile app. | The user attempts to register an account using an unverified personal email instead of the required university email domain. | The system rejects the registration attempt in under 1 second, displays a clear explanation requiring institutional domain verification, and prevents unverified access to campus student listings. |
+| **9. Extensible Activity Tagging** | **Modifiability** | The system is in active production with existing logic matching students by schedule overlap. | The engineering team needs to introduce a new matching filter into the domain and data layer. | Developers integrate the new activity category and its corresponding query filter without modifying or breaking existing schedule-overlap algorithms, completing the change in less than 8 hours. |
+| **10. Lunch-Hour Operational Uptime** | **Availability** | The cloud backend is serving requests during peak coordination hours on a weekday (11:00 AM – 2:00 PM). | One of the primary backend application instances experiences an unexpected process crash. | The health-checking load balancer detects failure and redirects all incoming student requests to healthy standby replicas within 30 seconds. |
+| **11. Instant Privacy Blacklist / Blocking** | **Safety** | A student is visible to their classmates during common free gaps. | The student receives an unwanted interaction ping and selects "Hide my schedule from [User X]". | The system immediately updates access control rules in under 500 ms, removing the student from User X’s availability feed and blocking all future invitations. |
+| **12. Real-Time Gap Alert Dispatch** | **Responsiveness** | The student’s mutual friends have the app in the background with notifications enabled during campus hours. | A student marks herself as "Free for the next 45 minutes at the Terrace". | The system matches nearby mutual contacts and delivers an actionable push notification to their devices in less than 2.5 seconds. |
 
 
 ---
