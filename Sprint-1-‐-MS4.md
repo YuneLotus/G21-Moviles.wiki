@@ -44,9 +44,12 @@ _Submit one extra persona for the problem. This must be an **analytics persona**
 
 Context Canvas for the proposed solution (actors, environment, technology, constraints).
 
-<img width="9100" height="921" alt="contextcanvas_final" src="https://github.com/user-attachments/assets/b709eddc-4304-435b-a114-d0878ed9aef6" />
 
-[contextcanvas_final.drawio](https://github.com/user-attachments/files/31581208/contextcanvas_final.drawio)
+
+<img width="2398" height="1267" alt="contextcanvas_final" src="https://github.com/user-attachments/assets/51b3bcfd-0bef-4c1b-9132-0bb3f66be277" />
+
+
+[contextcanvas_final.drawio](https://github.com/user-attachments/files/31849131/contextcanvas_final.drawio)
 
 
 ## 5. Business Questions
