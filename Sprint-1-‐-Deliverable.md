@@ -109,10 +109,12 @@ choice is a valid outcome and only an empty gap is a failure.
 
 Context Canvas for the proposed solution (actors, environment, technology, constraints).
 
-<img width="9100" height="921" alt="contextcanvas_final" src="https://github.com/user-attachments/assets/b709eddc-4304-435b-a114-d0878ed9aef6" />
 
-[contextcanvas_final.drawio](https://github.com/user-attachments/files/31581208/contextcanvas_final.drawio)
+<img width="6398" height="867" alt="contextcanvas_final" src="https://github.com/user-attachments/assets/5eb08b3f-a885-4a63-b0ce-f832ae4dd7fd" />
 
+
+
+[contextcanvas_final.drawio](https://github.com/user-attachments/files/31849570/contextcanvas_final.drawio)
 
 ---
 
