@@ -44,9 +44,7 @@ _Submit one extra persona for the problem. This must be an **analytics persona**
 
 Context Canvas for the proposed solution (actors, environment, technology, constraints).
 
-
-
-<img width="2398" height="1267" alt="contextcanvas_final" src="https://github.com/user-attachments/assets/51b3bcfd-0bef-4c1b-9132-0bb3f66be277" />
+<img width="2398" height="1267" alt="contextcanvas_final" src="https://github.com/user-attachments/assets/84e8c03c-f1b6-48d9-bbe5-0065896eed42" />
 
 
 [contextcanvas_final.drawio](https://github.com/user-attachments/files/31849131/contextcanvas_final.drawio)
