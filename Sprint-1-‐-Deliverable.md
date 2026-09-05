@@ -506,7 +506,10 @@ _Link to the 5-10 minute team video on ethical considerations for this sprint._
 
 ## 11. Repository Evidence and Collaboration
 
+
 The team used **GitHub Issues, Milestones, and a GitHub Projects Kanban board** to organize, distribute, and track the work completed during the sprint.
+
+**Kanban Board:** https://github.com/users/YuneLotus/projects/4
 
 A total of **37 issues** were created. Of these, **36 were individual issues**, with **6 tasks assigned to each of the six team members**, and **1 additional group issue assigned to the entire team** for the final repository evidence and collaboration review.
 
@@ -520,8 +523,6 @@ The individual issues were distributed according to the main areas of the delive
 This distribution gave each team member a clear set of responsibilities while still including review activities between members. Several tasks specifically involved reviewing or validating another team member's work, which helped maintain consistency between the different sections of the deliverable.
 
 The team also used the **GitHub Projects Kanban board** to visualize the workflow and overall progress of the sprint. Issues were placed on the board according to their current status, making it easier to identify pending work, tasks in progress, and completed tasks. This provided a shared view of the order and progress of the work throughout the sprint.
-
-**Kanban Board:** https://github.com/users/YuneLotus/projects/4
 
 Finally, the team created one **group issue, “Repository Evidence & Collaboration Review,” assigned to all six members**. This issue was used to coordinate the final review of the repository and verify that the Kanban board, milestones, issues, and other required collaboration evidence were complete and organized for the final deliverable.
 
