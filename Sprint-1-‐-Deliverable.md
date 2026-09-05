@@ -142,347 +142,276 @@ _Team of 6: at least 3 prospective personas + 1 analytics persona (4 total)._
 
 ## 5. Empathy Maps
 
-### Empathy Map 1 – William – First semester student
+**Empathy Map #1 – José Cuartas**
 
-<img width="650" height="1000" alt="Empathy map Nicolas Godoy" src="https://github.com/user-attachments/assets/a6f46fff-9518-402a-ac5c-b5d3afc229df" />
+<img src="https://github.com/user-attachments/assets/56288747-78cd-4564-b89e-630df05304a4" width="500" alt="1">
 
 
-**WHO are we empathizing with?**
-
-| # | Question | Answer |
-|---|---|---|
-| 1 | Who is the person we want to understand? | A university student of first semester who regularly has free-time gaps between classes and often ends up spending them alone. |
-| 2 | What is the situation they are in? | They have two to four hours of unstructured time between classes/labs, and either don't know who else is free or feel too shy to reach out. |
-| 3 | What is their role in the situation? | They are a passive participant, waiting to be included rather than actively initiating social contact. |
-| 4 | What relationships/social context surround them? | They belong to one or more friend groups, but coordinating with them is slow, and building new connections outside those groups feels risky. |
-
-**What do they need to DO?**
+### WHO are we empathizing with?
 
 | # | Question | Answer |
 |---|---|---|
-| 1 | What do they need to do differently? | Take the first step to reach out to someone, or find a low-risk way to discover who else is available nearby. |
-| 2 | What job do they want or need to get done? | Fill long gaps with meaningful company or activity instead of passing time alone on their phone. |
-| 3 | What decision do they need to make? | Whether to message a friend, wait passively, or settle for a solo activity (library, food, phone). |
-| 4 | How will we know they succeeded? | When they consistently find company or a satisfying activity during gaps instead of defaulting to isolation. |
+| 1 | Who is the person we want to understand? | A second-semester Systems Engineering student who comes from outside Bogota and commutes daily by TransMilenio. |
+| 2 | What is the situation they are in? | He has two to three long gaps a week with no one to talk to, sometimes broken up by a brief run in with someone he knows. |
+| 3 | What is their role in the situation? | He helps others interact during group activities, but withdraws and stays quiet during individual tasks or when he does not feel like talking. |
+| 4 | What relationships/social context surround them? | Old friendships have faded since many classmates are too shy to talk to each other, and his one attempt to reconnect with a classmate was not reciprocated. |
 
-**What do they SEE?**
-
-| # | Question | Answer |
-|---|---|---|
-| 1 | What do they see in their immediate environment? | Classmates chatting in groups, empty benches, crowded common areas, and people already paired up. |
-| 2 | What do they see friends/peers doing? | Friends posting in WhatsApp group chats trying to coordinate plans that take days to finalize. |
-| 3 | What do they see in the market/marketplace? | General-purpose apps (WhatsApp, calendars) but nothing built specifically to match people's free time on campus. |
-| 4 | What do they see others struggling with? | Other students also waiting for someone else to propose a time or a plan, creating a stall in coordination. |
-
-**What do they SAY?**
+### What do they need to DO?
 
 | # | Question | Answer |
 |---|---|---|
-| 1 | What have we heard them say? | "Who's free right now?" "I don't want to be the one who suggests something and gets left hanging." |
-| 2 | What can we imagine them saying? | "I wish there was an easier way to know who's around during this gap." |
-| 3 | What do they say about their attitude in public? | "It's fine, I don't mind being alone" (even when it bothers them privately). |
-| 4 | What do they say about their needs? | "I'd rather meet someone through a shared interest than approach a total stranger." |
+| 1 | What do they need to do differently? | Find an indirect way to meet new people, ideally through someone else introducing him rather than approaching strangers himself. |
+| 2 | What job do they want or need to get done? | Fill his long gaps with company instead of spending them alone on his phone or at the library. |
+| 3 | What decision do they need to make? | Whether to keep waiting for someone else to make the introduction, or take the first step himself despite feeling insecure about it. |
+| 4 | How will we know they succeeded? | When he can meet new people easily and feels confident afterward, instead of tired and unmotivated. |
 
-**What do they DO?**
-
-| # | Question | Answer |
-|---|---|---|
-| 1 | What have we observed them doing? | Messaging one or two close friends first, and stopping the search if those friends are unavailable. |
-| 2 | What can we imagine them doing? | Scrolling their phone, going to the library, or eating alone while waiting for the next class. |
-| 3 | What do they do to solve the problem today? | Occasionally calling friends abroad or joining group projects to build visibility with classmates. |
-| 4 | What do they tell others about their behaviors? | They downplay it, telling others they "don't mind" being alone to avoid seeming needy. |
-
-**What do they HEAR?**
+### What do they SEE?
 
 | # | Question | Answer |
 |---|---|---|
-| 1 | What do they hear their friends/peers saying? | "Who's free?" messages that go unanswered for hours in the group chat. |
-| 2 | What do they hear from people who influence them? | Classmates casually mentioning plans they were not included in. |
-| 3 | What do they hear in their environment? | Conversations and laughter from groups nearby, reinforcing their sense of exclusion. |
-| 4 | What media/channels influence them? | Social media showing peers' active social lives, which can amplify feelings of isolation. |
+| 1 | What do they see in their immediate environment? | Long gaps between classes, the bus stop while waiting to get home, and the library where he spends time alone. |
+| 2 | What do they see friends/peers doing? | Classmates who are shy and rarely start conversations with people outside their own group. |
+| 3 | What do they see in the market/marketplace? | General messaging apps that let him contact people he already knows, but nothing that helps him meet people open to new connections. |
+| 4 | What do they see others struggling with? | Other classmates who also seem too shy to talk to people outside their circle. |
 
-**What do they THINK and FEEL?**
-
-| # | Question | Answer |
-|---|---|---|
-| 1 | What are their pains (fears, frustrations, anxieties)? | Fear that reaching out to someone new will be awkward or unwelcome; frustration at slow, unreliable coordination via chat. |
-| 2 | What are their gains (wants, needs, hopes, dreams)? | Wants a low-friction way to find company or activities without having to take the first social step. |
-| 3 | What worries them most? | Being perceived as "desperate" for company if they message too many people. |
-| 4 | What makes them feel successful/relieved? | Unexpectedly running into an available friend, or being introduced to new people through a mutual connection. |
-
-### Empathy Map 2 – Juan José – Second semester student
-
-![jose](https://github.com/user-attachments/assets/59af5d9f-fae6-4b0c-b7a0-afc37786695a)
-
-
-## WHO are we empathizing with?
-
-| # | Question | Answer |
-|---|----------|--------|
-| 1 | Who is the person we want to understand? | A second semester Systems Engineering student who commutes daily from far away by TransMilenio and has several free time gaps between classes. |
-| 2 | What is the situation they are in? | He often has one or two long gaps between classes and spends most of that time alone since many of his old friends have drifted into different groups. |
-| 3 | What is their role in the situation? | He tries to be helpful and social in group activities, but tends to withdraw and stay quiet when it is an individual task or he does not feel like talking. |
-| 4 | What relationships/social context surround them? | He has old friends from school whose paths have drifted apart and describes his career as a lonely one because many classmates are too shy to talk to each other. |
-
-## What do they need to DO?
-
-| # | Question | Answer |
-|---|----------|--------|
-| 1 | What do they need to do differently? | Find an indirect way to meet new people without always having to take the first step himself. |
-| 2 | What job do they want or need to get done? | Decide how to spend a long gap and find someone to talk with, share time with, or play games with instead of waiting alone. |
-| 3 | What decision do they need to make? | Decide whether to look for company such as an old friend nearby or simply accept spending the gap alone with his phone. |
-| 4 | How will we know they succeeded? | When he can meet new people easily and enjoy his free time gaps with company instead of feeling alone and tired afterward. |
-
-## What do they SEE?
-
-| # | Question | Answer |
-|---|----------|--------|
-| 1 | What do they see in their immediate environment? | Long gaps between classes, the daily TransMilenio commute, and the video game room he used to enjoy but no longer visits. |
-| 2 | What do they see friends/peers doing? | Classmates who are shy and do not talk to each other, and old friendships fading as people find new social groups. |
-| 3 | What do they see in the market/marketplace? | Shared spaces like the library or the video game room that he can go to, but nothing that shows him who else is free at the same time. |
-| 4 | What do they see others struggling with? | First semester students who mostly only know each other through mutual friends, showing how hard it is to build new connections. |
-
-## What do they SAY?
-
-| # | Question | Answer |
-|---|----------|--------|
-| 1 | What have we heard them say? | "It's been pretty good, but I just, I'm alone." "I don't even bother anymore." |
-| 2 | What can we imagine them saying? | "Maybe there is someone I know nearby who also has some free time right now." |
-| 3 | What do they say about their attitude in public? | He explains that he may look serious at first but is actually very different once people get to know him. |
-| 4 | What do they say about their needs? | He says something that helped him meet people indirectly would boost his own confidence. |
-
-## What do they DO?
-
-| # | Question | Answer |
-|---|----------|--------|
-| 1 | What have we observed them doing? | Joins group projects to show he is more than just serious, avoids going home during gaps, and calls friends abroad for a short distraction. |
-| 2 | What can we imagine them doing? | Checking his phone while waiting for the next bus and deciding whether to go to the library or just stay alone on campus. |
-| 3 | What do they do to solve the problem today? | Eats lunch alone, spends his gaps on his phone, waits for the bus, or goes to the library. |
-| 4 | What do they tell others about their behaviors? | He says he has gotten used to spending most gaps alone and feels tired and unmotivated after a day spent mostly by himself. |
-
-## What do they HEAR?
-
-| # | Question | Answer |
-|---|----------|--------|
-| 1 | What do they hear their friends/peers saying? | He rarely hears from his old friends since their schedules changed and they found new social groups over time. |
-| 2 | What do they hear from people who influence them? | An older student once introduced him to new people, and that experience helped him enjoy university a lot more. |
-| 3 | What do they hear in their environment? | Conversations among students who already know each other, usually because they share mutual friends. |
-| 4 | What media/channels influence them? | Calls with friends abroad are his main way of connecting when he feels alone, since he has no easy way to find company nearby. |
-
-## What do they THINK and FEEL?
-
-| # | Question | Answer |
-|---|----------|--------|
-| 1 | What are their pains (fears, frustrations, anxieties)? | He feels insecure approaching new people, worries more about how he comes across than how others react, and feels alone during most gaps. |
-| 2 | What are their gains (wants, needs, hopes, dreams)? | He wants something that helps him meet people indirectly, someone to share his free time with, and a boost to his own confidence. |
-| 3 | What worries them most? | Whether the other person will actually enjoy talking with him, more than what that person thinks about him at first. |
-| 4 | What makes them feel successful/relieved? | Feeling more confident and comfortable, like the time a friend introduced him to new people in his first semester. |
-
-### Empathy Map 3 – Juan Miguel – Second-year Industrial Engineering student
-
-![juan](https://github.com/user-attachments/assets/5fd89dc8-a07c-4ad4-a05a-a25094e6f1c6)
-
-**WHO are we empathizing with?**
+### What do they SAY?
 
 | # | Question | Answer |
 |---|---|---|
-| 1 | Who is the person we want to understand? | A second-year Industrial Engineering student who regularly coordinates plans across about three different friend groups, on top of a weekly schedule that changes so much he says he doesn't know what a given week looks like until he's already living it. |
-| 2 | What is the situation they are in? | They're trying to lock in a group plan (e.g. a friend's birthday), but landing on a date/time everyone can make takes days of back-and-forth in a group chat, and sometimes it falls apart before it happens. |
-| 3 | What is their role in the situation? | They're mostly a participant, not a driver — they wait for someone else to propose a time rather than taking charge of the coordination themselves. |
-| 4 | What relationships/social context surround them? | Roughly three regular friend groups, each coordinated informally over WhatsApp, where availability gets shared once as a screenshot and after that everyone just relies on memory. |
+| 1 | What have we heard them say? | "Meeting people outside my current circle matters more to me than almost anything else about university." |
+| 2 | What can we imagine them saying? | "I wish I didn't have to be the one to make the first move every time." |
+| 3 | What do they say about their attitude in public? | He joins group projects deliberately so classmates can see a side of him different from how he usually comes across. |
+| 4 | What do they say about their needs? | He believes something that helps him meet people without taking the first step would boost his confidence, even if it does not fully solve how he feels. |
 
-**What do they need to DO?**
-
-| # | Question | Answer |
-|---|---|---|
-| 1 | What do they need to do differently? | Get a real, at-a-glance view of who's actually free instead of asking "¿quién está libre?" and waiting on replies to trickle in. |
-| 2 | What job do they want or need to get done? | Land on a time the whole group can do without several days of back-and-forth, and without anyone having to risk proposing a time that falls through. |
-| 3 | What decision do they need to make? | Whether to keep holding out for full agreement, or settle for going ahead with whoever's actually available. |
-| 4 | How will we know they succeeded? | When a plan gets confirmed in a day or so instead of dragging out over four, and fewer plans get quietly dropped altogether. |
-
-**What do they SEE?**
+### What do they DO?
 
 | # | Question | Answer |
 |---|---|---|
-| 1 | What do they see in their immediate environment? | A WhatsApp group chat with messages piling up, replies trickling in slowly, and conflicts surfacing one at a time as people respond. |
-| 2 | What do they see friends/peers doing? | Friends dropping in and out of a plan over several days as their individual schedule conflicts come up one by one. |
-| 3 | What do they see in the market/marketplace? | WhatsApp for messaging and a calendar screenshot shared once in the group — nothing built specifically to keep everyone's free time visible and current. |
-| 4 | What do they see others struggling with? | Other people in the group also hesitating to be the one who commits to a specific time, so the whole group stalls waiting for someone else to go first. |
+| 1 | What have we observed them doing? | Stays on his phone waiting for the bus or goes to the library instead of going home, since he lives far away. |
+| 2 | What can we imagine them doing? | Watching how classmates interact in group settings, since that is where he feels most comfortable engaging. |
+| 3 | What do they do to solve the problem today? | Joins group projects to be seen differently, and occasionally calls friends abroad when he feels alone. |
+| 4 | What do they tell others about their behaviors? | He frames his solitary gaps as just part of his routine rather than admitting how tired and unmotivated they leave him. |
 
-**What do they SAY?**
-
-| # | Question | Answer |
-|---|---|---|
-| 1 | What have we heard them say? | "¿Quién está libre?" "Nobody wants to be the one who picks a time and then it turns out someone can't make it." |
-| 2 | What can we imagine them saying? | "I wish we didn't have to spend four days just agreeing on when to hang out." |
-| 3 | What do they say about their attitude in public? | They go along with whatever the group eventually lands on, without pushing back or insisting everyone show up. |
-| 4 | What do they say about their needs? | They'd rather have visibility into everyone's schedule up front than keep asking around message by message. |
-
-**What do they DO?**
+### What do they HEAR?
 
 | # | Question | Answer |
 |---|---|---|
-| 1 | What have we observed them doing? | Waiting for someone else to send the first message in the group chat rather than proposing a time themselves. |
-| 2 | What can we imagine them doing? | Scrolling back through old chat messages hunting for a schedule screenshot instead of checking a live, current source. |
-| 3 | What do they do to solve the problem today? | Nothing structured — everything defaults to group messaging and memory; it's never occurred to him to look for a dedicated tool. |
-| 4 | What do they tell others about their behaviors? | He frames the four-day negotiation as just how it goes, not as a problem worth fixing on its own. |
+| 1 | What do they hear their friends/peers saying? | Very little from old friends, since those friendships have faded as people found new groups. |
+| 2 | What do they hear from people who influence them? | An older student once introduced him to new people in his first semester, which he still refers back to. |
+| 3 | What do they hear in their environment? | Mostly silence, since many classmates around him are too shy to start conversations themselves. |
+| 4 | What media/channels influence them? | Calls with friends abroad, which distract him briefly but do not really solve the feeling. |
 
-**What do they HEAR?**
-
-| # | Question | Answer |
-|---|---|---|
-| 1 | What do they hear their friends/peers saying? | "¿Quién está libre?" messages sitting unanswered while people are in class or otherwise unavailable. |
-| 2 | What do they hear from people who influence them? | Friends casually dropping out one by one, days after a plan was first floated, saying they can't make the proposed date after all. |
-| 3 | What do they hear in their environment? | Not much beyond the group chat itself — mostly notification pile-up as the conversation drags on without resolving. |
-| 4 | What media/channels influence them? | The WhatsApp group chat is effectively the only channel shaping how the group coordinates. |
-
-**What do they THINK and FEEL?**
+### What do they THINK and FEEL?
 
 | # | Question | Answer |
 |---|---|---|
-| 1 | What are their pains (fears, frustrations, anxieties)? | Frustration at waiting on everyone else to commit; at one point ready to just give up on the plan entirely ("let's just forget it"). |
-| 2 | What are their gains (wants, needs, hopes, dreams)? | Wants a faster, lower-effort way to land on a workable time without days of back-and-forth. |
-| 3 | What worries them most? | Being the one blamed if they propose a time that ends up not working for someone else. |
-| 4 | What makes them feel successful/relieved? | Relief when someone finally breaks the stalemate and takes direct action, like calling people instead of continuing to text. |
+| 1 | What are their pains (fears, frustrations, anxieties)? | Feels insecure approaching new people on his own, and exhausted and flat by the end of a mostly solitary day. |
+| 2 | What are their gains (wants, needs, hopes, dreams)? | Wants to be introduced to people rather than introduce himself, and wants something that boosts his confidence indirectly. |
+| 3 | What worries them most? | Not whether others judge him, but whether the other person would actually enjoy talking to him. |
+| 4 | What makes them feel successful/relieved? | Felt genuinely more confident and comfortable the one time someone else made the introduction for him. |
 
-### Empathy Map 4 – Emilia – Fifth-semester Biology student
+### Empathy Map #2 – Juan Miguel
+
+<img src="https://github.com/user-attachments/assets/f01801b4-529b-4ae5-8620-10fdd88c0c1e" width="500" alt="2">
 
 
-![emilia](https://github.com/user-attachments/assets/7468bfd6-c7dc-4fe5-9ea6-f35018232a01)
-
-**WHO are we empathizing with?**
-
-| # | Question | Answer |
-|---|---|---|
-| 1 | Who is the person we want to understand? | A fifth-semester Biology student who frequently has long and irregular free-time gaps because of classes and laboratory sessions. |
-| 2 | What is the situation they are in? | She often has two to four hours between academic activities. Although she knows people at university, their schedules frequently do not match, so she often spends these gaps alone. |
-| 3 | What is their role in the situation? | She checks whether one or two close friends are available, but usually stops searching if they are busy and adapts to spending the remaining time alone. |
-| 4 | What relationships/social context surround them? | She has friends and knows classmates from Biology, but does not feel strongly connected to most classmates outside academic settings. Many students around her already have established social groups. |
-
-**What do they need to DO?**
+### WHO are we empathizing with?
 
 | # | Question | Answer |
 |---|---|---|
-| 1 | What do they need to do differently? | Find an easier and less uncomfortable way to know who is available during the same gap instead of contacting people individually. |
-| 2 | What job do they want or need to get done? | Decide how to spend a long gap and, when she wants company, find someone available to eat, study, get coffee, or simply talk with. |
-| 3 | What decision do they need to make? | Decide whether she wants to spend the gap alone or with someone, and whether it is worth contacting friends to look for company. |
-| 4 | How will we know they succeeded? | When she can choose how to spend her gap and find company when she wants it without repeatedly asking different people who is free. |
+| 1 | Who is the person we want to understand? | A second-year Industrial Engineering student who regularly coordinates plans across three separate friend groups, with a weekly schedule that changes often. |
+| 2 | What is the situation they are in? | Landing on a workable time for a plan usually takes several days of back and forth messaging, and sometimes falls apart before it happens. |
+| 3 | What is their role in the situation? | He waits for someone else to send the first message in the group chat rather than proposing a time himself. |
+| 4 | What relationships/social context surround them? | Three regular friend groups, each coordinated informally over a group chat, where availability gets shared once and after that everyone relies on memory. |
 
-**What do they SEE?**
-
-| # | Question | Answer |
-|---|---|---|
-| 1 | What do they see in their immediate environment? | Long breaks created by her Biology schedule, libraries and campus spaces where she waits, and groups of students spending their free time together. |
-| 2 | What do they see friends/peers doing? | Friends following different class schedules and classmates usually spending time with already established social groups. |
-| 3 | What do they see in the market/marketplace? | Messaging and schedule tools that allow her to contact people or check her own schedule, but do not directly show which people she knows are currently free. |
-| 4 | What do they see others struggling with? | People may be physically close and available at the same time without knowing that the other person is also free. |
-
-**What do they SAY?**
+### What do they need to DO?
 
 | # | Question | Answer |
 |---|---|---|
-| 1 | What have we heard them say? | "I've gotten used to doing things by myself." "I don't want to text five or ten people asking if someone wants to hang out." |
-| 2 | What can we imagine them saying? | "Maybe someone I know is free right now, but I don't know who." |
-| 3 | What do they say about their attitude in public? | She explains that being alone is not always a problem and that sometimes she genuinely prefers having time to herself. |
-| 4 | What do they say about their needs? | She would like it to be easier to know who is available and wants to have the option of finding company when she feels like it. |
+| 1 | What do they need to do differently? | Get a faster way to land on a time everyone can do, instead of days of back and forth messaging. |
+| 2 | What job do they want or need to get done? | Land on a time the whole group can commit to without risking a plan that falls through. |
+| 3 | What decision do they need to make? | Whether to keep waiting for full agreement, or take the risk of proposing a time himself. |
+| 4 | How will we know they succeeded? | When a plan gets confirmed quickly instead of dragging out over days, without plans restarting from scratch every time someone's schedule shifts. |
 
-**What do they DO?**
-
-| # | Question | Answer |
-|---|---|---|
-| 1 | What have we observed them doing? | Messages one or two close friends when she wants company and stops searching when those people are unavailable. |
-| 2 | What can we imagine them doing? | Checking how long the gap is and deciding whether to study, eat, relax, or look for someone depending on her mood and available time. |
-| 3 | What do they do to solve the problem today? | Eats alone, goes to the library, studies, watches something, or uses her phone when she cannot find someone available. |
-| 4 | What do they tell others about their behaviors? | She describes herself as having become more independent and accustomed to spending university free time alone. |
-
-**What do they HEAR?**
+### What do they SEE?
 
 | # | Question | Answer |
 |---|---|---|
-| 1 | What do they hear their friends/peers saying? | Friends tell her they are in class, busy, or not on campus when she asks whether they are available. |
-| 2 | What do they hear from people who influence them? | Conversations with classmates mainly remain related to classes and labs rather than becoming invitations to spend free time together. |
-| 3 | What do they hear in their environment? | Conversations from groups of students eating, studying, and spending time together around campus while she is sometimes alone. |
-| 4 | What media/channels influence them? | Messaging apps are her main way of checking whether close friends are available, which means she has to ask people individually. |
+| 1 | What do they see in their immediate environment? | Conflicts surfacing one by one as people reply in the chat, instead of all at once. |
+| 2 | What do they see friends/peers doing? | Someone in the group eventually breaking out of the chat to call people directly when the conversation stalls. |
+| 3 | What do they see in the market/marketplace? | A group chat for messaging where calendars get shared once and then no one updates them. |
+| 4 | What do they see others struggling with? | Other people in the group hesitating to commit first, which stalls the whole plan. |
 
-**What do they THINK and FEEL?**
-
-| # | Question | Answer |
-|---|----------|--------|
-| 1 | What are their pains (fears, frustrations, anxieties)? | She feels awkward about messaging many people, finds it difficult to enter already established social groups, and can become bored or lonely during long gaps when she wanted company. |
-| 2 | What are their gains (wants, needs, hopes, dreams)? | She wants an easy way to know who is free, have the option to find company, and connect with people who share some interests or university context. |
-| 3 | What worries them most? | Not knowing whether someone she knows might actually be available and feeling as though she is desperately searching for company if she asks too many people. |
-| 4 | What makes them feel successful/relieved? | Clearly knowing that another person is free and open to spending time together, as happened when she unexpectedly saw an available friend and they went for coffee. |
-
-
-### Empathy Map 5 – Valentina – Transfer student, third semester, new to Bogotá
-
-
-<img width="600" height="1000" alt="Empathy map Daniela_page-0001" src="https://github.com/user-attachments/assets/adf56a64-a703-4da5-8638-fa4b988ca708" />
-
-**WHO are we empathizing with?**
+### What do they SAY?
 
 | # | Question | Answer |
 |---|---|---|
-| 1 | Who is the person we want to understand? | A third-semester student who transferred from another city/university and has no established friend group yet, unlike most of her classmates who already know each other from earlier semesters. |
-| 2 | What is the situation they are in? | She has several free-time gaps every day but does not know anyone well enough to reach out to during them, since she is still new to the program and the city. |
-| 3 | What is their role in the situation? | She is an outside observer, watching how existing friend groups coordinate their time without having a way to join in. |
-| 4 | What relationships/social context surround them? | She has classmates who are polite in class but already belong to tight-knit groups formed in earlier semesters, making her feel like an outsider looking in. |
+| 1 | What have we heard them say? | "Let's just forget it" when ready to give up on a plan. |
+| 2 | What can we imagine them saying? | He wishes plans didn't have to restart from scratch every time someone's schedule shifts. |
+| 3 | What do they say about their attitude in public? | He goes along with whatever the group eventually lands on, without pushing to be the one who proposes a time. |
+| 4 | What do they say about their needs? | He wishes there were a faster way to land on a time everyone can do, instead of days of back and forth. |
 
-**What do they need to DO?**
-
-| # | Question | Answer |
-|---|---|---|
-| 1 | What do they need to do differently? | Find a way to meet people gradually, without the pressure of breaking into an already-formed group all at once. |
-| 2 | What job do they want or need to get done? | Build a small social circle at the university from scratch while still keeping up with a demanding transfer-student course load. |
-| 3 | What decision do they need to make? | Whether to keep spending gaps alone while waiting to "naturally" make friends, or actively look for ways to meet people sooner. |
-| 4 | How will we know they succeeded? | When she has at least a few people she can casually spend a free-time gap with, without having to explain that she is new every time. |
-
-**What do they SEE?**
+### What do they DO?
 
 | # | Question | Answer |
 |---|---|---|
-| 1 | What do they see in their immediate environment? | Established friend groups sitting together at lunch, in hallways, and in common areas, clearly familiar with each other. |
-| 2 | What do they see friends/peers doing? | Classmates greeting each other by name and making plans that reference shared history she was not part of. |
-| 3 | What do they see in the market/marketplace? | General social or messaging apps, but nothing designed to help a newcomer specifically identify who else might be open to meeting someone new. |
-| 4 | What do they see others struggling with? | Other transfer or exchange students who also seem to eat alone or leave campus immediately after class. |
+| 1 | What have we observed them doing? | Waits for someone else to send the first message in the group chat. |
+| 2 | What can we imagine them doing? | Scrolling back through old messages looking for a shared calendar instead of checking something current. |
+| 3 | What do they do to solve the problem today? | Regularly coordinates plans across three separate friend groups, defaulting to the group chat and memory. |
+| 4 | What do they tell others about their behaviors? | He describes spending four days going back and forth before settling on a time for a friend's birthday plan as just how it goes. |
 
-**What do they SAY?**
-
-| # | Question | Answer |
-|---|---|---|
-| 1 | What have we heard them say? | "Everyone already has their group, I don't know where I'd even fit in." |
-| 2 | What can we imagine them saying? | "I wish there was a way to meet people without having to explain my whole transfer story every time." |
-| 3 | What do they say about their attitude in public? | "I'm fine on my own for now, I just need time to settle in." |
-| 4 | What do they say about their needs? | "I'd rather meet one or two people slowly than try to join a big group all at once." |
-
-**What do they DO?**
+### What do they HEAR?
 
 | # | Question | Answer |
 |---|---|---|
-| 1 | What have we observed them doing? | Eating lunch alone, reviewing class material during gaps, and leaving campus as soon as her last class ends. |
-| 2 | What can we imagine them doing? | Watching how other groups interact from a distance, looking for an opening to join a conversation. |
-| 3 | What do they do to solve the problem today? | Relies mostly on small talk with classmates before/after class, hoping it eventually turns into something more. |
-| 4 | What do they tell others about their behaviors? | She frames it as "still getting used to the new university" rather than admitting she feels isolated. |
+| 1 | What do they hear their friends/peers saying? | Conflicts surfacing one by one as people reply in the chat with their availability. |
+| 2 | What do they hear from people who influence them? | Friends dropping out of a plan days after it was floated, saying they can't make the proposed date. |
+| 3 | What do they hear in their environment? | Mostly the group chat itself, with messages piling up as the conversation drags on. |
+| 4 | What media/channels influence them? | The group chat is effectively the only channel shaping how the group coordinates. |
 
-**What do they HEAR?**
-
-| # | Question | Answer |
-|---|---|---|
-| 1 | What do they hear their friends/peers saying? | Classmates making plans among themselves that she is not included in, simply because she was not part of the group from the start. |
-| 2 | What do they hear from people who influence them? | Occasional friendly small talk from classmates, but nothing that leads to a concrete invitation to hang out. |
-| 3 | What do they hear in their environment? | Laughter and conversation from established groups nearby, reminding her of the social circle she has not yet built. |
-| 4 | What media/channels influence them? | Messages from friends back in her previous city/university, which she relies on for social connection in the meantime. |
-
-**What do they THINK and FEEL?**
+### What do they THINK and FEEL?
 
 | # | Question | Answer |
 |---|---|---|
-| 1 | What are their pains (fears, frustrations, anxieties)? | Fear of being seen as an outsider, frustration that friendships elsewhere seem to form "automatically" while hers do not, anxiety about approaching an already-established group. |
-| 2 | What are their gains (wants, needs, hopes, dreams)? | Wants a low-pressure way to be introduced to people who are also open to meeting someone new, rather than trying to break into a closed group. |
-| 3 | What worries them most? | That she will finish the semester still without a real friend group, despite attending all her classes regularly. |
-| 4 | What makes them feel successful/relieved? | Finding even one person in a similar situation (new, without an established group) to share free-time gaps with. |
+| 1 | What are their pains (fears, frustrations, anxieties)? | Frustrated waiting on everyone else to commit, at times ready to give up on the plan entirely. |
+| 2 | What are their gains (wants, needs, hopes, dreams)? | Wants a faster, lower-effort way to land on a workable time without days of back and forth. |
+| 3 | What worries them most? | Being the one who risks proposing a time that ends up falling through for someone else. |
+| 4 | What makes them feel successful/relieved? | Relieved when someone finally takes direct action, like calling instead of continuing to text. |
 
+### Empathy Map #3 – Valentina
+
+<img src="https://github.com/user-attachments/assets/1abb6d49-32ee-4ce2-b525-e32000cf511b" width="500" alt="4">
+
+### WHO are we empathizing with?
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | Who is the person we want to understand? | A third-semester student who transferred from another city and university and does not yet have an established friend group. |
+| 2 | What is the situation they are in? | She arrived after everyone had already paired off, which makes fitting in now feel harder than it would have at the start. |
+| 3 | What is their role in the situation? | She acts like a spectator to conversations and plans that are already in motion around her, rather than someone already part of them. |
+| 4 | What relationships/social context surround them? | Groups that already know each other well are the norm around her, and old friends from her previous city fill the gap for now, mostly through messages. |
+
+### What do they need to DO?
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What do they need to do differently? | Find a way to meet people without having to explain her transfer story every single time. |
+| 2 | What job do they want or need to get done? | Decide whether to wait for things to fall into place naturally, or actively look for a way to meet people sooner. |
+| 3 | What decision do they need to make? | Whether to keep relying on small talk before and after class, or risk coming on stronger with an already formed group. |
+| 4 | How will we know they succeeded? | When someone includes her in a plan without her having to ask first, instead of that being a rare exception. |
+
+### What do they SEE?
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What do they see in their immediate environment? | Groups that already know each other well at lunch tables and in hallways. |
+| 2 | What do they see friends/peers doing? | Classmates making plans in conversation that reference memories she was never part of. |
+| 3 | What do they see in the market/marketplace? | Messaging apps she has tried, none of which actually point her toward people open to meeting someone new. |
+| 4 | What do they see others struggling with? | Other transfer and exchange students following the same pattern, eating alone or leaving campus right after class. |
+
+### What do they SAY?
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What have we heard them say? | She describes explaining her transfer story over and over as a cost she keeps paying that others never have to. |
+| 2 | What can we imagine them saying? | Part of her wants to just wait for things to fall into place naturally, part of her wants to go looking sooner. |
+| 3 | What do they say about their attitude in public? | She avoids coming on too strong with an already formed group, since that risks looking needy. |
+| 4 | What do they say about their needs? | She would rather be included first than have to push her way into a group that already feels closed. |
+
+### What do they DO?
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What have we observed them doing? | Relies on old friends from her previous city for connection, mostly through messages. |
+| 2 | What can we imagine them doing? | Watching how established groups interact, gauging whether there is an opening to join in. |
+| 3 | What do they do to solve the problem today? | Small talk before and after class is her strategy, in the hope it eventually grows into something more. |
+| 4 | What do they tell others about their behaviors? | Lunch alone and reviewing class notes is how she frames most of her gaps, without mentioning how isolating it feels. |
+
+### What do they HEAR?
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What do they hear their friends/peers saying? | Classmates casually referencing shared history and memories she was never part of. |
+| 2 | What do they hear from people who influence them? | Little that leads to an actual invitation, mostly small talk before or after class. |
+| 3 | What do they hear in their environment? | Conversations and plans already in motion around her at lunch tables and in hallways. |
+| 4 | What media/channels influence them? | Messages from friends back in her previous city, her main source of connection for now. |
+
+### What do they THINK and FEEL?
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What are their pains (fears, frustrations, anxieties)? | Nervous just imagining walking up to a group that already feels closed, and frustrated that friendships used to come without this much effort. |
+| 2 | What are their gains (wants, needs, hopes, dreams)? | Wants to meet people without repeating her transfer story every time, and wants to be included rather than have to ask. |
+| 3 | What worries them most? | Coming across as needy by trying too hard to join a group that is already fully formed. |
+| 4 | What makes them feel successful/relieved? | A small wave of relief on the rare occasion someone thinks to include her first. |
+
+### Empathy Map #4 – Emilia Mejía
+
+<img src="https://github.com/user-attachments/assets/30f7869d-6831-4a88-a6ad-95f33c14fb40" width="500" alt="3">
 ---
+
+### WHO are we empathizing with?
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | Who is the person we want to understand? | A fifth-semester Biology student who entered university with her boyfriend and, after the breakup, realized she had not built her own social group. |
+| 2 | What is the situation they are in? | Her schedule alternates between class, an open stretch, and then a long lab, rarely in a predictable pattern, which often leaves her without company. |
+| 3 | What is their role in the situation? | She messages the one or two closest friends she has when looking for company, and stops the search there if they are busy. |
+| 4 | What relationships/social context surround them? | She knows classmates but rarely spends free time with them, and by fifth semester most people around her already belong to an established social group. |
+
+### What do they need to DO?
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What do they need to do differently? | Find a way to see which of the people she already knows are free right now, instead of messaging people individually. |
+| 2 | What job do they want or need to get done? | Decide how to spend a long gap and, when she wants company, find someone available without widening the search to people she barely knows. |
+| 3 | What decision do they need to make? | Whether to accept spending the gap alone, or keep looking for a friend who happens to be free at the same time. |
+| 4 | How will we know they succeeded? | When she can tell that someone she knows is free and open to spending time together, instead of relying on chance. |
+
+### What do they SEE?
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What do they see in their immediate environment? | Her lab schedule creates irregular blocks, often a morning class then a free stretch then a long afternoon lab. |
+| 2 | What do they see friends/peers doing? | She knows classmates but rarely spends free time with them, since schedules rarely line up. |
+| 3 | What do they see in the market/marketplace? | Messaging apps that let her check whether a specific friend is available, but nothing that shows this for everyone she knows at once. |
+| 4 | What do they see others struggling with? | Someone she knows may be nearby and free without her knowing it. |
+
+### What do they SAY?
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What have we heard them say? | She describes herself as too independent now, and wishes she did not depend so much on chance to have company. |
+| 2 | What can we imagine them saying? | She believes the real cause of her problem is that her schedule and her friends schedules rarely match, not that she lacks friends. |
+| 3 | What do they say about their attitude in public? | She sometimes genuinely prefers being alone on short gaps, but wants the option of company on long ones. |
+| 4 | What do they say about their needs? | She thinks she would be more comfortable with someone she does not know well if that person also wanted company. |
+
+### What do they DO?
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What have we observed them doing? | Only the one or two closest friends get a message when she is looking for company. |
+| 2 | What can we imagine them doing? | Deciding whether to widen the search or just accept the gap alone, depending on her mood and how long the gap is. |
+| 3 | What do they do to solve the problem today? | Sits somewhere to study, eat, or scroll through her phone, which is how most long gaps actually get spent. |
+| 4 | What do they tell others about their behaviors? | She describes herself as having become more independent and accustomed to spending free time alone. |
+
+### What do they HEAR?
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What do they hear their friends/peers saying? | That they are in class, busy, or off campus, when she checks whether they are available. |
+| 2 | What do they hear from people who influence them? | Conversations with classmates that stay related to classes and labs rather than turning into invitations. |
+| 3 | What do they hear in their environment? | Little beyond her own schedule, since most people around her already belong to an established group. |
+| 4 | What media/channels influence them? | Messaging apps are her main way of checking availability, which means she has to ask people individually. |
+
+### What do they THINK and FEEL?
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | What are their pains (fears, frustrations, anxieties)? | Uncertain when she does not know who is available, and lonely when she wants company but cannot find anyone. |
+| 2 | What are their gains (wants, needs, hopes, dreams)? | Wants an easy way to know who is free, and independence that comes from choosing to have alone time, not from lack of options. |
+| 3 | What worries them most? | Boredom during long gaps that end up with no plan and no one around. |
+| 4 | What makes them feel successful/relieved? | The one time she saw a friend sitting outside a building with clearly nothing to do, approached her, and they went for coffee together. |
 
 ## 6. Business Questions
 
