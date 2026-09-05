@@ -506,11 +506,25 @@ _Link to the 5-10 minute team video on ethical considerations for this sprint._
 
 ## 11. Repository Evidence / Collaboration
 
-_Include evidence of repository management and collaboration practices: issues, milestones, Kanban board/project, pull requests, verbose commits, etc._
+## 11. Repository Evidence and Collaboration
 
-- **Kanban Board / Project link:** 
-- **Milestones:** 
-- **Issues:** 
-- **Pull Requests:** 
+The team used **GitHub Issues, Milestones, and a GitHub Projects Kanban board** to organize, distribute, and track the work completed during the sprint.
 
+A total of **37 issues** were created. Of these, **36 were individual issues**, with **6 tasks assigned to each of the six team members**, and **1 additional group issue assigned to the entire team** for the final repository evidence and collaboration review.
 
+The individual issues were distributed according to the main areas of the deliverable. To keep related work organized, the team used four main milestones:
+
+* **BQs, Revenue & Value Proposition:** 6 issues assigned to Sofia Arias, including the revenue model, value proposition, Business Questions, Wiki publication, video recording, and persona review.
+* **Quality Scenarios & Ethics:** 12 issues divided between Nicolás Godoy and Daniela Martínez. Their work included the 12 quality scenarios, ethics video preparation and editing, scenario validation, Wiki publication, and Context Canvas updates.
+* **Functional Scenarios:** 6 issues assigned to Sofia Morato, including drafting scenarios 1–12, formatting them according to the book framework, publishing them to the Wiki, recording the corresponding video segment, and fixing the personas according to milestone feedback.
+* **VD Map & Empathy Maps:** 12 issues divided between Joel Niño and Miguel Cabrera, including updates to the VD Map, peer reviews, Business Question changes, Wiki publication, video recording, and corrections to the four empathy maps.
+
+This distribution gave each team member a clear set of responsibilities while still including review activities between members. Several tasks specifically involved reviewing or validating another team member's work, which helped maintain consistency between the different sections of the deliverable.
+
+The team also used the **GitHub Projects Kanban board** to visualize the workflow and overall progress of the sprint. Issues were placed on the board according to their current status, making it easier to identify pending work, tasks in progress, and completed tasks. This provided a shared view of the order and progress of the work throughout the sprint.
+
+**Kanban Board:** https://github.com/users/YuneLotus/projects/4
+
+Finally, the team created one **group issue, “Repository Evidence & Collaboration Review,” assigned to all six members**. This issue was used to coordinate the final review of the repository and verify that the Kanban board, milestones, issues, and other required collaboration evidence were complete and organized for the final deliverable.
+
+Overall, this strategy worked well because it made the distribution of work clear and visible for the entire team. Assigning specific issues to each member helped ensure that everyone had a defined responsibility and contributed equally to the sprint. The milestones helped organize related tasks, while the Kanban board made it easier to follow progress and identify work that was still pending. The review tasks and the final group issue also helped us verify that the different sections were consistent and that all members were actively completing their assigned work.
