@@ -437,18 +437,10 @@ _14 business questions total, distributed as: at least 2 type 1, 4 type 2, 4 typ
 
 ## 7. VD Map (Visualization-Data Map) * se debe actualizar con las nuevas BQ
 
-_The VD Map must display all 14 business questions above, and the data sources must be obtainable through the designed solution or be publicly available._
+<img width="797" height="479" alt="Captura VD_Map" src="https://github.com/user-attachments/assets/b7889d02-307d-45cc-bd11-fac19b741366" />
 
-`[VD Map image/diagram placeholder]`
+[VD_Map1.drawio](https://github.com/user-attachments/files/31862846/VD_Map1.drawio)
 
-| Business Question # | Data Source(s) | Visualization Type |
-|----------------------|------------------|----------------------|
-| 1 |  |  |
-| 2 |  |  |
-| ... |  |  |
-| 14 |  |  |
-
----
 
 ## 8. Functional Scenarios
 
