@@ -415,10 +415,6 @@ _Team of 6: at least 3 prospective personas + 1 analytics persona (4 total)._
 
 ## 6. Business Questions
 
-_14 business questions total, distributed as: at least 2 type 1, 4 type 2, 4 type 3, 2 type 4, 2 type 5._
-
-## 6. Business Questions
-
 _14 business questions total, distributed as: at least 2 type 1, 4 type 2, 4 type 3, 2 type 4, 2 type *._
 
 | # | Business Question | Type | Data Source | Rationale |
@@ -500,7 +496,7 @@ _Team of 6: at least 12 quality scenarios. Format: Scenario Name, Quality Attrib
 
 _Link to the 5-10 minute team video on ethical considerations for this sprint._
 
-**Video link:** 
+**Video link:** https://youtu.be/2hLyCoY2T9o
 
 ---
 
