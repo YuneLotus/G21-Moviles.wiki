@@ -494,8 +494,6 @@ _Team of 6: at least 12 quality scenarios. Format: Scenario Name, Quality Attrib
 
 ## 10. Ethics Video
 
-_Link to the 5-10 minute team video on ethical considerations for this sprint._
-
 **Video link:** https://youtu.be/2hLyCoY2T9o
 
 ---
