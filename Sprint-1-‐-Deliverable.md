@@ -504,8 +504,6 @@ _Link to the 5-10 minute team video on ethical considerations for this sprint._
 
 ---
 
-## 11. Repository Evidence / Collaboration
-
 ## 11. Repository Evidence and Collaboration
 
 The team used **GitHub Issues, Milestones, and a GitHub Projects Kanban board** to organize, distribute, and track the work completed during the sprint.
