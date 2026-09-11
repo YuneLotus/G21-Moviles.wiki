@@ -132,7 +132,9 @@ Icons in Gap Finder do the same job as colour: they let the user identify a scre
 
 | Icon | Name | Where it appears | Why this icon |
 |:---:|---|---|---|
-| <img src="images/icon-calendar.png" width="34"> | Calendar (outlined) | Schedule tab; schedule-source tiles in onboarding | The most conventional glyph for "my time". It requires no learning, and it correctly signals that this section is a view of the day, not an action. |
+| <img src="images/icon-calen
+<img width="96" height="96" alt="icon-calendar" src="https://github.com/user-attachments/assets/97709aa4-ade9-4234-9c91-e3b87ee46e4a" />
+dar.png" width="34"> | Calendar (outlined) | Schedule tab; schedule-source tiles in onboarding | The most conventional glyph for "my time". It requires no learning, and it correctly signals that this section is a view of the day, not an action. |
 | <img src="images/icon-friends.png" width="34"> | People pair (outlined) | Friends tab | Two overlapping figures read as an existing group, meaning people you already know. This is deliberately distinct from the single figure used for Profile and from the loop used for Match, giving the app a three-way social vocabulary: one figure is you, two figures are people you know, and the loop is someone new. |
 | <img src="images/icon-match.png" width="34"> | Circular sync arrows | Match FAB and the Match screen | Two arrows chasing each other in a closed loop encode two parties and reciprocity, because a match requires someone else to also be free. We explicitly rejected a heart (reads as dating, wrong product) and a handshake (too formal for students). The loop also implies repeatability: match again next gap. It sits in an elevated Accent 1 circle that breaks the plane of the navigation bar, marking it as the app's single primary action. |
 | <img src="images/icon-pin.png" width="34"> | Map pin (outlined) | Open Tables tab, Campus Map markers, Open Tables list rows | The single most universally understood icon in mobile interfaces. Used consistently at three scales (tab, map marker and list row), so the user learns that a pin is a physical place on campus once and reuses it everywhere. |
