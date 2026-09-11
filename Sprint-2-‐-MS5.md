@@ -1,11 +1,4 @@
-.# MS6
 
-| Subsección | Responsable | Estado |
-|---|---|---|
-| 4.1 Colour palette | _TODO_ | ⬜ Pendiente |
-| 4.2 Typography | _TODO_ | ⬜ Pendiente |
-| 4.3 Icons and images | _TODO_ | ⬜ Pendiente |
-| Revisión final / consistencia con §5 | _TODO_ | ⬜ Pendiente |
 
 ---
 
