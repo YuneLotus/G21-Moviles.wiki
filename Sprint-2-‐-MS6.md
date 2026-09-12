@@ -229,11 +229,22 @@ Forward Navigation occurs when the user selects an element or action that takes 
 
 Onboarding is the app's other forward flow, and it is deliberately linear rather than flat: the user moves from the launch screen to Create Account and then to Set up your schedule, with no bottom navigation bar present. The bar only appears once the user has a schedule, because until then none of the five sections has anything to show.
 
-![Onboarding flow](images/fig5-onboarding-forward.png)
+
+<img width="281" height="570" alt="Foto9_MatchEncontrado" src="https://github.com/user-attachments/assets/21f72ee2-659b-487b-9f06-a15a4e069738" />
+
+<img width="282" height="585" alt="Foto10_MapaU" src="https://github.com/user-attachments/assets/41e1ace3-0e96-4b58-8809-a861eed89194" />
+
+<img width="277" height="564" alt="Foto11_Chat" src="https://github.com/user-attachments/assets/1e667b12-9a9b-4c0f-9c3d-adb916c08f52" />
+
+
 
 Figure 5. Linear forward navigation through the onboarding flow.
 
-![Match flow](images/fig6-match-forward.png)
+<img width="279" height="566" alt="Foto12_Amigos" src="https://github.com/user-attachments/assets/857c7083-fd2b-4b28-b48b-893cd4abb84c" />
+
+<img width="276" height="560" alt="Foto13_Perfil" src="https://github.com/user-attachments/assets/94a44bc4-5ad9-4a0e-8012-b5a1909ec114" />
+
+
 
 Figure 6. Forward navigation through the gap matching flow.
 
