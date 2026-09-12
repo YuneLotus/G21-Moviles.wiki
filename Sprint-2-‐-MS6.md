@@ -188,9 +188,6 @@ Match is given a raised, colour-filled position at the centre of the bar. It rem
 <img width="276" height="569" alt="Foto3_IniciarSesion" src="https://github.com/user-attachments/assets/7a226157-318c-425c-b2c8-afe3e2cff751" />
 
 
-<img width="275" height="564" alt="Captura de pantalla 2026-09-11 191157" src="https://github.com/user-attachments/assets/28f5052c-0597-4446-bf3d-a77c6790a1f2" />
-
-
 
 
 Figure 2. Flat navigation between the top-level sections of Gap Finder.
@@ -199,13 +196,13 @@ Figure 2. Flat navigation between the top-level sections of Gap Finder.
 
 Gap Finder uses Hierarchical Navigation whenever the user moves from a general overview to a more specific screen. Selecting a free gap in Schedule opens Gap Detail, where the user sees the duration of the gap and the actions available for it. The same structure is used from Campus Map to Open Tables, where the user first sees an overview of the campus and then drills into a specific building. In both cases the parent screen answers what is available and the child screen answers what can be done about it.
 
+<img width="275" height="564" alt="Captura de pantalla 2026-09-11 191157" src="https://github.com/user-attachments/assets/28f5052c-0597-4446-bf3d-a77c6790a1f2" />
+
 <img width="277" height="566" alt="Foto4_Horario" src="https://github.com/user-attachments/assets/bfe64483-0154-47a4-a9e7-940f3bd53e79" />
 
 <img width="286" height="563" alt="Foto5_Hueco" src="https://github.com/user-attachments/assets/f47c85fd-7d5d-4bc2-abd2-4685f25c5f60" />
 
-<img width="276" height="564" alt="Foto6_BuscarMatch" src="https://github.com/user-attachments/assets/dc68e45e-f1b4-45f5-be47-27be9cc663b0" />
 
-<img width="279" height="567" alt="Foto7_BuscandoMatch" src="https://github.com/user-attachments/assets/49c858d8-966b-4dd6-83b9-ad3f5d1c23ad" />
 
 Figure 3. Hierarchical navigation from a general view to more specific information.
 
@@ -215,7 +212,14 @@ Figure 3. Hierarchical navigation from a general view to more specific informati
 
 Lateral Navigation is used in Schedule through the Today and Week tabs. Both views sit at the same level and present the same underlying data over different time ranges, which lets the user switch between related information without leaving the Schedule section or losing their place in the hierarchy.
 
-![Lateral navigation](images/fig4-lateral-navigation.png)
+
+<img width="276" height="564" alt="Foto6_BuscarMatch" src="https://github.com/user-attachments/assets/dc68e45e-f1b4-45f5-be47-27be9cc663b0" />
+
+<img width="279" height="567" alt="Foto7_BuscandoMatch" src="https://github.com/user-attachments/assets/49c858d8-966b-4dd6-83b9-ad3f5d1c23ad" />
+
+<img width="282" height="578" alt="Foto8_MatchEncontrado" src="https://github.com/user-attachments/assets/0a5ac13d-6e2e-47ea-82bf-04716d5d4ff9" />
+
+
 
 Figure 4. Lateral navigation between the Today and Week views.
 
