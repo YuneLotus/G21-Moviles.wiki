@@ -161,7 +161,7 @@ Icons in Gap Finder do the same job as colour: they let the user identify a scre
 
 ---
 
-
+link prototipo: https://story-sync-90878899.figma.site/
 
 ---
 
