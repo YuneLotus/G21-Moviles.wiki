@@ -256,7 +256,7 @@ For Reverse Navigation, Gap Finder uses Upward Navigation on child screens. A ba
 
 Figure 7. Upward navigation from a child screen to the previous level.
 
-<img width="1358" height="440" alt="01b76c8a-27a4-43ac-8395-690836b24fe7" src="https://github.com/user-attachments/assets/55e2e59e-da0d-46c7-856c-4f8f589d2bf5" />
+<img width="700" height="200" alt="01b76c8a-27a4-43ac-8395-690836b24fe7" src="https://github.com/user-attachments/assets/55e2e59e-da0d-46c7-856c-4f8f589d2bf5" />
 
 <img width="532" height="341" alt="b2abe6b4-2d38-4924-ab43-39de1719a798" src="https://github.com/user-attachments/assets/e6c93d5c-e2aa-4a85-844e-897c07c9e49f" />
 
