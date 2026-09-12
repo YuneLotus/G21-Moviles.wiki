@@ -252,6 +252,12 @@ Figure 6. Forward navigation through the gap matching flow.
 
 For Reverse Navigation, Gap Finder uses Upward Navigation on child screens. A back chevron in the header returns the user one level in the application's hierarchy, for example from Gap Detail back to Schedule, or from Open Tables back to Campus Map, so the user returns to their previous context without restarting the flow. The chevron appears only on hierarchical child screens and never on the five top-level sections, so its presence alone tells the user where they are in the hierarchy.
 
-![Upward navigation](images/fig7-upward-navigation.png)
+![Upward navigation] 
 
 Figure 7. Upward navigation from a child screen to the previous level.
+
+<img width="1358" height="440" alt="01b76c8a-27a4-43ac-8395-690836b24fe7" src="https://github.com/user-attachments/assets/55e2e59e-da0d-46c7-856c-4f8f589d2bf5" />
+
+<img width="532" height="341" alt="b2abe6b4-2d38-4924-ab43-39de1719a798" src="https://github.com/user-attachments/assets/e6c93d5c-e2aa-4a85-844e-897c07c9e49f" />
+
+
