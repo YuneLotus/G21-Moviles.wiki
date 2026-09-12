@@ -179,7 +179,19 @@ Gap Finder uses Flat Navigation for its five top-level destinations: Schedule, F
 
 Match is given a raised, colour-filled position at the centre of the bar. It remains a flat destination, but its elevation marks it as the app's single primary action, so the bar communicates both where you can go and what the app is for.
 
-![Flat navigation](images/fig2-flat-navigation.png)
+<img width="273" height="562" alt="Foto1" src="https://github.com/user-attachments/assets/adb4f194-d8f5-49fd-8ac0-b3bd0225a7d7" />
+
+
+<img width="278" height="572" alt="Foto2_CrearCuenta" src="https://github.com/user-attachments/assets/3937ed58-6478-40f5-bc54-a91e35480093" />
+
+
+<img width="276" height="569" alt="Foto3_IniciarSesion" src="https://github.com/user-attachments/assets/7a226157-318c-425c-b2c8-afe3e2cff751" />
+
+
+<img width="275" height="564" alt="Captura de pantalla 2026-09-11 191157" src="https://github.com/user-attachments/assets/28f5052c-0597-4446-bf3d-a77c6790a1f2" />
+
+
+
 
 Figure 2. Flat navigation between the top-level sections of Gap Finder.
 
@@ -187,7 +199,13 @@ Figure 2. Flat navigation between the top-level sections of Gap Finder.
 
 Gap Finder uses Hierarchical Navigation whenever the user moves from a general overview to a more specific screen. Selecting a free gap in Schedule opens Gap Detail, where the user sees the duration of the gap and the actions available for it. The same structure is used from Campus Map to Open Tables, where the user first sees an overview of the campus and then drills into a specific building. In both cases the parent screen answers what is available and the child screen answers what can be done about it.
 
-![Hierarchical navigation](images/fig3-hierarchical-navigation.png)
+<img width="277" height="566" alt="Foto4_Horario" src="https://github.com/user-attachments/assets/bfe64483-0154-47a4-a9e7-940f3bd53e79" />
+
+<img width="286" height="563" alt="Foto5_Hueco" src="https://github.com/user-attachments/assets/f47c85fd-7d5d-4bc2-abd2-4685f25c5f60" />
+
+<img width="276" height="564" alt="Foto6_BuscarMatch" src="https://github.com/user-attachments/assets/dc68e45e-f1b4-45f5-be47-27be9cc663b0" />
+
+<img width="279" height="567" alt="Foto7_BuscandoMatch" src="https://github.com/user-attachments/assets/49c858d8-966b-4dd6-83b9-ad3f5d1c23ad" />
 
 Figure 3. Hierarchical navigation from a general view to more specific information.
 
