@@ -1,6 +1,6 @@
 # MS7
 
-## 1. Value Proposition *(5 pts)*
+## 1. Value Proposition
 
 ### 1.1 Value Proposition Statement
 *[Restate Gap's core value proposition, consistent with the Problem/Solution Statement already defined in prior deliverables.]*
@@ -11,7 +11,7 @@
 ### 1.3 How CAS Features Generate Value
 *[Same structure: which CAS feature(s), what they solve, why that creates value.]*
 
-## 2. UI/UX Design *(20 pts)*
+## 2. UI/UX Design
 
 ### 2.1 Color Palette & Rationale
 *[Palette + why these colors fit Gap's brand/usability goals.]*
