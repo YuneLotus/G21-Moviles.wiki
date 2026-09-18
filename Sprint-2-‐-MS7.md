@@ -30,7 +30,12 @@
 
 #### Miguel — [screen/flow] (2 views)
 #### Joel — [screen/flow] (2 views)
-#### Sofía Morato — [screen/flow] (2 views)
+#### Sofía Morato 
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/e3d3abd1-99d1-4d3c-8084-c3c452f0e6e9" />
+
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/2213da6a-7000-48f1-9986-8f0c06e15040" />
+
 #### Daniela — [screen/flow] (2 views)
 #### Sofía Arias — [screen/flow] (2 views)
 #### Nicolás — [screen/flow] (2 views)
