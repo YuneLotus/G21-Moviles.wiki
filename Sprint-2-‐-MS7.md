@@ -28,17 +28,58 @@
 ### 2.5 UI Prototype — Mockups
 *[Total views required: 2 × (number of team members). Organize by member below.]*
 
+---
+
 #### Miguel — [screen/flow] (2 views)
+
+Description:
+
+Key elements:
+
+---
+
 #### Joel — [screen/flow] (2 views)
+
+Description:
+
+Key elements:
+---
+
 #### Sofía Morato 
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/e3d3abd1-99d1-4d3c-8084-c3c452f0e6e9" />
 
+Description:
+
+Key elements:
+
 <img width="500"  alt="image" src="https://github.com/user-attachments/assets/2213da6a-7000-48f1-9986-8f0c06e15040" />
 
+Description:
+
+Key elements:
+
+---
+
 #### Daniela — [screen/flow] (2 views)
+
+Description:
+
+Key elements:
+---
+
 #### Sofía Arias — [screen/flow] (2 views)
+
+Description:
+
+Key elements:
+---
+
 #### Nicolás — [screen/flow] (2 views)
 
+Description:
+
+Key elements:
+---
 ### 2.6 Navigational Patterns
 *[Nav structure — tabs, stack, drawer, etc. — and why it fits Gap's user flows.]*
