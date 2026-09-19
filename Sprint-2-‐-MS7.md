@@ -84,11 +84,10 @@ Key elements:
 
 <img width="576" height="1280" alt="PHOTO-2026-09-18-20-23-31" src="https://github.com/user-attachments/assets/8a0eb4a2-40aa-4545-9e13-2c046f4b839d" />
 
-
+---
 
 
 Description:This view shows the full details of an Open Table, an activity that another student has posted and that anyone nearby can join during their free time. It gives users everything they need to decide whether to join: who created the table, what the activity is, where it happens, how much time is left, and who is already participating. The goal is to lower the barrier to approaching others by making the invitation explicit and public before the user commits.
-Key elements:
 
 	•	Creator card: Avatar and username of the student who opened the table, so users know who is hosting.
 	•	Activity info: Activity name, icon, expected duration, and effort level (e.g., Recipe Exchange · 30 min · normal effort).
