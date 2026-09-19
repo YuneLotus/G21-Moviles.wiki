@@ -151,13 +151,7 @@ Key elements:
 
 ---
 
-#### Daniela — [screen/flow] (2 views)
 
-Description:
-
-Key elements:
-
----
 
 #### Sofía Arias — [screen/flow] (2 views)
 
@@ -217,7 +211,7 @@ Description: Screen after de account creation to adapt preferences to the user
 
 Key elements: Multiple selectors that allow find the preferences of interest for the user
 
-## Daniela Martinez - Schedule View/ Schedule Setup
+#### Daniela Martinez - Schedule View/ Schedule Setup
 
 ## Schedule view
 
