@@ -11,7 +11,7 @@
 ### 1.3 How CAS Features Generate Value
 *[Same structure: which CAS feature(s), what they solve, why that creates value.]*
 
-## 2. UI/UX Design
+## 2. UI/UX Design - Information from MS6 
 
 ### 2.1 Color Palette & Rationale
 
