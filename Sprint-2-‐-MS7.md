@@ -31,16 +31,46 @@ Figure 1. Gap Finder colour palette and assigned roles.
 | Neutrals | `#FFFFFF` / `#000000` | No meaning by design | Card surfaces, reversed text on dark or accent fills |
 
 ### 2.2 Typography
-*[Fonts chosen + rationale (readability, tone, platform conventions).]*
+
+| Tier | Font | Used for |
+|---|---|---|
+| Display and titles | Montserrat | GAP FINDER wordmark, GAP, MATCH, screen headings such as Create Account and Campus Map |
+| Subtitles and labels | Magra | Section headers such as Open Tables nearby, the Today and Week tabs, card titles, button labels, bottom-navigation labels |
+| Body | Cambay | Times and durations, descriptions, status text, form fields, secondary information |
 
 ### 2.3 Iconography
-*[Icon style + rationale.]*
+
+Icons in Gap Finder do the same job as colour: they let the user identify a screen or an action before reading it. We use outlined icons for passive or inactive elements and filled icons for active or committed states, which gives the navigation bar a state affordance independent of colour.
+
+| Icon | Name | Where it appears | Why this icon |
+|:---:|---|---|---|
+| <img src="images/icon-calendar.png" width="34"> | Calendar (outlined) | Schedule tab; schedule-source tiles in onboarding | The most conventional glyph for "my time". It requires no learning, and it correctly signals that this section is a view of the day, not an action. |
+| <img src="images/icon-friends.png" width="34"> | People pair (outlined) | Friends tab | Two overlapping figures read as an existing group, meaning people you already know. This is deliberately distinct from the single figure used for Profile and from the loop used for Match, giving the app a three-way social vocabulary: one figure is you, two figures are people you know, and the loop is someone new. |
+| <img width="34" height="34" alt="match" src="https://github.com/user-attachments/assets/3cd8e70b-8c25-4bc7-b6d5-14e8f43ff71d" /> | Match Icon | Match FAB and the Match screen | A circular logo with a dark navy background and a multicolored outer ring in blue, pink, and turquoise. At the center, three stylized people form a circular connection around a clock, representing coordination, shared availability, and group matching. The word “MATCH” appears in bold white letters at the bottom. |
+| <img src="images/icon-pin.png" width="34"> | Map pin (outlined) | Open Tables tab, Campus Map markers, Open Tables list rows | The single most universally understood icon in mobile interfaces. Used consistently at three scales (tab, map marker and list row), so the user learns that a pin is a physical place on campus once and reuses it everywhere. |
+| <img src="images/icon-person.png" width="34"> | Person silhouette (outlined) | Profile tab | The standard identity glyph. Kept abstract and outlined so it reads as your account, distinct from the photographic avatars used for other people. |
+| <img src="images/icon-plus.png" width="34"> | Plus | Create button on Campus Map | Marks the one place where the user contributes to the Open Tables layer rather than consuming it. Set in Accent 3 because what is being created is an Open Table. |
+| <img src="images/icon-avatar.png" width="34"> | Circular photo avatars | Open Tables cards | The most important image decision in the app. Because the barrier to joining someone is self-evaluative, we show real faces rather than generic placeholders: seeing a specific person makes joining a concrete, low-ambiguity decision instead of an abstract social risk. Circular framing is deliberate: circles read as friendly and informal, whereas square avatars read as directory or ID-card entries. |
+| <img src="images/icon-clock.png" width="34"> | Clock (outlined) | 1h 30m free, 42 min remaining | Reinforces the app's central concept: everything here is time-bounded. Pairing it with Accent 1 or Accent 2 text lets duration be read as a quantity and as an urgency level at once. |
+| <img src="images/icon-star.png" width="34"> | Star (outlined) | Things to Do | Signals suggestion, not obligation. Deliberately the lowest-commitment icon in Gap Detail, placed below Match and Open Tables so the visual hierarchy matches the intent hierarchy: connect first, browse places second, solo ideas third. |
+| <img src="images/icon-chevron.png" width="34"> | Chevron left | Header of every child screen | Supports the Upward Navigation pattern described in the Navigational Patterns section. It appears only on hierarchical child screens and never on the flat top-level sections, so its presence itself tells the user where they are in the hierarchy. |
+| <img src="images/icon-badge.png" width="34"> | Numeric badges | Building markers and list rows on Campus Map | Convert the map from a locator into a decision tool: the user compares availability across buildings without tapping into any of them. Redundantly labelled with a number rather than encoded by colour alone. |
+| <img src="images/icon-compass.png" width="34"> | Compass rose | Campus Map, bottom-right | Orientation aid for a map that is not north-locked, needed because users read this map while physically walking. |
+| <img width="34" height="34" alt="logo" src="https://github.com/user-attachments/assets/ffb5c752-83b0-48a2-90b0-f71e0650ea23" /> | App launcher icon | Home screen | A simplified version of the main visual concept. Three colorful human figures, pink, blue, and turquoise, are arranged in a circle around a clock. The circular arrows convey collaboration and synchronization, while the clock represents finding a suitable time for everyone. |
+
+#### Rationale
+
+- Cognitive load. Gap Finder is consulted in the seconds between leaving one classroom and deciding where to go. Icons let the top-level sections be identified pre-attentively, which is what makes the flat bottom navigation described in the Navigational Patterns section usable at a glance.
+- Learnability through consistency. Each icon means one thing app-wide, mirroring the colour rule. The pin means place in the tab bar, on the map and inside a list row; the clock means this expires everywhere it appears. One mental model, reused.
+- Redundant labelling. Every bottom-navigation icon is paired with a text label, and every icon-bearing row has a title. Icons accelerate recognition for returning users but are never the only channel for a first-time user.
+- Source and implementation. Icons are drawn from the Google Material Symbols set, available through Google Fonts, which guarantees a single optical grid, consistent stroke weight and direct import into Android Studio as vector drawables, so the set stays crisp at every density and is trivially recolourable to the palette roles.
+
 
 ### 2.4 Images & Illustrations
-*[Visual style + rationale.]*
+
+
 
 ### 2.5 UI Prototype — Mockups
-*[Total views required: 2 × (number of team members). Organize by member below.]*
 
 ---
 
