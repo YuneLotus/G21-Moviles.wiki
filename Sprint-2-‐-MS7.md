@@ -14,7 +14,21 @@
 ## 2. UI/UX Design
 
 ### 2.1 Color Palette & Rationale
-*[Palette + why these colors fit Gap's brand/usability goals.]*
+
+#### Proposed palette
+
+![Gap Finder colour palette](images/fig1-palette.png)
+
+Figure 1. Gap Finder colour palette and assigned roles.
+
+| Role | Hex | Assigned meaning | Where it appears |
+|---|---|---|---|
+| Base / background | `#F6F7F8` | Canvas, deliberately meaningless | Screen background behind all content |
+| Contrast | `#011627` | Structure, and committed time | Top app bar, bottom navigation, screen headings, body text, class markers |
+| Accent 1 | `#FF3366` | Opportunity that expires: free time and the act of matching | GAP blocks, Match FAB, primary buttons (Get Started, Create Account), active tab indicator, You are here |
+| Accent 2 | `#2EC4B6` | People: profile, friends, and buildings where people are | Profile and Friends surfaces, user status, buildings with active Open Tables |
+| Accent 3 | `#20A4F3` | Availability: the Open Tables layer | Open Tables pins, counters and badges, Create button |
+| Neutrals | `#FFFFFF` / `#000000` | No meaning by design | Card surfaces, reversed text on dark or accent fills |
 
 ### 2.2 Typography
 *[Fonts chosen + rationale (readability, tone, platform conventions).]*
