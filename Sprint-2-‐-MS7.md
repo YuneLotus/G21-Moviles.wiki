@@ -219,4 +219,13 @@ Key elements:
 
 
 ### 2.6 Navigational Patterns
-*[Nav structure — tabs, stack, drawer, etc. — and why it fits Gap's user flows.]*
+
+Gap Finder combines flat and hierarchical navigation so students can act quickly during short breaks between classes.
+
+The persistent bottom navigation bar provides direct access to the five main sections: **Schedule, Friends, Match, Open Tables, and Profile**. Match is highlighted in the centre because it represents the core purpose of the application: connecting students with compatible free time.
+
+Hierarchical navigation is used when users need more detail. For example, selecting a GAP opens its detail view, selecting an Open Table opens its invitation details, and profile options open their respective configuration screens. Child screens use a back chevron to return to the previous view while preserving context.
+
+Within Schedule, the **Today** and **Week** tabs provide lateral navigation between daily and weekly availability. Cards and primary buttons support forward navigation, such as starting a Match, joining an Open Table, or creating a new activity.
+
+This structure keeps key functions one tap away while allowing users to explore information and complete actions without overcrowding the main screens.
