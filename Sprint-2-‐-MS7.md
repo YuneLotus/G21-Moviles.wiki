@@ -104,16 +104,25 @@ Key elements:
 
 <img width="500" alt="OpenTable" src="https://github.com/user-attachments/assets/be0cf13e-c103-4bc7-81c9-2a8794ac535b" />
 
-Description:
 
-Key elements:
 
 <img width="500" alt="CreateOpenTable" src="https://github.com/user-attachments/assets/1df124f8-b00d-460c-b83a-96ca71fcc3b0" />
 
+It is a mobile app form titled Create Open Table used to create and publish a community event or activity.
 
-Description:
+Key Elements:
 
-Key elements:
+Header: "Create Open Table" title with a back arrow.
+
+Activity: Dropdown set to "Recipe Exchange" (30 min).
+
+What do you propose?: Text input box with a 160-character limit.
+
+Location: Dropdown menu set to "Select a building".
+
+Action Button: Blue "Publish Open Table" button at the bottom.
+
+
 ---
 
 #### Sofía Morato 
