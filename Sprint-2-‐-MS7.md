@@ -43,6 +43,7 @@ Key elements:
 Description:
 
 Key elements:
+
 ---
 
 #### Sofía Morato 
@@ -66,6 +67,7 @@ Key elements:
 Description:
 
 Key elements:
+
 ---
 
 #### Sofía Arias — [screen/flow] (2 views)
@@ -73,6 +75,7 @@ Key elements:
 Description:
 
 Key elements:
+
 ---
 
 #### Nicolás — [screen/flow] (2 views)
@@ -80,6 +83,7 @@ Key elements:
 Description:
 
 Key elements:
+
 ---
 ### 2.6 Navigational Patterns
 *[Nav structure — tabs, stack, drawer, etc. — and why it fits Gap's user flows.]*
