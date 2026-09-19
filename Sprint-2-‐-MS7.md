@@ -102,6 +102,8 @@ Key elements:
 
 #### Joel — [screen/flow] (2 views)
 
+<img width="500" alt="OpenTable" src="https://github.com/user-attachments/assets/be0cf13e-c103-4bc7-81c9-2a8794ac535b" />
+
 Description:
 
 Key elements:
