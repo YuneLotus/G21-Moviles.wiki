@@ -3,13 +3,19 @@
 ## 1. Value Proposition
 
 ### 1.1 Value Proposition Statement
-*[Restate Gap's core value proposition, consistent with the Problem/Solution Statement already defined in prior deliverables.]*
+
+Gap Finder helps university students make better use of the free time they have between classes by making it easier to find people, activities, and plans that actually fit their current gap. Instead of having to compare schedules, message different people, or spend too much time deciding what to do, the app uses information such as the student’s schedule, current availability, location, and the availability of other users to make the process faster and more spontaneous. The main value of Gap Finder is reducing the effort needed to turn an empty gap into something useful or social while still considering that students have limited time before their next class and are constantly moving around campus.
 
 ### 1.2 How Smart Features Generate Value
-*[Explain the mechanism: which smart feature(s), what user need they address, why that creates value.]*
+
+One of the main smart features we want to implement is a personalized recommendation system based on the location information that Gap Finder collects while the user is in a gap. When the app receives the user’s location, it identifies the campus building where the student is currently spending their gap and stores this information. As the user continues using the app, Gap Finder can analyze the buildings registered across previous gaps and calculate which building the student usually spends most of their free time in. Based on this pattern, the app can recommend activities or opportunities available in or near that building. For example, if Gap Finder detects that a student usually spends their gaps in ML, it can prioritize activities happening in ML when that user enters a new gap. This generates value because the recommendation is not based only on information that the user manually provides when creating their account. Instead, the app uses information generated from the student’s actual behavior and calculates patterns from previous gaps to make future recommendations more relevant and convenient. In this way, Gap Finder becomes more useful over time because the recommendations adapt to how the student actually uses their free time on campus.
 
 ### 1.3 How CAS Features Generate Value
-*[Same structure: which CAS feature(s), what they solve, why that creates value.]*
+
+The context aware features in Gap Finder are focused on detecting changes in the user’s current environment and adapting the app based on what is happening at that moment. One of the main features uses the user’s current location to detect when they enter a campus building. When Gap Finder identifies that the user has entered a new building, it can check whether any of their friends are currently in the same place and are also available during a gap. If there is a friend nearby who is free, the app can automatically notify the user and suggest meeting them. For example, if the user enters ML and one of their friends is also there with an active gap, Gap Finder could let them know that their friend is nearby and available. This generates value because the user does not need to constantly open the app or manually check who is free. The application reacts to a real change in the user’s context and uses that information to create a social opportunity at the moment when it is actually possible.
+
+Another context aware feature adapts notifications according to the environment around the user. The phone can estimate the ambient sound level and, if it detects that the user is in a quiet environment, Gap Finder can avoid sending an audible notification and instead use a silent or vibration alert. This makes the app less disruptive and allows it to adapt the way it communicates depending on what is happening around the student. Together, these context aware features create value because Gap Finder does not always behave in the same way. It responds to changes in the user’s location and surroundings and provides information when it becomes relevant, making the experience more natural and useful during everyday life on campus.
+
 
 ## 2. UI/UX Design - Information from MS6 
 
@@ -159,17 +165,33 @@ Action Button: Blue "Publish Open Table" button at the bottom.
 
 #### Sofía Morato 
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/e3d3abd1-99d1-4d3c-8084-c3c452f0e6e9" />
+<img width="500" height="1280" alt="image" src="https://github.com/user-attachments/assets/4d190d77-5dd7-416a-a3a0-5d8d1fd8b301" />
 
-Description:
+**Description:**  
+This is the first screen users see when they open Gap Finder. Its purpose is to introduce the app and give users a simple way to either start creating an account or log in if they already have one. The screen keeps the focus on the main actions and also reinforces the visual identity of Gap Finder through the logo, the dark navy background, and the pink primary button.
 
-Key elements:
+**Key elements:**
+- **Gap Finder logo:** Represents the main idea of the app by combining people and time.
+- **App name:** "GAP FINDER" is shown prominently as the main title.
+- **Tagline:** "Make your gaps count." briefly communicates the purpose of the app.
+- **Get Started button:** Main action for new users who want to begin the registration process.
+- **Log In option:** Secondary action for users who already have an account.
+- **Color hierarchy:** Uses the dark navy background and pink accent color to keep the main action easy to identify.
 
-<img width="500"  alt="image" src="https://github.com/user-attachments/assets/2213da6a-7000-48f1-9986-8f0c06e15040" />
+<img width="500" height="1280" alt="image" src="https://github.com/user-attachments/assets/6cb44aa1-cea0-4439-886d-5ab15a2826f2" />
 
-Description:
+**Description:**  
+This screen allows users who already have an account to access Gap Finder. The layout is simple so users can log in quickly without going through unnecessary steps and continue directly to the main features of the app.
 
-Key elements:
+**Key elements:**
+- **Header:** Includes a back arrow, the Gap Finder name, and the "Log In" section label.
+- **Welcome message:** "Welcome back" makes it clear that this screen is for returning users.
+- **Email field:** Allows the user to enter the email linked to their account.
+- **Password field:** Allows the user to enter their password securely.
+- **Log In button:** Main action used to access the application.
+- **Register option:** Gives users without an account a direct way to continue to the registration flow.
+- **Visual consistency:** Uses the same navy, pink, white, and light background colors defined in the Gap Finder design system.
+
 
 ---
 
