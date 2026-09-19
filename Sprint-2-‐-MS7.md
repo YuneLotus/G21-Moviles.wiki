@@ -78,11 +78,28 @@ Key elements:
 
 ---
 
-#### Nicolás — [screen/flow] (2 views)
+#### Nicolás — Create Account / Profile Setup
 
-Description:
+##Create account
+
+<img width="576" height="1280" alt="36c0fa28-16c8-425a-8568-2583d8fef861" src="https://github.com/user-attachments/assets/8d7a7561-46d0-48dc-9df5-1ebe7665fe86" />
+
+
+Description: This view provide the users upload their information to create their account to access the app
 
 Key elements:
+- Blank space for name, email, semester password
+- Selector to academic program and preference
+- Create account button
+
+##Profile setup
+
+<img width="576" height="1280" alt="b7ed5425-c2c5-4da4-ade6-cb4ad6a513cc" src="https://github.com/user-attachments/assets/253b1a4a-2e2a-4767-8937-3fa96a09afeb" />
+
+
+Description: Screen after de account creation to adapt preferences to the user
+
+Key elements: Multiple selectors that allow find the preferences of interest for the user
 
 ---
 ### 2.6 Navigational Patterns
