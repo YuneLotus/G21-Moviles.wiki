@@ -128,6 +128,33 @@ Description: Screen after de account creation to adapt preferences to the user
 
 Key elements: Multiple selectors that allow find the preferences of interest for the user
 
+## Daniela Martinez - Schedule View/ Schedule Setup
+
+## Schedule view
+
+Description: This view displays the user's daily academic schedule and visually highlights the available free time periods, or "gaps," between their classes[cite: 1].
+
+Key elements:
+- Cards displaying scheduled classes with their respective titles and time slots[cite: 1].
+- A prominently highlighted "GAP" block indicating free time, featuring a "Tap" button for interaction[cite: 1].
+- A bottom navigation bar with menu options for Schedule, Friends, Match (central button), Open Tables, and Profile[cite: 1].
+
+
+<img width="576" height="1280" alt="WhatsApp Image 2026-09-18 at 7 55 04 PM" src="https://github.com/user-attachments/assets/7b07784c-6ddb-4524-a308-152c9307dfb5" />
+
+## Schedule setup
+
+Description: This screen allows users to choose their preferred method for inputting their classes to build their schedule within the application[cite: 2].
+
+Key elements:
+- A top header with a back navigation arrow and the app name "GAP FINDER"[cite: 2].
+- A "Connect Google Calendar" button to automatically import classes from a personal calendar[cite: 2].
+- An "Add Schedule Manually" button allowing users to enter their classes one by one[cite: 2].
+
+
+<img width="576" height="1280" alt="WhatsApp Image 2026-09-18 at 7 55 03 PM" src="https://github.com/user-attachments/assets/5c38bc76-11db-4962-bc4f-5730dd5b6a97" />
 ---
+
+
 ### 2.6 Navigational Patterns
 *[Nav structure — tabs, stack, drawer, etc. — and why it fits Gap's user flows.]*
