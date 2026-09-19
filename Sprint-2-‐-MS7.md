@@ -68,7 +68,25 @@ Icons in Gap Finder do the same job as colour: they let the user identify a scre
 
 ### 2.4 Images & Illustrations
 
+Images and illustrations in Gap Finder are purposeful UI elements, not decoration. They reduce the social uncertainty of joining an activity, make the matching process easier to understand, and preserve a friendly and consistent visual identity throughout the app.
 
+| Visual resource | Where it appears | Purpose and rationale |
+|---|---|---|
+| Circular profile avatars | Profile, Friends, Match results, Open Tables cards, and Open Table detail | Avatars make interactions feel personal and allow students to quickly identify the host and participants of an activity. Circular cropping reinforces an informal, approachable social environment and visually differentiates people from informational cards. |
+| Match illustration / Match icon | Central Match button, Match screen, and onboarding or empty states related to matching | The illustration combines people, circular connection, and a clock to communicate the main value of Gap Finder: connecting students with compatible free time. Its blue, pink, and turquoise colours directly reflect the application palette. |
+| App launcher icon | Device home screen and application identity | A simplified version of the Match visual concept, using three human figures around a clock. It preserves recognition at small sizes while representing synchronization, collaboration, and available time. |
+| Campus map markers | Campus Map and Open Tables locations | Pin markers represent physical meeting places. Numeric badges indicate how many Open Tables are available in a building, helping users compare options before opening a location. |
+| Activity icons | Open Tables cards and details, activity preferences, and recommendations | Small recognizable icons help users identify an activity category quickly, such as gaming, studying, food, sports, or conversation. They support scanning without replacing the written activity name. |
+| Empty-state illustrations | Screens with no schedule, no friends, no matches, or no Open Tables | Simple illustrations guide first-time users and clarify the next action, for example adding a schedule, updating interests, creating an Open Table, or inviting friends. They use the palette accents sparingly to avoid visual overload. |
+
+#### Visual style guidelines
+
+- **Human-centered imagery:** Profile photos are the main photographic resource because Gap Finder is built around meeting real people. Images should be friendly, clear, and displayed in circular frames.
+- **Consistent illustration style:** Custom illustrations use simple geometric forms, rounded shapes, minimal detail, and the core palette: navy (`#011627`), pink (`#FF3366`), turquoise (`#2EC4B6`), and blue (`#20A4F3`).
+- **Functional over decorative:** Every image must clarify identity, location, activity, status, or a recommended action. Decorative images that do not support a user task are avoided.
+- **Privacy by design:** Users control their profile image and may use a default avatar instead of a personal photo. Profile images are shown only in the social contexts needed to identify a user, such as Friends, Match, and Open Tables.
+- **Accessibility:** Images and icons never communicate essential information by themselves. Each meaningful visual element is accompanied by text, labels, or numeric information; image descriptions (`contentDescription`) will be included in the native Android implementation for screen-reader support.
+- **Performance:** Images will be compressed and loaded at an appropriate size for mobile devices. Vector drawables will be preferred for icons and simple illustrations to maintain clarity across different screen densities.
 
 ### 2.5 UI Prototype — Mockups
 
