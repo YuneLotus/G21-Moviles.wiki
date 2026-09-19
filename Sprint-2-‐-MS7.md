@@ -108,6 +108,12 @@ Description:
 
 Key elements:
 
+<img width="500" alt="CreateOpenTable" src="https://github.com/user-attachments/assets/1df124f8-b00d-460c-b83a-96ca71fcc3b0" />
+
+
+Description:
+
+Key elements:
 ---
 
 #### Sofía Morato 
