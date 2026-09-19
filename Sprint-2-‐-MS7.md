@@ -95,7 +95,7 @@ Images and illustrations in Gap Finder are purposeful UI elements, not decoratio
 #### Miguel — [screen/flow] (2 views)
 
 
-<img width="576" height="1280" alt="f1" src="https://github.com/user-attachments/assets/ca8e3eef-b54a-4002-b58f-10926de68915" />
+<img width="476" height="1080" alt="f1" src="https://github.com/user-attachments/assets/ca8e3eef-b54a-4002-b58f-10926de68915" />
 
 This is the mobile app screen titled "Match" its used to show the user's current gap status and let them set matching priorities before searching for a match.
 
@@ -106,6 +106,9 @@ Status card: "You have no active GAP right now" message with a last-checked time
 Match button: circular icon with a tri-color ring, greyed out center to indicate it's currently inactive.
 Prioritize by: three selectable chips — Same Program, Same Semester (selected), Same Effort.
 Bottom navigation bar: Schedule, Friends, Match (active), Open Tables, Profile.
+
+<img width="476" height="1080" alt="f2" src="https://github.com/user-attachments/assets/56558097-05c3-4d0b-8a8b-f515193f711a" />
+
 
 
 This is the screen called "My Open Tables" in thr mobile app used to let the user view and manage the Open Tables they've created.
