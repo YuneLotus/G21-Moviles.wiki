@@ -104,7 +104,17 @@ Key elements:
 
 <img width="500" alt="OpenTable" src="https://github.com/user-attachments/assets/be0cf13e-c103-4bc7-81c9-2a8794ac535b" />
 
+This screen is the main Open Table feed, allowing users to discover and join nearby activities.
 
+Key Elements:
+
+Header: "Open Table" title with subtitle "Discovering tables near you," alongside "Mine" and "+ New" buttons.
+
+Map: "Campus Map Placeholder" area with a key for "You are here" and "Open Tables."
+
+Activity Card: Displays a "User" profile, "Unknown location," time remaining ("29m left"), description ("nueva"), and a "Join" button.
+
+Bottom Navigation: Tab bar with Schedule, Friends, Match, Open Tables, and Profile options.
 
 <img width="500" alt="CreateOpenTable" src="https://github.com/user-attachments/assets/1df124f8-b00d-460c-b83a-96ca71fcc3b0" />
 
