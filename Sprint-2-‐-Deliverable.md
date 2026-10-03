@@ -420,13 +420,13 @@ Team: Daniela Martínez and Sofía Arias. This table includes their work on the 
 
 ## 6. Ethics Video
 
-[**Video link:** ](https://youtu.be/ZqWtqxVwtlI)
+[**Video link** ](https://youtu.be/ZqWtqxVwtlI)
 
 ---
 
 ## 7. Repository Evidence and Collaboration
 
-**Kanban board:** Pending
+**Kanban board:** 
 
 | Evidence | Details |
 |---|---|
