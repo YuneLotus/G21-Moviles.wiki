@@ -420,7 +420,7 @@ Team: Daniela Martínez and Sofía Arias. This table includes their work on the 
 
 ## 6. Ethics Video
 
-**Video link:** Pending
+[**Video link:** ](https://youtu.be/ZqWtqxVwtlI)
 
 ---
 
