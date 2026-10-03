@@ -23,7 +23,7 @@
 **Repositories**
 
 - Backend: [GapFinderBackend](https://github.com/GapFinder-Group21/GapFinderBackend)
-- Frontend (Flutter / Dart): [FRONT-PARA-COPIAR](https://github.com/JoelMendezzx/FRONT-PARA-COPIAR)
+- Frontend (Flutter / Dart): [GapFinderFrontEnd-Dart](https://github.com/GapFinder-Group21/GapFinderFrontEnd-Dart.git)
 - Frontend (Kotlin): Pending
 - Kanban board: Pending
 ---
@@ -428,7 +428,7 @@ Team: Daniela Martínez and Sofía Arias. This table includes their work on the 
 |---|---|
 | Issues | Pending |
 | Milestones | Pending |
-| Pull requests | Backend: 41 merged pull requests (#2–#84), one branch per member and feature. Frontend (Flutter): the app is shared in [FRONT-PARA-COPIAR](https://github.com/JoelMendezzx/FRONT-PARA-COPIAR). |
+| Pull requests | Backend: 41 merged pull requests (#2–#84), one branch per member and feature. Frontend (Flutter): the app is shared in [GapFinderFrontEnd-Dart](https://github.com/GapFinder-Group21/GapFinderFrontEnd-Dart.git) |
 | Branch and commit conventions | We use branches named after the person and task, such as Sofia-Morato-Adapter-Pattern and MIGUEL-BQ5-INDIVIDUAL. We merge the work into main through pull requests. Commit messages start with the phase or feature they belong to, such as "Base:", "Sensor:", "Auth:", "Google:", "Smart Feature:", "Context Aware:", or the BQ number, and our later commits also use the "feat:" and "fix:" prefixes. |
 
 We divided the backend work by feature and phase: sensors, authentication, Google integration, recommendations, nearby friends, BQs, and patterns. Each person worked in a branch for their task and brought the changes into main through a pull request. In almost every case, a teammate other than the author merged the pull request, so each change was seen by a second person before reaching main.
