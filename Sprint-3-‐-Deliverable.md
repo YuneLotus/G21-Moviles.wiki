@@ -133,7 +133,7 @@
 <img width="1000" alt="s3-eventual-connectivity-write-path" src="https://github.com/user-attachments/assets/97e57790-bd55-4917-aea6-4e78bd06e281" />
 
 
-**Rationale:** The professor does not accept one message for the whole app, so we decided what happens in each screen. To show data we use network falling back to cache, cache then network and cache falling back to network, and we save every good answer from the network. To keep what the student does without a connection we use a queue saved in SQLite, so nothing is lost if the app closes. We chose this because on campus the signal comes and goes and our data is small. We did not use network only for everything because the app would be empty or frozen every time the signal drops, and we did not keep the actions in memory because they would be lost if the app closed.
+**Rationale:** We decided what happens in each screen instead of showing one message for the whole app. To show data we use network falling back to cache, cache then network and cache falling back to network, and we save every good answer from the network. To keep what the student does without a connection we use a queue saved in SQLite, so nothing is lost if the app closes. We chose this because on campus the signal comes and goes and our data is small. We did not use network only for everything because the app would be empty or frozen every time the signal drops, and we did not keep the actions in memory because they would be lost if the app closed.
 
 The shared base, built by Sofía, is a service that checks the connection for real (wifi alone is not enough), a banner for each screen and the queue. The queue keeps one action per unique key (so nine taps send one action), sends the oldest first, counts "already done" (409) as sent and deletes what the back refuses for good.
 
@@ -528,7 +528,7 @@ Flutter has one main thread that draws the screen, and a long task there freezes
 
 #### 6.1.1 Strategy and why: LRU cache with an expiry policy
 
-The professor asked us to use the LRU as it comes and to specialize it with an expiry policy. Our LRU (shared by Sofía and Joel, the expiry policy is Joel's) keeps recent data in memory. It uses a LinkedHashMap, which remembers the order, so finding an entry, marking it as recent and removing the oldest are all O(1). When it is full, the oldest entry leaves. The expiry policy decides how long each entry lives, so the time can depend on the data. We always look in memory first, then SQLite, then the network. We chose a small capacity on purpose, because memory is limited, and a map that remembers the order instead of a plain list so that nothing has to be searched one by one. A cache is not local storage: it lives in memory and can be lost.
+Our LRU (shared by Sofía and Joel, the expiry policy is Joel's) keeps recent data in memory. It uses a LinkedHashMap, which remembers the order, so finding an entry, marking it as recent and removing the oldest are all O(1). When it is full, the oldest entry leaves. The expiry policy decides how long each entry lives, so the time can depend on the data. We always look in memory first, then SQLite, then the network. We chose a small capacity on purpose, because memory is limited, and a map that remembers the order instead of a plain list so that nothing has to be searched one by one. A cache is not local storage: it lives in memory and can be lost.
 
 #### 6.1.2 Sofía Morato
 
