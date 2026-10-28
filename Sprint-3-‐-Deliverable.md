@@ -16,7 +16,7 @@
 | Member | BQ | Platform | Strategy |
 |---|---|---|---|
 | Joel Niño | BQ 6 | Flutter | Local storage, eventual connectivity, caching and multi-threading of the login, main, friends, match and photo screens |
-| Sofía Morato | BQ 4 and BQ 8 | Flutter | Shared base (connection check and pending actions queue), local storage, eventual connectivity, caching and multi-threading of the schedule, Open Tables and recommendations screens |
+| Sofía Morato | BQ 8 | Flutter | Shared base (connection check and pending actions queue), local storage, eventual connectivity, caching and multi-threading of the schedule, Open Tables and recommendations screens |
 | Miguel Cabrera | BQ 10 | Flutter | |
 | Sofía Arias | BQ 2 | Kotlin | |
 | Daniela Martínez | BQ 1 | Kotlin | |
@@ -80,7 +80,6 @@
 |---|---|---|---|---|---|---|
 | 1 | | | Daniela Martínez | | | |
 | 2 | | | Sofía Arias | | | |
-| 4 | How long after a gap starts do students open the app? | Type 2 | Sofía Morato | GET /analytics/app-open-delay?since={dateTime} and GET /analytics/app-open-delay/user/{userId}?since={dateTime} | We want to know if the app reaches students while the gap is still useful. The app uses the answer: each gap reminder is sent at the time the student usually opens the app. It improves something that already exists, so it is Type 2. | Dashboard: the share of gaps in each range of minutes (0-5, 5-15, 15-30, 30+ and not opened) and the most frequent range. In the app: the minutes for the reminder. |
 | 6 | Which activity does the student choose most often when creating Open Tables, so the app can preselect it the next time they create one? | Type 2 | Joel Niño | GET /analytics/preferred-activity?since={dateTime} and GET /analytics/preferred-activity/user/{userId}?since={dateTime} | The Open Table wizard uses the answer to open with the favorite activity of the student already selected, with a small "Tu favorita" label. It changes a screen that already exists, so it is Type 2. | Dashboard: the most preferred activity, the share of students who always repeat the same one and bars with the top activities. In the app: the preselected activity. |
 | 8 | Which activities are never or rarely chosen when creating Open Tables? | Type 3 | Sofía Morato | GET /analytics/activities/unused?since={dateTime}&limit={n} | The answer helps us decide if an activity stays, changes or is removed, so it is Type 3. An activity is NEVER if no table used it, RARELY if it is in less than 5 % of the tables (less than 1 of every 20) and OK otherwise. | Dashboard: how many activities are never chosen and which ones, and bars from the least to the most chosen. |
 | 10 | | | Miguel Cabrera | | | |
@@ -92,7 +91,6 @@
 |---|---|---|---|
 | 1 | | | Daniela Martínez |
 | 2 | | | Sofía Arias |
-| 4 | How long after a gap starts do students open the app? | Unchanged | We kept the same question. |
 | 6 | Which parts of the app do students spend the most time in during a gap? | Which activity does the student choose most often when creating Open Tables, so the app can preselect it the next time they create one? | We do not measure the time spent on each screen, but every Open Table already saves its activity. So we chose a question that our data can answer and that the app can use right away. |
 | 8 | Which Gap features do students stop using after their first week? | Which activities are never or rarely chosen when creating Open Tables? | We do not measure the use of each feature by week, but we do save the activity of each Open Table. The new question shows which activities nobody uses, so we can keep, change or remove them. |
 | 10 | | | Miguel Cabrera |
