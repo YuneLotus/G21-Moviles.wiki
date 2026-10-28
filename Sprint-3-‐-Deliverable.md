@@ -85,6 +85,16 @@
 | 10 | | | Miguel Cabrera | | | |
 | 14 | | | Nicolás Godoy | | | |
 
+**Evidence**
+
+**BQ 6: Joel Niño**
+
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-BQ6.png"><img src="images/s3-joel-BQ6.png" width="300"></a><br><sub><b>Image 1</b>: Dashboard, BQ 6 (Type 2): the most preferred activity and the ranking</sub></td></tr></table>
+
+**BQ 8: Sofía Morato**
+
+<table><tr><td align="center" valign="top"><a href="images/s3-sofia-BQ8.png"><img src="images/s3-sofia-BQ8.png" width="300"></a><br><sub><b>Image 2</b>: Dashboard, BQ 8 (Type 3): activities never or rarely chosen, with the 5 % rule</sub></td></tr></table>
+
 ### 2.1 Changes after feedback
 
 | Sprint 1 # | Sprint 1 wording | Sprint 3 wording | What changed and why |
@@ -108,14 +118,14 @@
 
 | Scenario | What the app does | Evidence |
 |---|---|---|
-|   The student opens the app without a connection | The app opens with what is saved. If the session is saved, the student goes straight in. Each screen shows its own notice. | Image 1, Image 14 |
-|   The connection is lost while a screen is open | The screen keeps what it has, shows a banner with the time of the last update and turns off only what needs the network. | Image 3, Image 4, Image 10, Image 16, Image 22, Image 23 |
-|   The student does something without a connection (join, leave, accept, send a request, report) | The action is saved in a queue and the button says "Pendiente de enviar". | Image 11, Image 12, Image 17, Image 18, Image 24, Image 25 |
-|   The student taps the same action many times | Only one action stays in the queue, so it is sent once. | Image 12, Image 17, Image 18, Image 25 |
-|   The connection comes back | Each screen reloads by itself and the queue is sent in order. The student does not have to do anything. | Image 19, Image 26, Image 27 |
+|    The student opens the app without a connection | The app opens with what is saved. If the session is saved, the student goes straight in. Each screen shows its own notice. | Image 3, Image 16 |
+|    The connection is lost while a screen is open | The screen keeps what it has, shows a banner with the time of the last update and turns off only what needs the network. | Image 5, Image 6, Image 12, Image 18, Image 24, Image 25 |
+|    The student does something without a connection (join, leave, accept, send a request, report) | The action is saved in a queue and the button says "Pendiente de enviar". | Image 13, Image 14, Image 19, Image 20, Image 26, Image 27 |
+|    The student taps the same action many times | Only one action stays in the queue, so it is sent once. | Image 14, Image 19, Image 20, Image 27 |
+|    The connection comes back | Each screen reloads by itself and the queue is sent in order. The student does not have to do anything. | Image 21, Image 28, Image 29 |
 | The phone shows wifi but there is no internet | We do not trust the wifi icon. The app also sends a small request to our API (4 seconds). |  |
 | A request is too slow | Every load has a time limit, between 8 and 20 seconds depending on the screen (for example 8 on the schedule and the tables, 15 on login and Google, 20 on friends and match). Then the screen shows what is saved or its own message, so nothing loads forever. |  |
-|   There is nothing saved and no connection | The screen shows its own message, with a retry button when it makes sense. We never show the text of an error. | Image 13 |
+|    There is nothing saved and no connection | The screen shows its own message, with a retry button when it makes sense. We never show the text of an error. | Image 15 |
 
 **Strategy**
 <img width="1000" alt="s3-eventual-connectivity-read-path" src="https://github.com/user-attachments/assets/87341b65-efdb-45e8-94ca-12ef98f3fda2" />
@@ -131,62 +141,62 @@ The shared base, built by Sofía, is a service that checks the connection for re
 
 | Scenario | Screen | Strategy | What happens without a connection | Evidence |
 |---|---|---|---|---|
-|    Open the app | welcome | Works locally | Image 1 |
-|    Give location permission | location permission | Works locally | The permission is a phone setting, so it works. A banner says "Tu edificio se calculará cuando vuelva la conexión". | Image 2 |
-|    See my schedule | schedule | Network falling back to cache | Classes and gaps come from SQLite with "Sin conexión · mostrando tu último horario" and the time of the last update. The reminders keep working. | Image 3 |
-|    See the Open Tables | Open Tables | Network falling back to cache | The saved list is shown and the Join button is off ("Necesitas conexión para unirte"). The location banner shows "Último edificio: ML · hace N min" and sends no location. | Image 4, Image 5 |
-|    See my Open Tables | my Open Tables | Network falling back to cache | My saved tables, with "Sin conexión · mostrando tus mesas guardadas". | Image 6 |
-|    Create an Open Table | create Open Table | Cache falling back to network (catalogs) | Activities and buildings come from saved files, and the network is asked only if the files are older than 24 hours. The student can fill the whole wizard. Publish is off with "Publicar necesita conexión; no perderás lo que llenaste". | Image 7 |
-|    Leave the wizard | create Open Table | Pending actions queue | The abandonment report is queued once. The app opening is also queued, without a key, because every opening is a different event. | Image 8, Image 9 |
-|    See one table | table detail | Network falling back to cache | The detail comes from memory, then SQLite, then the network. Banner "Sin conexión · mostrando el último detalle guardado". If the table was never saved: "Sin conexión y aún no tenemos esta mesa guardada". | Image 10 |
-|    Join or leave a table | table detail | Pending actions queue | The action is queued, the button says "Pendiente de enviar" and the student can cancel it ("Cancelar solicitud"). When it is sent, the screen reloads and warns if the back refused it. | Image 11, Image 12 |
-|    See recommendations | recommendations | Cache then network | The last answer is shown right away from Hive and updated if there is a connection. With nothing saved: "Sin conexión y aún no tenemos recomendaciones guardadas". | Image 13 |
+|     Open the app | welcome | Works locally | Image 3 |
+|     Give location permission | location permission | Works locally | The permission is a phone setting, so it works. A banner says "Tu edificio se calculará cuando vuelva la conexión". | Image 4 |
+|     See my schedule | schedule | Network falling back to cache | Classes and gaps come from SQLite with "Sin conexión · mostrando tu último horario" and the time of the last update. The reminders keep working. | Image 5 |
+|     See the Open Tables | Open Tables | Network falling back to cache | The saved list is shown and the Join button is off ("Necesitas conexión para unirte"). The location banner shows "Último edificio: ML · hace N min" and sends no location. | Image 6, Image 7 |
+|     See my Open Tables | my Open Tables | Network falling back to cache | My saved tables, with "Sin conexión · mostrando tus mesas guardadas". | Image 8 |
+|     Create an Open Table | create Open Table | Cache falling back to network (catalogs) | Activities and buildings come from saved files, and the network is asked only if the files are older than 24 hours. The student can fill the whole wizard. Publish is off with "Publicar necesita conexión; no perderás lo que llenaste". | Image 9 |
+|     Leave the wizard | create Open Table | Pending actions queue | The abandonment report is queued once. The app opening is also queued, without a key, because every opening is a different event. | Image 10, Image 11 |
+|     See one table | table detail | Network falling back to cache | The detail comes from memory, then SQLite, then the network. Banner "Sin conexión · mostrando el último detalle guardado". If the table was never saved: "Sin conexión y aún no tenemos esta mesa guardada". | Image 12 |
+|     Join or leave a table | table detail | Pending actions queue | The action is queued, the button says "Pendiente de enviar" and the student can cancel it ("Cancelar solicitud"). When it is sent, the screen reloads and warns if the back refused it. | Image 13, Image 14 |
+|     See recommendations | recommendations | Cache then network | The last answer is shown right away from Hive and updated if there is a connection. With nothing saved: "Sin conexión y aún no tenemos recomendaciones guardadas". | Image 15 |
 
 **Evidence**
 
 **Open the app: welcome**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE1.jpeg"><img src="images/s3-sofia-SE1.jpeg" width="300"></a><br><sub><b>Image 1</b>: Welcome without connection</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE1.jpeg"><img src="images/s3-sofia-SE1.jpeg" width="300"></a><br><sub><b>Image 3</b>: Welcome without connection</sub></td></tr></table>
 
 **Give location permission: location permission**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE2.jpeg"><img src="images/s3-sofia-SE2.jpeg" width="300"></a><br><sub><b>Image 2</b>: Location permission without connection</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE2.jpeg"><img src="images/s3-sofia-SE2.jpeg" width="300"></a><br><sub><b>Image 4</b>: Location permission without connection</sub></td></tr></table>
 
 **See my schedule: schedule**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE3.jpeg"><img src="images/s3-sofia-SE3.jpeg" width="300"></a><br><sub><b>Image 3</b>: Schedule without connection</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE3.jpeg"><img src="images/s3-sofia-SE3.jpeg" width="300"></a><br><sub><b>Image 5</b>: Schedule without connection</sub></td></tr></table>
 
 **See the Open Tables: Open Tables**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE4a.jpeg"><img src="images/s3-sofia-SE4a.jpeg" width="300"></a><br><sub><b>Image 4</b>: Open Tables without connection, Join disabled</sub></td><td align="center" valign="top"><a href="images/s3-sofia-SE4b-SC6.jpeg"><img src="images/s3-sofia-SE4b-SC6.jpeg" width="300"></a><br><sub><b>Image 5</b>: Open Tables without connection: last building and avatars shown from the cache</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE4a.jpeg"><img src="images/s3-sofia-SE4a.jpeg" width="300"></a><br><sub><b>Image 6</b>: Open Tables without connection, Join disabled</sub></td><td align="center" valign="top"><a href="images/s3-sofia-SE4b-SC6.jpeg"><img src="images/s3-sofia-SE4b-SC6.jpeg" width="300"></a><br><sub><b>Image 7</b>: Open Tables without connection: last building and avatars shown from the cache</sub></td></tr></table>
 
 **See my Open Tables: my Open Tables**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE5.jpeg"><img src="images/s3-sofia-SE5.jpeg" width="300"></a><br><sub><b>Image 6</b>: My Open Tables without connection</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE5.jpeg"><img src="images/s3-sofia-SE5.jpeg" width="300"></a><br><sub><b>Image 8</b>: My Open Tables without connection</sub></td></tr></table>
 
 **Create an Open Table: create Open Table**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE6.jpeg"><img src="images/s3-sofia-SE6.jpeg" width="300"></a><br><sub><b>Image 7</b>: Creating a table without connection, Publish disabled</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE6.jpeg"><img src="images/s3-sofia-SE6.jpeg" width="300"></a><br><sub><b>Image 9</b>: Creating a table without connection, Publish disabled</sub></td></tr></table>
 
 **Leave the wizard: create Open Table**
 
-<p><a href="images/s3-sofia-SE10.png"><img src="images/s3-sofia-SE10.png" width="850"></a><br><sub><b>Image 8</b>: Abandonment in the outbox: in airplane mode I completed 2 steps and went back, and it stays in the queue</sub></p>
+<p><a href="images/s3-sofia-SE10.png"><img src="images/s3-sofia-SE10.png" width="850"></a><br><sub><b>Image 10</b>: Abandonment in the outbox: in airplane mode I completed 2 steps and went back, and it stays in the queue</sub></p>
 
-<p><a href="images/s3-sofia-SE11.png"><img src="images/s3-sofia-SE11.png" width="850"></a><br><sub><b>Image 9</b>: app_session in the outbox: when there is internet again these rows disappear and the action is done</sub></p>
+<p><a href="images/s3-sofia-SE11.png"><img src="images/s3-sofia-SE11.png" width="850"></a><br><sub><b>Image 11</b>: app_session in the outbox: when there is internet again these rows disappear and the action is done</sub></p>
 
 **See one table: table detail**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE7.jpeg"><img src="images/s3-sofia-SE7.jpeg" width="300"></a><br><sub><b>Image 10</b>: Table detail without connection</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE7.jpeg"><img src="images/s3-sofia-SE7.jpeg" width="300"></a><br><sub><b>Image 12</b>: Table detail without connection</sub></td></tr></table>
 
 **Join or leave a table: table detail**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE9a.jpeg"><img src="images/s3-sofia-SE9a.jpeg" width="300"></a><br><sub><b>Image 11</b>: Joining a table without connection: Pendiente de enviar</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE9a.jpeg"><img src="images/s3-sofia-SE9a.jpeg" width="300"></a><br><sub><b>Image 13</b>: Joining a table without connection: Pendiente de enviar</sub></td></tr></table>
 
-<p><a href="images/s3-sofia-SE9b.png"><img src="images/s3-sofia-SE9b.png" width="850"></a><br><sub><b>Image 12</b>: Outbox with one single row open_table_join after tapping Join</sub></p>
+<p><a href="images/s3-sofia-SE9b.png"><img src="images/s3-sofia-SE9b.png" width="850"></a><br><sub><b>Image 14</b>: Outbox with one single row open_table_join after tapping Join</sub></p>
 
 **See recommendations: recommendations**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE13.jpeg"><img src="images/s3-sofia-SE13.jpeg" width="300"></a><br><sub><b>Image 13</b>: Recommendations without connection, shown from Hive</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE13.jpeg"><img src="images/s3-sofia-SE13.jpeg" width="300"></a><br><sub><b>Image 15</b>: Recommendations without connection, shown from Hive</sub></td></tr></table>
 
 **Rationale:** For the schedule and the tables we want fresh data when the network answers, but a student with a bad signal still needs the last data. The catalogs almost never change, so we ask the network only after 24 hours. What the student did (join, leave, report) goes to the queue so it is not lost.
 
@@ -194,74 +204,74 @@ The shared base, built by Sofía, is a service that checks the connection for re
 
 | Scenario | Screen | Strategy | What happens without a connection | Evidence |
 |---|---|---|---|---|
-|    Log in | login | Network only | Logging in needs the back. A banner says "Necesitas conexión para iniciar sesión" and the Reintentar button checks the connection. It stops after 15 seconds. | Image 14 |
-|    Use the main screen | main | Check paused | The tabs work and the app opens the last tab used. The check for notifications (every 10 seconds) is paused and starts again when the connection returns. The notifications come from SQLite. | Image 15 |
-|    See friends | friends | Network falling back to cache and queue | Friends and requests come from SQLite ("Sin conexión · mostrando tus amigos guardados"). The search is off. Sending, accepting or rejecting a request goes to the queue and the button says "Pendiente de enviar". | Image 16, Image 17, Image 18, Image 19 |
-|    See my match | match | Network falling back to cache | The active gap and the match come from saved data. The button says "Buscar un match necesita conexión". | Image 15, Image 20 |
-|    Search for a match | searching match | Cancel and retry | If the connection is lost during the search, it stops with "Se perdió la conexión durante la búsqueda" and a Reintentar button. | Image 21, Image 22 |
-|   Wait for an answer | waiting | Check paused | The check (every 3 seconds) is paused. The banner says "Sin conexión · revisión en pausa" and the last saved state stays. | Image 23 |
-|   Receive an invitation | match invitation | Network falling back to cache and queue | The saved invitation opens. Accepting or declining goes to the queue and the button says "Pendiente de enviar". | Image 24, Image 25, Image 26, Image 27 |
-|    See "It's a match" | it's a match | Network falling back to cache | The saved match is shown, read only, with "Actualizar necesita conexión". | Image 28, Image 29 |
-|    Connect Google | connect Google | Network only | The button is off with "Conectar Google necesita conexión", because the sign in happens on Google. | Image 30 |
-|    Take the table photo | create Open Table (photo only) | Local file | The photo is copied to a saved folder, so if the app closes or there is no connection, the wizard gets it back. Publish stays off without a connection, and the photo waits in that folder until the table can be published. | Image 31, Image 32 |
+|     Log in | login | Network only | Logging in needs the back. A banner says "Necesitas conexión para iniciar sesión" and the Reintentar button checks the connection. It stops after 15 seconds. | Image 16 |
+|     Use the main screen | main | Check paused | The tabs work and the app opens the last tab used. The check for notifications (every 10 seconds) is paused and starts again when the connection returns. The notifications come from SQLite. | Image 17 |
+|     See friends | friends | Network falling back to cache and queue | Friends and requests come from SQLite ("Sin conexión · mostrando tus amigos guardados"). The search is off. Sending, accepting or rejecting a request goes to the queue and the button says "Pendiente de enviar". | Image 18, Image 19, Image 20, Image 21 |
+|     See my match | match | Network falling back to cache | The active gap and the match come from saved data. The button says "Buscar un match necesita conexión". | Image 17, Image 22 |
+|     Search for a match | searching match | Cancel and retry | If the connection is lost during the search, it stops with "Se perdió la conexión durante la búsqueda" and a Reintentar button. | Image 23, Image 24 |
+|    Wait for an answer | waiting | Check paused | The check (every 3 seconds) is paused. The banner says "Sin conexión · revisión en pausa" and the last saved state stays. | Image 25 |
+|    Receive an invitation | match invitation | Network falling back to cache and queue | The saved invitation opens. Accepting or declining goes to the queue and the button says "Pendiente de enviar". | Image 26, Image 27, Image 28, Image 29 |
+|     See "It's a match" | it's a match | Network falling back to cache | The saved match is shown, read only, with "Actualizar necesita conexión". | Image 30, Image 31 |
+|     Connect Google | connect Google | Network only | The button is off with "Conectar Google necesita conexión", because the sign in happens on Google. | Image 32 |
+|     Take the table photo | create Open Table (photo only) | Local file | The photo is copied to a saved folder, so if the app closes or there is no connection, the wizard gets it back. Publish stays off without a connection, and the photo waits in that folder until the table can be published. | Image 33, Image 34 |
 
 **Evidence**
 
 **Log in: login**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-E1.jpeg"><img src="images/s3-joel-E1.jpeg" width="300"></a><br><sub><b>Image 14</b>: Login in airplane mode: banner and Reintentar button</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-E1.jpeg"><img src="images/s3-joel-E1.jpeg" width="300"></a><br><sub><b>Image 16</b>: Login in airplane mode: banner and Reintentar button</sub></td></tr></table>
 
 **Use the main screen: main**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-E3-E9.jpeg"><img src="images/s3-joel-E3-E9.jpeg" width="300"></a><br><sub><b>Image 15</b>: Main screen and Match screen in airplane mode: both banners and "Buscar un match necesita conexión"</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-E3-E9.jpeg"><img src="images/s3-joel-E3-E9.jpeg" width="300"></a><br><sub><b>Image 17</b>: Main screen and Match screen in airplane mode: both banners and "Buscar un match necesita conexión"</sub></td></tr></table>
 
 **See friends: friends**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-E5.jpeg"><img src="images/s3-joel-E5.jpeg" width="300"></a><br><sub><b>Image 16</b>: Friends without connection: saved friends and search disabled</sub></td><td align="center" valign="top"><a href="images/s3-joel-E6.png"><img src="images/s3-joel-E6.png" width="300"></a><br><sub><b>Image 17</b>: Pendiente de enviar after tapping accept several times</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-E5.jpeg"><img src="images/s3-joel-E5.jpeg" width="300"></a><br><sub><b>Image 18</b>: Friends without connection: saved friends and search disabled</sub></td><td align="center" valign="top"><a href="images/s3-joel-E6.png"><img src="images/s3-joel-E6.png" width="300"></a><br><sub><b>Image 19</b>: Pendiente de enviar after tapping accept several times</sub></td></tr></table>
 
-<p><a href="images/s3-joel-E7.jpeg"><img src="images/s3-joel-E7.jpeg" width="850"></a><br><sub><b>Image 18</b>: Outbox with one single row</sub></p>
+<p><a href="images/s3-joel-E7.jpeg"><img src="images/s3-joel-E7.jpeg" width="850"></a><br><sub><b>Image 20</b>: Outbox with one single row</sub></p>
 
-<p><a href="images/s3-joel-E8.jpeg"><img src="images/s3-joel-E8.jpeg" width="850"></a><br><sub><b>Image 19</b>: Internet back: outbox empty and the list updated</sub></p>
+<p><a href="images/s3-joel-E8.jpeg"><img src="images/s3-joel-E8.jpeg" width="850"></a><br><sub><b>Image 21</b>: Internet back: outbox empty and the list updated</sub></p>
 
 **See my match: match**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-E3-E9.jpeg"><img src="images/s3-joel-E3-E9.jpeg" width="300"></a><br><sub><b>Image 15</b>: Main screen and Match screen in airplane mode: both banners and "Buscar un match necesita conexión"</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-E3-E9.jpeg"><img src="images/s3-joel-E3-E9.jpeg" width="300"></a><br><sub><b>Image 17</b>: Main screen and Match screen in airplane mode: both banners and "Buscar un match necesita conexión"</sub></td></tr></table>
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-M1-match.jpeg"><img src="images/s3-joel-M1-match.jpeg" width="300"></a><br><sub><b>Image 20</b>: Match tab in airplane mode: saved gap, MATCH off and Buscar un match necesita conexión</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-M1-match.jpeg"><img src="images/s3-joel-M1-match.jpeg" width="300"></a><br><sub><b>Image 22</b>: Match tab in airplane mode: saved gap, MATCH off and Buscar un match necesita conexión</sub></td></tr></table>
 
 **Search for a match: searching match**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-E10.jpeg"><img src="images/s3-joel-E10.jpeg" width="300"></a><br><sub><b>Image 21</b>: Search interrupted: Se perdió la conexión durante la búsqueda, with Reintentar</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-E10.jpeg"><img src="images/s3-joel-E10.jpeg" width="300"></a><br><sub><b>Image 23</b>: Search interrupted: Se perdió la conexión durante la búsqueda, with Reintentar</sub></td></tr></table>
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-M2b-retry.jpeg"><img src="images/s3-joel-M2b-retry.jpeg" width="300"></a><br><sub><b>Image 22</b>: Reintentar without a connection: the short notice Sigues sin conexión</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-M2b-retry.jpeg"><img src="images/s3-joel-M2b-retry.jpeg" width="300"></a><br><sub><b>Image 24</b>: Reintentar without a connection: the short notice Sigues sin conexión</sub></td></tr></table>
 
 **Wait for an answer: waiting**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-E11.jpeg"><img src="images/s3-joel-E11.jpeg" width="300"></a><br><sub><b>Image 23</b>: Waiting for a response without a connection: Sin conexión · revisión en pausa and the last saved state</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-E11.jpeg"><img src="images/s3-joel-E11.jpeg" width="300"></a><br><sub><b>Image 25</b>: Waiting for a response without a connection: Sin conexión · revisión en pausa and the last saved state</sub></td></tr></table>
 
 **Receive an invitation: match invitation**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-E12.jpeg"><img src="images/s3-joel-E12.jpeg" width="300"></a><br><sub><b>Image 24</b>: Saved invitation: Accept pressed offline, Pendiente de enviar</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-E12.jpeg"><img src="images/s3-joel-E12.jpeg" width="300"></a><br><sub><b>Image 26</b>: Saved invitation: Accept pressed offline, Pendiente de enviar</sub></td></tr></table>
 
-<p><a href="images/s3-joel-E13.jpeg"><img src="images/s3-joel-E13.jpeg" width="850"></a><br><sub><b>Image 25</b>: Outbox: one single match_invitation_accept row</sub></p>
+<p><a href="images/s3-joel-E13.jpeg"><img src="images/s3-joel-E13.jpeg" width="850"></a><br><sub><b>Image 27</b>: Outbox: one single match_invitation_accept row</sub></p>
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-E14a.jpeg"><img src="images/s3-joel-E14a.jpeg" width="300"></a><br><sub><b>Image 26</b>: Internet back: the invitation shows as already answered (accepted)</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-E14a.jpeg"><img src="images/s3-joel-E14a.jpeg" width="300"></a><br><sub><b>Image 28</b>: Internet back: the invitation shows as already answered (accepted)</sub></td></tr></table>
 
-<p><a href="images/s3-joel-E14b.jpeg"><img src="images/s3-joel-E14b.jpeg" width="850"></a><br><sub><b>Image 27</b>: Internet back: the outbox is empty</sub></p>
+<p><a href="images/s3-joel-E14b.jpeg"><img src="images/s3-joel-E14b.jpeg" width="850"></a><br><sub><b>Image 29</b>: Internet back: the outbox is empty</sub></p>
 
 **See "It's a match": it's a match**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-E15.png"><img src="images/s3-joel-E15.png" width="300"></a><br><sub><b>Image 28</b>: It's a match without connection, read only</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-E15.png"><img src="images/s3-joel-E15.png" width="300"></a><br><sub><b>Image 30</b>: It's a match without connection, read only</sub></td></tr></table>
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-E15b.jpeg"><img src="images/s3-joel-E15b.jpeg" width="300"></a><br><sub><b>Image 29</b>: It's a match offline: saved match with Aceptado and Actualizar necesita conexión</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-E15b.jpeg"><img src="images/s3-joel-E15b.jpeg" width="300"></a><br><sub><b>Image 31</b>: It's a match offline: saved match with Aceptado and Actualizar necesita conexión</sub></td></tr></table>
 
 **Connect Google: connect Google**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-E16.jpeg"><img src="images/s3-joel-E16.jpeg" width="300"></a><br><sub><b>Image 30</b>: Connect Google disabled (reached from the schedule setup in the registration)</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-E16.jpeg"><img src="images/s3-joel-E16.jpeg" width="300"></a><br><sub><b>Image 32</b>: Connect Google disabled (reached from the schedule setup in the registration)</sub></td></tr></table>
 
 **Take the table photo: create Open Table (photo only)**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-E17a.jpeg"><img src="images/s3-joel-E17a.jpeg" width="300"></a><br><sub><b>Image 31</b>: The table is created with internet and the photo is taken</sub></td><td align="center" valign="top"><a href="images/s3-joel-E17b.jpeg"><img src="images/s3-joel-E17b.jpeg" width="300"></a><br><sub><b>Image 32</b>: Internet off and the app closed: the data is still saved</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-E17a.jpeg"><img src="images/s3-joel-E17a.jpeg" width="300"></a><br><sub><b>Image 33</b>: The table is created with internet and the photo is taken</sub></td><td align="center" valign="top"><a href="images/s3-joel-E17b.jpeg"><img src="images/s3-joel-E17b.jpeg" width="300"></a><br><sub><b>Image 34</b>: Internet off and the app closed: the data is still saved</sub></td></tr></table>
 
 **Rationale:** Login and Google need the back, so we explain it and offer a retry. The checks that repeat stop without a connection so they do not waste battery, and the other screens show what is saved. Accept and reject of the same request share one key, so there is only one decision per request.
 
@@ -289,105 +299,105 @@ We use one SQLite database for the whole app. Each of us adds our own tables in 
 
 | Data | Storage | Why | Evidence |
 |---|---|---|---|
-|    Classes and gaps | SQLite | They are lists per user, replaced as a whole with each answer. | Image 33, Image 34 |
-|    Lists of Open Tables (all and mine) | SQLite | One table can be in both lists, so each list is saved and replaced on its own. | Image 35, Image 36 |
-|    Table detail and participants | SQLite | We look it up by id when the memory cache has nothing. | Image 37 |
-|    Last recommendation of each user | Hive | It is one complete object read by key, and it is shown right away. | Image 38 |
-|    Catalogs of activities and buildings (JSON) | File | They are JSON that almost never changes, so we use them for 24 hours. | Image 39 |
+|     Classes and gaps | SQLite | They are lists per user, replaced as a whole with each answer. | Image 35, Image 36 |
+|     Lists of Open Tables (all and mine) | SQLite | One table can be in both lists, so each list is saved and replaced on its own. | Image 37, Image 38 |
+|     Table detail and participants | SQLite | We look it up by id when the memory cache has nothing. | Image 39 |
+|     Last recommendation of each user | Hive | It is one complete object read by key, and it is shown right away. | Image 40 |
+|     Catalogs of activities and buildings (JSON) | File | They are JSON that almost never changes, so we use them for 24 hours. | Image 41 |
 | Last building and the reminders switch | SharedPreferences | They are tiny values. |  |
-|    Tests of the DAOs | | We tested that each list is replaced and read back, that "all" and "mine" are independent and that logout removes only that user's data. | Image 40 |
-|    Code analysis | | We ran flutter analyze on the whole app: no errors and no warnings. | Image 41 |
+|     Tests of the DAOs | | We tested that each list is replaced and read back, that "all" and "mine" are independent and that logout removes only that user's data. | Image 42 |
+|     Code analysis | | We ran flutter analyze on the whole app: no errors and no warnings. | Image 43 |
 
 **Evidence**
 
 **Classes and gaps**
 
-<p><a href="images/s3-sofia-S2.png"><img src="images/s3-sofia-S2.png" width="850"></a><br><sub><b>Image 33</b>: Table class_blocks with its rows and saved_at</sub></p>
+<p><a href="images/s3-sofia-S2.png"><img src="images/s3-sofia-S2.png" width="850"></a><br><sub><b>Image 35</b>: Table class_blocks with its rows and saved_at</sub></p>
 
-<p><a href="images/s3-sofia-S3.png"><img src="images/s3-sofia-S3.png" width="850"></a><br><sub><b>Image 34</b>: Table gaps with its rows and saved_at</sub></p>
+<p><a href="images/s3-sofia-S3.png"><img src="images/s3-sofia-S3.png" width="850"></a><br><sub><b>Image 36</b>: Table gaps with its rows and saved_at</sub></p>
 
 **Lists of Open Tables (all and mine)**
 
-<p><a href="images/s3-sofia-S4.png"><img src="images/s3-sofia-S4.png" width="850"></a><br><sub><b>Image 35</b>: Table open_tables_cache, list ALL</sub></p>
+<p><a href="images/s3-sofia-S4.png"><img src="images/s3-sofia-S4.png" width="850"></a><br><sub><b>Image 37</b>: Table open_tables_cache, list ALL</sub></p>
 
-<p><a href="images/s3-sofia-S5.png"><img src="images/s3-sofia-S5.png" width="850"></a><br><sub><b>Image 36</b>: Table open_tables_cache, list MINE</sub></p>
+<p><a href="images/s3-sofia-S5.png"><img src="images/s3-sofia-S5.png" width="850"></a><br><sub><b>Image 38</b>: Table open_tables_cache, list MINE</sub></p>
 
 **Table detail and participants**
 
-<p><a href="images/s3-sofia-S6.png"><img src="images/s3-sofia-S6.png" width="850"></a><br><sub><b>Image 37</b>: Table open_table_details</sub></p>
+<p><a href="images/s3-sofia-S6.png"><img src="images/s3-sofia-S6.png" width="850"></a><br><sub><b>Image 39</b>: Table open_table_details</sub></p>
 
 **Last recommendation of each user**
 
-<p><a href="images/s3-sofia-S7.png"><img src="images/s3-sofia-S7.png" width="850"></a><br><sub><b>Image 38</b>: Hive: sofia_recommendations, the last recommendation of each user</sub></p>
+<p><a href="images/s3-sofia-S7.png"><img src="images/s3-sofia-S7.png" width="850"></a><br><sub><b>Image 40</b>: Hive: sofia_recommendations, the last recommendation of each user</sub></p>
 
 **Catalogs of activities and buildings (JSON)**
 
-<p><a href="images/s3-sofia-S8.png"><img src="images/s3-sofia-S8.png" width="850"></a><br><sub><b>Image 39</b>: Catalogs activities.json and buildings.json saved on the phone</sub></p>
+<p><a href="images/s3-sofia-S8.png"><img src="images/s3-sofia-S8.png" width="850"></a><br><sub><b>Image 41</b>: Catalogs activities.json and buildings.json saved on the phone</sub></p>
 
 **Tests of the DAOs**
 
-<p><a href="images/s3-sofia-S1a.png"><img src="images/s3-sofia-S1a.png" width="850"></a><br><sub><b>Image 40</b>: Test of the DAOs (sofia_dao_test.dart): all 6 tests pass</sub></p>
+<p><a href="images/s3-sofia-S1a.png"><img src="images/s3-sofia-S1a.png" width="850"></a><br><sub><b>Image 42</b>: Test of the DAOs (sofia_dao_test.dart): all 6 tests pass</sub></p>
 
 On logout we delete what was saved for that user, so the next person on the phone does not see it. The catalogs stay because they are the same for everyone.
 
 **Code analysis**
 
-<p><a href="images/s3-analyze.png"><img src="images/s3-analyze.png" width="850"></a><br><sub><b>Image 41</b>: flutter analyze: no errors and no warnings (46 info messages about withOpacity, only the last ones are shown)</sub></p>
+<p><a href="images/s3-analyze.png"><img src="images/s3-analyze.png" width="850"></a><br><sub><b>Image 43</b>: flutter analyze: no errors and no warnings (46 info messages about withOpacity, only the last ones are shown)</sub></p>
 
 #### 4.1.3 Joel Niño
 
 | Data | Storage | Why | Evidence |
 |---|---|---|---|
-|    Friends, friend requests, notifications and matches | SQLite | They are lists filtered by user. Each row keeps the whole object as JSON plus the columns we filter by, because the objects are nested. One shared class serves the four tables. | Image 42, Image 43, Image 44, Image 45 |
-|    Profile of the user and his gaps | Hive | Each is one object read by key. With the gaps saved, the Match tab knows the active gap without a connection. | Image 46 |
-|    Photo of the table | File | A photo is a big file, and the camera leaves it in a temporary folder that the phone can clean. We delete it when the table is published. | Image 47, Image 48, Image 49, Image 50, Image 51 |
-|    Last tab, path of the pending photo and favorite activity | SharedPreferences | They are small single values. The favorite activity lets the wizard preselect it without a connection. | Image 52, Image 53, Image 54 |
-|    Tests of the DAOs | | We tested that each list keeps only the rows of its user, with the nested data, the read flag of the notifications and the gap of the match. | Image 55 |
-|    Code analysis | | Same analysis of the whole app: no errors and no warnings. | Image 41 |
+|     Friends, friend requests, notifications and matches | SQLite | They are lists filtered by user. Each row keeps the whole object as JSON plus the columns we filter by, because the objects are nested. One shared class serves the four tables. | Image 44, Image 45, Image 46, Image 47 |
+|     Profile of the user and his gaps | Hive | Each is one object read by key. With the gaps saved, the Match tab knows the active gap without a connection. | Image 48 |
+|     Photo of the table | File | A photo is a big file, and the camera leaves it in a temporary folder that the phone can clean. We delete it when the table is published. | Image 49, Image 50, Image 51, Image 52, Image 53 |
+|     Last tab, path of the pending photo and favorite activity | SharedPreferences | They are small single values. The favorite activity lets the wizard preselect it without a connection. | Image 54, Image 55, Image 56 |
+|     Tests of the DAOs | | We tested that each list keeps only the rows of its user, with the nested data, the read flag of the notifications and the gap of the match. | Image 57 |
+|     Code analysis | | Same analysis of the whole app: no errors and no warnings. | Image 43 |
 
 **Evidence**
 
 **Friends, friend requests, notifications and matches**
 
-<p><a href="images/s3-joel-4a.jpeg"><img src="images/s3-joel-4a.jpeg" width="850"></a><br><sub><b>Image 42</b>: Table friends with user_id and saved_at</sub></p>
+<p><a href="images/s3-joel-4a.jpeg"><img src="images/s3-joel-4a.jpeg" width="850"></a><br><sub><b>Image 44</b>: Table friends with user_id and saved_at</sub></p>
 
-<p><a href="images/s3-joel-4b.jpeg"><img src="images/s3-joel-4b.jpeg" width="850"></a><br><sub><b>Image 43</b>: Table friend_requests with rows</sub></p>
+<p><a href="images/s3-joel-4b.jpeg"><img src="images/s3-joel-4b.jpeg" width="850"></a><br><sub><b>Image 45</b>: Table friend_requests with rows</sub></p>
 
-<p><a href="images/s3-joel-5.jpeg"><img src="images/s3-joel-5.jpeg" width="850"></a><br><sub><b>Image 44</b>: Table notifications with is_read</sub></p>
+<p><a href="images/s3-joel-5.jpeg"><img src="images/s3-joel-5.jpeg" width="850"></a><br><sub><b>Image 46</b>: Table notifications with is_read</sub></p>
 
-<p><a href="images/s3-joel-6.jpeg"><img src="images/s3-joel-6.jpeg" width="850"></a><br><sub><b>Image 45</b>: Table matches with gap_id (filled when an invitation is received or accepted, or when Match is opened inside an active gap)</sub></p>
+<p><a href="images/s3-joel-6.jpeg"><img src="images/s3-joel-6.jpeg" width="850"></a><br><sub><b>Image 47</b>: Table matches with gap_id (filled when an invitation is received or accepted, or when Match is opened inside an active gap)</sub></p>
 
 **Profile of the user and his gaps**
 
-<p><a href="images/s3-joel-3.jpeg"><img src="images/s3-joel-3.jpeg" width="850"></a><br><sub><b>Image 46</b>: Hive: profile_id with the profile of the user</sub></p>
+<p><a href="images/s3-joel-3.jpeg"><img src="images/s3-joel-3.jpeg" width="850"></a><br><sub><b>Image 48</b>: Hive: profile_id with the profile of the user</sub></p>
 
 **Photo of the table**
 
-<p><a href="images/s3-joel-8a-1.jpeg"><img src="images/s3-joel-8a-1.jpeg" width="850"></a><br><sub><b>Image 47</b>: File in pending_photos/</sub></p>
+<p><a href="images/s3-joel-8a-1.jpeg"><img src="images/s3-joel-8a-1.jpeg" width="850"></a><br><sub><b>Image 49</b>: File in pending_photos/</sub></p>
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-8a-2.jpeg"><img src="images/s3-joel-8a-2.jpeg" width="300"></a><br><sub><b>Image 48</b>: The photo taken in the wizard, seen on the phone</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-8a-2.jpeg"><img src="images/s3-joel-8a-2.jpeg" width="300"></a><br><sub><b>Image 50</b>: The photo taken in the wizard, seen on the phone</sub></td></tr></table>
 
-<p><a href="images/s3-joel-8c.jpeg"><img src="images/s3-joel-8c.jpeg" width="850"></a><br><sub><b>Image 49</b>: The saved photo opened (the real image)</sub></p>
+<p><a href="images/s3-joel-8c.jpeg"><img src="images/s3-joel-8c.jpeg" width="850"></a><br><sub><b>Image 51</b>: The saved photo opened (the real image)</sub></p>
 
-<p><a href="images/s3-joel-9a-1.jpeg"><img src="images/s3-joel-9a-1.jpeg" width="850"></a><br><sub><b>Image 50</b>: pending_photos/ empty after publishing the table</sub></p>
+<p><a href="images/s3-joel-9a-1.jpeg"><img src="images/s3-joel-9a-1.jpeg" width="850"></a><br><sub><b>Image 52</b>: pending_photos/ empty after publishing the table</sub></p>
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-9a-2.jpeg"><img src="images/s3-joel-9a-2.jpeg" width="300"></a><br><sub><b>Image 51</b>: The published table with its photo, in My Open Tables</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-9a-2.jpeg"><img src="images/s3-joel-9a-2.jpeg" width="300"></a><br><sub><b>Image 53</b>: The published table with its photo, in My Open Tables</sub></td></tr></table>
 
 **Last tab, path of the pending photo and favorite activity**
 
-<p><a href="images/s3-joel-7a.jpeg"><img src="images/s3-joel-7a.jpeg" width="850"></a><br><sub><b>Image 52</b>: main_last_tab with value 2 and then value 1 after changing tab</sub></p>
+<p><a href="images/s3-joel-7a.jpeg"><img src="images/s3-joel-7a.jpeg" width="850"></a><br><sub><b>Image 54</b>: main_last_tab with value 2 and then value 1 after changing tab</sub></p>
 
-<p><a href="images/s3-joel-8b.jpeg"><img src="images/s3-joel-8b.jpeg" width="850"></a><br><sub><b>Image 53</b>: Path of the pending photo in the preferences</sub></p>
+<p><a href="images/s3-joel-8b.jpeg"><img src="images/s3-joel-8b.jpeg" width="850"></a><br><sub><b>Image 55</b>: Path of the pending photo in the preferences</sub></p>
 
-<p><a href="images/s3-joel-9b.jpeg"><img src="images/s3-joel-9b.jpeg" width="850"></a><br><sub><b>Image 54</b>: Preferences without the photo path after publishing</sub></p>
+<p><a href="images/s3-joel-9b.jpeg"><img src="images/s3-joel-9b.jpeg" width="850"></a><br><sub><b>Image 56</b>: Preferences without the photo path after publishing</sub></p>
 
 **Tests of the DAOs**
 
-<p><a href="images/s3-joel-1a.png"><img src="images/s3-joel-1a.png" width="850"></a><br><sub><b>Image 55</b>: Tests of the DAOs: the 4 tests pass</sub></p>
+<p><a href="images/s3-joel-1a.png"><img src="images/s3-joel-1a.png" width="850"></a><br><sub><b>Image 57</b>: Tests of the DAOs: the 4 tests pass</sub></p>
 
 **Code analysis**
 
-<p><a href="images/s3-analyze.png"><img src="images/s3-analyze.png" width="850"></a><br><sub><b>Image 41</b>: flutter analyze: no errors and no warnings (46 info messages about withOpacity, only the last ones are shown)</sub></p>
+<p><a href="images/s3-analyze.png"><img src="images/s3-analyze.png" width="850"></a><br><sub><b>Image 43</b>: flutter analyze: no errors and no warnings (46 info messages about withOpacity, only the last ones are shown)</sub></p>
 
 #### 4.1.4 Miguel Cabrera
 
@@ -411,96 +421,96 @@ Flutter has one main thread that draws the screen, and a long task there freezes
 
 | Tool | Where | What it does and why | Evidence |
 |---|---|---|---|
-|    Isolate | Schedule screen | Today's classes and gaps are filtered, mixed and sorted by time in an isolate. It only receives maps of numbers and text. We did this so the main thread only draws the screen. | Image 56, Image 57, Image 58 |
-|    Future with handler and async/await | Recommendations | await waits for the answer, with an 8 second limit. .then saves it in Hive and shows it. .catchError keeps the saved answer if the network fails. | Image 59, Image 60 |
-|    Future with handler | Leaving the wizard | The abandonment report is not awaited. .catchError handles a failure, and the student leaves without waiting. | Image 61 |
-|    Stream | Connection and light sensor | The connection stream reloads the screens by itself. The light sensor stream changes to dark mode below 10 lux and to light mode above 30 lux. | Image 62, Image 63, Image 64, Image 65 |
+|     Isolate | Schedule screen | Today's classes and gaps are filtered, mixed and sorted by time in an isolate. It only receives maps of numbers and text. We did this so the main thread only draws the screen. | Image 58, Image 59, Image 60 |
+|     Future with handler and async/await | Recommendations | await waits for the answer, with an 8 second limit. .then saves it in Hive and shows it. .catchError keeps the saved answer if the network fails. | Image 61, Image 62 |
+|     Future with handler | Leaving the wizard | The abandonment report is not awaited. .catchError handles a failure, and the student leaves without waiting. | Image 63 |
+|     Stream | Connection and light sensor | The connection stream reloads the screens by itself. The light sensor stream changes to dark mode below 10 lux and to light mode above 30 lux. | Image 64, Image 65, Image 66, Image 67 |
 | Future | Location permission | The permission dialog answers once, so one await is enough. |  |
-|    Tests | Schedule and recommendations | We tested that the schedule is sorted, that errors are shown and that the saved recommendation stays when the network fails. | Image 66 |
+|     Tests | Schedule and recommendations | We tested that the schedule is sorted, that errors are shown and that the saved recommendation stays when the network fails. | Image 68 |
 
 **Evidence**
 
 **Isolate: Schedule screen**
 
-<p><a href="images/s3-sofia-SM2a.png"><img src="images/s3-sofia-SM2a.png" width="850"></a><br><sub><b>Image 56</b>: Isolate: the ViewModel sends the work from main and processSchedule runs in _RemoteRunner</sub></p>
+<p><a href="images/s3-sofia-SM2a.png"><img src="images/s3-sofia-SM2a.png" width="850"></a><br><sub><b>Image 58</b>: Isolate: the ViewModel sends the work from main and processSchedule runs in _RemoteRunner</sub></p>
 
-<p><a href="images/s3-sofia-SM2b.png"><img src="images/s3-sofia-SM2b.png" width="850"></a><br><sub><b>Image 57</b>: Isolate.run in _buildTodayItems</sub></p>
+<p><a href="images/s3-sofia-SM2b.png"><img src="images/s3-sofia-SM2b.png" width="850"></a><br><sub><b>Image 59</b>: Isolate.run in _buildTodayItems</sub></p>
 
-<p><a href="images/s3-sofia-SM2c.png"><img src="images/s3-sofia-SM2c.png" width="850"></a><br><sub><b>Image 58</b>: processSchedule, the top-level function that runs in the isolate</sub></p>
+<p><a href="images/s3-sofia-SM2c.png"><img src="images/s3-sofia-SM2c.png" width="850"></a><br><sub><b>Image 60</b>: processSchedule, the top-level function that runs in the isolate</sub></p>
 
 **Future with handler and async/await: Recommendations**
 
-<p><a href="images/s3-sofia-SM4a.png"><img src="images/s3-sofia-SM4a.png" width="850"></a><br><sub><b>Image 59</b>: Future with handler + await: recommendations</sub></p>
+<p><a href="images/s3-sofia-SM4a.png"><img src="images/s3-sofia-SM4a.png" width="850"></a><br><sub><b>Image 61</b>: Future with handler + await: recommendations</sub></p>
 
-<p><a href="images/s3-sofia-SM4b.png"><img src="images/s3-sofia-SM4b.png" width="850"></a><br><sub><b>Image 60</b>: Test: cache then network, the saved answer stays when the network fails</sub></p>
+<p><a href="images/s3-sofia-SM4b.png"><img src="images/s3-sofia-SM4b.png" width="850"></a><br><sub><b>Image 62</b>: Test: cache then network, the saved answer stays when the network fails</sub></p>
 
 **Future with handler: Leaving the wizard**
 
-<p><a href="images/s3-sofia-SM3.png"><img src="images/s3-sofia-SM3.png" width="850"></a><br><sub><b>Image 61</b>: Future with handler, without await: the abandonment report</sub></p>
+<p><a href="images/s3-sofia-SM3.png"><img src="images/s3-sofia-SM3.png" width="850"></a><br><sub><b>Image 63</b>: Future with handler, without await: the abandonment report</sub></p>
 
 **Stream: Connection and light sensor**
 
-<p><a href="images/s3-sofia-SM5a.png"><img src="images/s3-sofia-SM5a.png" width="850"></a><br><sub><b>Image 62</b>: Stream of the connectivity</sub></p>
+<p><a href="images/s3-sofia-SM5a.png"><img src="images/s3-sofia-SM5a.png" width="850"></a><br><sub><b>Image 64</b>: Stream of the connectivity</sub></p>
 
-<p><a href="images/s3-sofia-SM5b-code.png"><img src="images/s3-sofia-SM5b-code.png" width="850"></a><br><sub><b>Image 63</b>: Stream of the light sensor</sub></p>
+<p><a href="images/s3-sofia-SM5b-code.png"><img src="images/s3-sofia-SM5b-code.png" width="850"></a><br><sub><b>Image 65</b>: Stream of the light sensor</sub></p>
 
-<p><a href="images/s3-sofia-SM5b-dark.png"><img src="images/s3-sofia-SM5b-dark.png" width="850"></a><br><sub><b>Image 64</b>: Light sensor at 2 lux: dark theme</sub></p>
+<p><a href="images/s3-sofia-SM5b-dark.png"><img src="images/s3-sofia-SM5b-dark.png" width="850"></a><br><sub><b>Image 66</b>: Light sensor at 2 lux: dark theme</sub></p>
 
-<p><a href="images/s3-sofia-SM5c-light.png"><img src="images/s3-sofia-SM5c-light.png" width="850"></a><br><sub><b>Image 65</b>: Light sensor at 30 lux: light theme</sub></p>
+<p><a href="images/s3-sofia-SM5c-light.png"><img src="images/s3-sofia-SM5c-light.png" width="850"></a><br><sub><b>Image 67</b>: Light sensor at 30 lux: light theme</sub></p>
 
 **Tests: Schedule and recommendations**
 
-<p><a href="images/s3-sofia-SM1a.png"><img src="images/s3-sofia-SM1a.png" width="850"></a><br><sub><b>Image 66</b>: Tests of the schedule and recommendations ViewModels</sub></p>
+<p><a href="images/s3-sofia-SM1a.png"><img src="images/s3-sofia-SM1a.png" width="850"></a><br><sub><b>Image 68</b>: Tests of the schedule and recommendations ViewModels</sub></p>
 
 #### 5.1.3 Joel Niño
 
 | Tool | Where | What it does and why | Evidence |
 |---|---|---|---|
-|    Isolate | Table photo | The photo is straightened, reduced to 1080 px wide keeping its proportion and saved as JPEG quality 80, in an isolate. Doing this with an image is heavy, and the function only receives bytes. The log shows that the photo is taken in main and compressed in another isolate, and it went from 296.3 KB to 218.1 KB. | Image 67, Image 68 |
-|    Future with handler and async/await | Match | await waits for the active gap because the search needs it first. Then the match uses .then (use the result) and .catchError (do not stay loading). | Image 69, Image 70 |
-|    Future with handler | Friend request and app opening | The answer is handled with .then and .catchError instead of await with try/catch. | Image 71, Image 72, Image 73, Image 74, Image 75 |
-|    Stream | Queue, invitations, connection and waiting | Events that arrive over time, and the screens listen to them. | Image 76, Image 77, Image 78, Image 79 |
-|    Tests | Photo, friends and match | We tested that the photo is reduced in an isolate and keeps its proportion, that the friend actions return true or false and that the match knows its state. | Image 80 |
+|     Isolate | Table photo | The photo is straightened, reduced to 1080 px wide keeping its proportion and saved as JPEG quality 80, in an isolate. Doing this with an image is heavy, and the function only receives bytes. The log shows that the photo is taken in main and compressed in another isolate, and it went from 296.3 KB to 218.1 KB. | Image 69, Image 70 |
+|     Future with handler and async/await | Match | await waits for the active gap because the search needs it first. Then the match uses .then (use the result) and .catchError (do not stay loading). | Image 71, Image 72 |
+|     Future with handler | Friend request and app opening | The answer is handled with .then and .catchError instead of await with try/catch. | Image 73, Image 74, Image 75, Image 76, Image 77 |
+|     Stream | Queue, invitations, connection and waiting | Events that arrive over time, and the screens listen to them. | Image 78, Image 79, Image 80, Image 81 |
+|     Tests | Photo, friends and match | We tested that the photo is reduced in an isolate and keeps its proportion, that the friend actions return true or false and that the match knows its state. | Image 82 |
 
 **Evidence**
 
 **Isolate: Table photo**
 
-<p><a href="images/s3-joel-M2a.png"><img src="images/s3-joel-M2a.png" width="850"></a><br><sub><b>Image 67</b>: Isolate: takePhoto runs in main and compressPhoto in _RemoteRunner._remoteExecute. The photo weighs less after (296.3 KB to 218.1 KB)</sub></p>
+<p><a href="images/s3-joel-M2a.png"><img src="images/s3-joel-M2a.png" width="850"></a><br><sub><b>Image 69</b>: Isolate: takePhoto runs in main and compressPhoto in _RemoteRunner._remoteExecute. The photo weighs less after (296.3 KB to 218.1 KB)</sub></p>
 
-<p><a href="images/s3-joel-M2b.jpeg"><img src="images/s3-joel-M2b.jpeg" width="850"></a><br><sub><b>Image 68</b>: Code of _compressPhoto with Isolate.run</sub></p>
+<p><a href="images/s3-joel-M2b.jpeg"><img src="images/s3-joel-M2b.jpeg" width="850"></a><br><sub><b>Image 70</b>: Code of _compressPhoto with Isolate.run</sub></p>
 
 **Future with handler and async/await: Match**
 
-<p><a href="images/s3-joel-M4a.jpeg"><img src="images/s3-joel-M4a.jpeg" width="850"></a><br><sub><b>Image 69</b>: refresh() in match_view_model: Future with handler + async/await</sub></p>
+<p><a href="images/s3-joel-M4a.jpeg"><img src="images/s3-joel-M4a.jpeg" width="850"></a><br><sub><b>Image 71</b>: refresh() in match_view_model: Future with handler + async/await</sub></p>
 
-<p><a href="images/s3-joel-M4b.jpeg"><img src="images/s3-joel-M4b.jpeg" width="850"></a><br><sub><b>Image 70</b>: Log of the match screen (MatchMainScreen)</sub></p>
+<p><a href="images/s3-joel-M4b.jpeg"><img src="images/s3-joel-M4b.jpeg" width="850"></a><br><sub><b>Image 72</b>: Log of the match screen (MatchMainScreen)</sub></p>
 
 **Future with handler: Friend request and app opening**
 
-<p><a href="images/s3-joel-M3a.jpeg"><img src="images/s3-joel-M3a.jpeg" width="850"></a><br><sub><b>Image 71</b>: Future with handler in friends_view_model</sub></p>
+<p><a href="images/s3-joel-M3a.jpeg"><img src="images/s3-joel-M3a.jpeg" width="850"></a><br><sub><b>Image 73</b>: Future with handler in friends_view_model</sub></p>
 
-<p><a href="images/s3-joel-M3b.jpeg"><img src="images/s3-joel-M3b.jpeg" width="850"></a><br><sub><b>Image 72</b>: Future with handler in main_view_model</sub></p>
+<p><a href="images/s3-joel-M3b.jpeg"><img src="images/s3-joel-M3b.jpeg" width="850"></a><br><sub><b>Image 74</b>: Future with handler in main_view_model</sub></p>
 
-<p><a href="images/s3-joel-M3d.jpeg"><img src="images/s3-joel-M3d.jpeg" width="850"></a><br><sub><b>Image 73</b>: Test of the error path</sub></p>
+<p><a href="images/s3-joel-M3d.jpeg"><img src="images/s3-joel-M3d.jpeg" width="850"></a><br><sub><b>Image 75</b>: Test of the error path</sub></p>
 
-<p><a href="images/s3-joel-M3e.jpeg"><img src="images/s3-joel-M3e.jpeg" width="850"></a><br><sub><b>Image 74</b>: Test of the success path</sub></p>
+<p><a href="images/s3-joel-M3e.jpeg"><img src="images/s3-joel-M3e.jpeg" width="850"></a><br><sub><b>Image 76</b>: Test of the success path</sub></p>
 
-<p><a href="images/s3-joel-M3f.jpeg"><img src="images/s3-joel-M3f.jpeg" width="850"></a><br><sub><b>Image 75</b>: Tests send, accept and reject: both pass</sub></p>
+<p><a href="images/s3-joel-M3f.jpeg"><img src="images/s3-joel-M3f.jpeg" width="850"></a><br><sub><b>Image 77</b>: Tests send, accept and reject: both pass</sub></p>
 
 **Stream: Queue, invitations, connection and waiting**
 
-<p><a href="images/s3-joel-M5a.png"><img src="images/s3-joel-M5a.png" width="850"></a><br><sub><b>Image 76</b>: Stream in friends_view_model (keys of the queue)</sub></p>
+<p><a href="images/s3-joel-M5a.png"><img src="images/s3-joel-M5a.png" width="850"></a><br><sub><b>Image 78</b>: Stream in friends_view_model (keys of the queue)</sub></p>
 
-<p><a href="images/s3-joel-M5b.png"><img src="images/s3-joel-M5b.png" width="850"></a><br><sub><b>Image 77</b>: Stream in main_view_model (invitation events)</sub></p>
+<p><a href="images/s3-joel-M5b.png"><img src="images/s3-joel-M5b.png" width="850"></a><br><sub><b>Image 79</b>: Stream in main_view_model (invitation events)</sub></p>
 
-<p><a href="images/s3-joel-M5c.png"><img src="images/s3-joel-M5c.png" width="850"></a><br><sub><b>Image 78</b>: Stream in match_view_model (connectivity)</sub></p>
+<p><a href="images/s3-joel-M5c.png"><img src="images/s3-joel-M5c.png" width="850"></a><br><sub><b>Image 80</b>: Stream in match_view_model (connectivity)</sub></p>
 
-<p><a href="images/s3-joel-M5d.png"><img src="images/s3-joel-M5d.png" width="850"></a><br><sub><b>Image 79</b>: Stream in waiting_view_model (polling)</sub></p>
+<p><a href="images/s3-joel-M5d.png"><img src="images/s3-joel-M5d.png" width="850"></a><br><sub><b>Image 81</b>: Stream in waiting_view_model (polling)</sub></p>
 
 **Tests: Photo, friends and match**
 
-<p><a href="images/s3-joel-M1a.png"><img src="images/s3-joel-M1a.png" width="850"></a><br><sub><b>Image 80</b>: Tests of the photo isolate, the friends and the match: 15 tests pass</sub></p>
+<p><a href="images/s3-joel-M1a.png"><img src="images/s3-joel-M1a.png" width="850"></a><br><sub><b>Image 82</b>: Tests of the photo isolate, the friends and the match: 15 tests pass</sub></p>
 
 #### 5.1.4 Miguel Cabrera
 
@@ -524,60 +534,60 @@ The professor asked us to use the LRU as it comes and to specialize it with an e
 
 | What | Parameters and why | Evidence |
 |---|---|---|
-|    LRU of table details | 20 entries, because in one gap a student looks at about 5 to 10 tables and goes back and forth, so 20 covers the whole session. The time depends on the table: at most 5 minutes, because people join and leave all the time; less if the table is about to end (never under 30 seconds); and 15 minutes if the table already ended, because it does not change. Joining or leaving removes that table from the cache. | Image 81, Image 82, Image 83, Image 84, Image 85, Image 86, Image 87 |
-|    Image cache of avatars | The avatar of the creator is kept in memory and on disk. It shows a placeholder while loading and the initials if it fails, and it still shows without a connection after it was seen once. | Image 5 |
+|     LRU of table details | 20 entries, because in one gap a student looks at about 5 to 10 tables and goes back and forth, so 20 covers the whole session. The time depends on the table: at most 5 minutes, because people join and leave all the time; less if the table is about to end (never under 30 seconds); and 15 minutes if the table already ended, because it does not change. Joining or leaving removes that table from the cache. | Image 83, Image 84, Image 85, Image 86, Image 87, Image 88, Image 89 |
+|     Image cache of avatars | The avatar of the creator is kept in memory and on disk. It shows a placeholder while loading and the initials if it fails, and it still shows without a connection after it was seen once. | Image 7 |
 
 **Evidence**
 
 **LRU of table details**
 
-<p><a href="images/s3-sofia-SC1a.png"><img src="images/s3-sofia-SC1a.png" width="850"></a><br><sub><b>Image 81</b>: Unit tests of the table detail and its LRU cache: all pass</sub></p>
+<p><a href="images/s3-sofia-SC1a.png"><img src="images/s3-sofia-SC1a.png" width="850"></a><br><sub><b>Image 83</b>: Unit tests of the table detail and its LRU cache: all pass</sub></p>
 
-<p><a href="images/s3-sofia-SC2a.png"><img src="images/s3-sofia-SC2a.png" width="850"></a><br><sub><b>Image 82</b>: Console log of the LRU: FALLO (miss) the first time</sub></p>
+<p><a href="images/s3-sofia-SC2a.png"><img src="images/s3-sofia-SC2a.png" width="850"></a><br><sub><b>Image 84</b>: Console log of the LRU: FALLO (miss) the first time</sub></p>
 
-<p><a href="images/s3-sofia-SC2b.png"><img src="images/s3-sofia-SC2b.png" width="850"></a><br><sub><b>Image 83</b>: Console log of the LRU: ACIERTO (hit) the second time</sub></p>
+<p><a href="images/s3-sofia-SC2b.png"><img src="images/s3-sofia-SC2b.png" width="850"></a><br><sub><b>Image 85</b>: Console log of the LRU: ACIERTO (hit) the second time</sub></p>
 
-<p><a href="images/s3-sofia-SC3.png"><img src="images/s3-sofia-SC3.png" width="850"></a><br><sub><b>Image 84</b>: Invalidation after joining or leaving: removed=1</sub></p>
+<p><a href="images/s3-sofia-SC3.png"><img src="images/s3-sofia-SC3.png" width="850"></a><br><sub><b>Image 86</b>: Invalidation after joining or leaving: removed=1</sub></p>
 
-<p><a href="images/s3-sofia-SC4a.png"><img src="images/s3-sofia-SC4a.png" width="850"></a><br><sub><b>Image 85</b>: Limit of 20 entries: size=20/20</sub></p>
+<p><a href="images/s3-sofia-SC4a.png"><img src="images/s3-sofia-SC4a.png" width="850"></a><br><sub><b>Image 87</b>: Limit of 20 entries: size=20/20</sub></p>
 
-<p><a href="images/s3-sofia-SC4b.png"><img src="images/s3-sofia-SC4b.png" width="850"></a><br><sub><b>Image 86</b>: Eviction of the oldest entry: evicted=1 and then evicted=2</sub></p>
+<p><a href="images/s3-sofia-SC4b.png"><img src="images/s3-sofia-SC4b.png" width="850"></a><br><sub><b>Image 88</b>: Eviction of the oldest entry: evicted=1 and then evicted=2</sub></p>
 
-<p><a href="images/s3-sofia-SC5.png"><img src="images/s3-sofia-SC5.png" width="850"></a><br><sub><b>Image 87</b>: Dynamic expiry according to the state of the table (detailExpiry tests)</sub></p>
+<p><a href="images/s3-sofia-SC5.png"><img src="images/s3-sofia-SC5.png" width="850"></a><br><sub><b>Image 89</b>: Dynamic expiry according to the state of the table (detailExpiry tests)</sub></p>
 
 **Image cache of avatars**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE4b-SC6.jpeg"><img src="images/s3-sofia-SE4b-SC6.jpeg" width="300"></a><br><sub><b>Image 5</b>: Open Tables without connection: last building and avatars shown from the cache</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE4b-SC6.jpeg"><img src="images/s3-sofia-SE4b-SC6.jpeg" width="300"></a><br><sub><b>Image 7</b>: Open Tables without connection: last building and avatars shown from the cache</sub></td></tr></table>
 
 #### 6.1.3 Joel Niño
 
 | What | Parameters and why | Evidence |
 |---|---|---|
-|    LRU of friend searches | 15 entries, because each searched text is an entry and typing "a", "an", "ana" makes three, so 15 covers several searches and each one is only a short list. The time depends on the result: 3 minutes with results and 30 seconds with none, because a new user can appear soon. | Image 88, Image 89, Image 90, Image 91, Image 92 |
-|    Image cache of table photos | The photo is kept in memory and on disk, with a placeholder while loading and a camera icon if it fails and was never saved. Open tables, my tables and the detail all use it. | Image 93, Image 94 |
-|    Tests | LRU cache, expiry policies and friend search | We tested that the least recently used entry leaves first, that each policy expires entries as expected and that a search is cached with its own time. | Image 95 |
+|     LRU of friend searches | 15 entries, because each searched text is an entry and typing "a", "an", "ana" makes three, so 15 covers several searches and each one is only a short list. The time depends on the result: 3 minutes with results and 30 seconds with none, because a new user can appear soon. | Image 90, Image 91, Image 92, Image 93, Image 94 |
+|     Image cache of table photos | The photo is kept in memory and on disk, with a placeholder while loading and a camera icon if it fails and was never saved. Open tables, my tables and the detail all use it. | Image 95, Image 96 |
+|     Tests | LRU cache, expiry policies and friend search | We tested that the least recently used entry leaves first, that each policy expires entries as expected and that a search is cached with its own time. | Image 97 |
 
 **Evidence**
 
 **LRU of friend searches**
 
-<p><a href="images/s3-joel-C2.jpeg"><img src="images/s3-joel-C2.jpeg" width="850"></a><br><sub><b>Image 88</b>: MISS and then HIT of the searches l, li, lin, lina</sub></p>
+<p><a href="images/s3-joel-C2.jpeg"><img src="images/s3-joel-C2.jpeg" width="850"></a><br><sub><b>Image 90</b>: MISS and then HIT of the searches l, li, lin, lina</sub></p>
 
-<p><a href="images/s3-joel-C3a.jpeg"><img src="images/s3-joel-C3a.jpeg" width="850"></a><br><sub><b>Image 89</b>: Search without results: MISS and then HIT</sub></p>
+<p><a href="images/s3-joel-C3a.jpeg"><img src="images/s3-joel-C3a.jpeg" width="850"></a><br><sub><b>Image 91</b>: Search without results: MISS and then HIT</sub></p>
 
-<p><a href="images/s3-joel-C3b-1.png"><img src="images/s3-joel-C3b-1.png" width="850"></a><br><sub><b>Image 90</b>: After more than 30 seconds the empty searches expired (expired=1, 2, 3)</sub></p>
+<p><a href="images/s3-joel-C3b-1.png"><img src="images/s3-joel-C3b-1.png" width="850"></a><br><sub><b>Image 92</b>: After more than 30 seconds the empty searches expired (expired=1, 2, 3)</sub></p>
 
-<p><a href="images/s3-joel-C3b-2.png"><img src="images/s3-joel-C3b-2.png" width="850"></a><br><sub><b>Image 91</b>: After 3 minutes the searches with results expired</sub></p>
+<p><a href="images/s3-joel-C3b-2.png"><img src="images/s3-joel-C3b-2.png" width="850"></a><br><sub><b>Image 93</b>: After 3 minutes the searches with results expired</sub></p>
 
-<p><a href="images/s3-joel-C4.png"><img src="images/s3-joel-C4.png" width="850"></a><br><sub><b>Image 92</b>: More than 15 different searches: size=15/15 and evicted=1</sub></p>
+<p><a href="images/s3-joel-C4.png"><img src="images/s3-joel-C4.png" width="850"></a><br><sub><b>Image 94</b>: More than 15 different searches: size=15/15 and evicted=1</sub></p>
 
 **Image cache of table photos**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-C5a.jpeg"><img src="images/s3-joel-C5a.jpeg" width="300"></a><br><sub><b>Image 93</b>: Photo of a table with internet</sub></td><td align="center" valign="top"><a href="images/s3-joel-C5b.jpeg"><img src="images/s3-joel-C5b.jpeg" width="300"></a><br><sub><b>Image 94</b>: The same photo in airplane mode, loaded from the cache</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-C5a.jpeg"><img src="images/s3-joel-C5a.jpeg" width="300"></a><br><sub><b>Image 95</b>: Photo of a table with internet</sub></td><td align="center" valign="top"><a href="images/s3-joel-C5b.jpeg"><img src="images/s3-joel-C5b.jpeg" width="300"></a><br><sub><b>Image 96</b>: The same photo in airplane mode, loaded from the cache</sub></td></tr></table>
 
 **Tests: LRU cache, expiry policies and friend search**
 
-<p><a href="images/s3-joel-C1a.png"><img src="images/s3-joel-C1a.png" width="850"></a><br><sub><b>Image 95</b>: Tests of the LRU cache, the expiry policies and the friend search: 28 tests pass</sub></p>
+<p><a href="images/s3-joel-C1a.png"><img src="images/s3-joel-C1a.png" width="850"></a><br><sub><b>Image 97</b>: Tests of the LRU cache, the expiry policies and the friend search: 28 tests pass</sub></p>
 
 #### 6.1.4 Miguel Cabrera
 
