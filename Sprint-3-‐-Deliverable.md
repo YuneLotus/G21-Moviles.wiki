@@ -317,8 +317,8 @@ On logout we delete what was saved for that user, so the next person on the phon
 |---|---|---|---|
 |  Friends, friend requests, notifications and matches | SQLite | They are lists filtered by user. Each row keeps the whole object as JSON plus the columns we filter by, because the objects are nested. One shared class serves the four tables. | Image 33, Image 34, Image 35, Image 36 |
 |  Profile of the user and his gaps | Hive | Each is one object read by key. With the gaps saved, the Match tab knows the active gap without a connection. | Image 37 |
-|  Photo of the table | File | A photo is a big file, and the camera leaves it in a temporary folder that the phone can clean. We delete it when the table is published. | Image 38, Image 39, Image 40 |
-|  Last tab, path of the pending photo and favorite activity | SharedPreferences | They are small single values. The favorite activity lets the wizard preselect it without a connection. | Image 41, Image 42, Image 43 |
+|  Photo of the table | File | A photo is a big file, and the camera leaves it in a temporary folder that the phone can clean. We delete it when the table is published. | Image 38, Image 39, Image 40, Image 41, Image 42 |
+|  Last tab, path of the pending photo and favorite activity | SharedPreferences | They are small single values. The favorite activity lets the wizard preselect it without a connection. | Image 43, Image 44, Image 45 |
 
 **Evidence**
 
@@ -340,17 +340,21 @@ On logout we delete what was saved for that user, so the next person on the phon
 
 <p><a href="images/s3-joel-8a-1.jpeg"><img src="images/s3-joel-8a-1.jpeg" width="850"></a><br><sub><b>Image 38</b>: File in pending_photos/</sub></p>
 
-<p><a href="images/s3-joel-8c.jpeg"><img src="images/s3-joel-8c.jpeg" width="850"></a><br><sub><b>Image 39</b>: The saved photo opened (the real image)</sub></p>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-8a-2.jpeg"><img src="images/s3-joel-8a-2.jpeg" width="300"></a><br><sub><b>Image 39</b>: The photo taken in the wizard, seen on the phone</sub></td></tr></table>
 
-<p><a href="images/s3-joel-9a-1.jpeg"><img src="images/s3-joel-9a-1.jpeg" width="850"></a><br><sub><b>Image 40</b>: pending_photos/ empty after publishing the table</sub></p>
+<p><a href="images/s3-joel-8c.jpeg"><img src="images/s3-joel-8c.jpeg" width="850"></a><br><sub><b>Image 40</b>: The saved photo opened (the real image)</sub></p>
+
+<p><a href="images/s3-joel-9a-1.jpeg"><img src="images/s3-joel-9a-1.jpeg" width="850"></a><br><sub><b>Image 41</b>: pending_photos/ empty after publishing the table</sub></p>
+
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-9a-2.jpeg"><img src="images/s3-joel-9a-2.jpeg" width="300"></a><br><sub><b>Image 42</b>: The published table with its photo, in My Open Tables</sub></td></tr></table>
 
 **Last tab, path of the pending photo and favorite activity**
 
-<p><a href="images/s3-joel-7a.jpeg"><img src="images/s3-joel-7a.jpeg" width="850"></a><br><sub><b>Image 41</b>: main_last_tab with value 2 and then value 1 after changing tab</sub></p>
+<p><a href="images/s3-joel-7a.jpeg"><img src="images/s3-joel-7a.jpeg" width="850"></a><br><sub><b>Image 43</b>: main_last_tab with value 2 and then value 1 after changing tab</sub></p>
 
-<p><a href="images/s3-joel-8b.jpeg"><img src="images/s3-joel-8b.jpeg" width="850"></a><br><sub><b>Image 42</b>: Path of the pending photo in the preferences</sub></p>
+<p><a href="images/s3-joel-8b.jpeg"><img src="images/s3-joel-8b.jpeg" width="850"></a><br><sub><b>Image 44</b>: Path of the pending photo in the preferences</sub></p>
 
-<p><a href="images/s3-joel-9b.jpeg"><img src="images/s3-joel-9b.jpeg" width="850"></a><br><sub><b>Image 43</b>: Preferences without the photo path after publishing</sub></p>
+<p><a href="images/s3-joel-9b.jpeg"><img src="images/s3-joel-9b.jpeg" width="850"></a><br><sub><b>Image 45</b>: Preferences without the photo path after publishing</sub></p>
 
 #### 4.1.4 Miguel Cabrera
 
@@ -374,91 +378,91 @@ Flutter has one main thread that draws the screen, and a long task there freezes
 
 | Tool | Where | What it does and why | Evidence |
 |---|---|---|---|
-|  Isolate | Schedule screen | Today's classes and gaps are filtered, mixed and sorted by time in an isolate. It only receives maps of numbers and text. We did this so the main thread only draws the screen. | Image 44, Image 45, Image 46 |
-|  Future with handler and async/await | Recommendations | await waits for the answer, with an 8 second limit. .then saves it in Hive and shows it. .catchError keeps the saved answer if the network fails. | Image 47, Image 48 |
-|  Future with handler | Leaving the wizard | The abandonment report is not awaited. .catchError handles a failure, and the student leaves without waiting. | Image 49 |
-|  Stream | Connection and light sensor | The connection stream reloads the screens by itself. The light sensor stream changes to dark mode below 10 lux and to light mode above 30 lux. | Image 50, Image 51, Image 52, Image 53 |
+|  Isolate | Schedule screen | Today's classes and gaps are filtered, mixed and sorted by time in an isolate. It only receives maps of numbers and text. We did this so the main thread only draws the screen. | Image 46, Image 47, Image 48 |
+|  Future with handler and async/await | Recommendations | await waits for the answer, with an 8 second limit. .then saves it in Hive and shows it. .catchError keeps the saved answer if the network fails. | Image 49, Image 50 |
+|  Future with handler | Leaving the wizard | The abandonment report is not awaited. .catchError handles a failure, and the student leaves without waiting. | Image 51 |
+|  Stream | Connection and light sensor | The connection stream reloads the screens by itself. The light sensor stream changes to dark mode below 10 lux and to light mode above 30 lux. | Image 52, Image 53, Image 54, Image 55 |
 | Future | Location permission | The permission dialog answers once, so one await is enough. |  |
-|  Tests | Schedule and recommendations | We tested that the schedule is sorted, that errors are shown and that the saved recommendation stays when the network fails. | Image 54 |
+|  Tests | Schedule and recommendations | We tested that the schedule is sorted, that errors are shown and that the saved recommendation stays when the network fails. | Image 56 |
 
 **Evidence**
 
 **Isolate: Schedule screen**
 
-<p><a href="images/s3-sofia-SM2a.png"><img src="images/s3-sofia-SM2a.png" width="850"></a><br><sub><b>Image 44</b>: Isolate: the ViewModel sends the work from main and processSchedule runs in _RemoteRunner</sub></p>
+<p><a href="images/s3-sofia-SM2a.png"><img src="images/s3-sofia-SM2a.png" width="850"></a><br><sub><b>Image 46</b>: Isolate: the ViewModel sends the work from main and processSchedule runs in _RemoteRunner</sub></p>
 
-<p><a href="images/s3-sofia-SM2b.png"><img src="images/s3-sofia-SM2b.png" width="850"></a><br><sub><b>Image 45</b>: Isolate.run in _buildTodayItems</sub></p>
+<p><a href="images/s3-sofia-SM2b.png"><img src="images/s3-sofia-SM2b.png" width="850"></a><br><sub><b>Image 47</b>: Isolate.run in _buildTodayItems</sub></p>
 
-<p><a href="images/s3-sofia-SM2c.png"><img src="images/s3-sofia-SM2c.png" width="850"></a><br><sub><b>Image 46</b>: processSchedule, the top-level function that runs in the isolate</sub></p>
+<p><a href="images/s3-sofia-SM2c.png"><img src="images/s3-sofia-SM2c.png" width="850"></a><br><sub><b>Image 48</b>: processSchedule, the top-level function that runs in the isolate</sub></p>
 
 **Future with handler and async/await: Recommendations**
 
-<p><a href="images/s3-sofia-SM4a.png"><img src="images/s3-sofia-SM4a.png" width="850"></a><br><sub><b>Image 47</b>: Future with handler + await: recommendations</sub></p>
+<p><a href="images/s3-sofia-SM4a.png"><img src="images/s3-sofia-SM4a.png" width="850"></a><br><sub><b>Image 49</b>: Future with handler + await: recommendations</sub></p>
 
-<p><a href="images/s3-sofia-SM4b.png"><img src="images/s3-sofia-SM4b.png" width="850"></a><br><sub><b>Image 48</b>: Test: cache then network, the saved answer stays when the network fails</sub></p>
+<p><a href="images/s3-sofia-SM4b.png"><img src="images/s3-sofia-SM4b.png" width="850"></a><br><sub><b>Image 50</b>: Test: cache then network, the saved answer stays when the network fails</sub></p>
 
 **Future with handler: Leaving the wizard**
 
-<p><a href="images/s3-sofia-SM3.png"><img src="images/s3-sofia-SM3.png" width="850"></a><br><sub><b>Image 49</b>: Future with handler, without await: the abandonment report</sub></p>
+<p><a href="images/s3-sofia-SM3.png"><img src="images/s3-sofia-SM3.png" width="850"></a><br><sub><b>Image 51</b>: Future with handler, without await: the abandonment report</sub></p>
 
 **Stream: Connection and light sensor**
 
-<p><a href="images/s3-sofia-SM5a.png"><img src="images/s3-sofia-SM5a.png" width="850"></a><br><sub><b>Image 50</b>: Stream of the connectivity</sub></p>
+<p><a href="images/s3-sofia-SM5a.png"><img src="images/s3-sofia-SM5a.png" width="850"></a><br><sub><b>Image 52</b>: Stream of the connectivity</sub></p>
 
-<p><a href="images/s3-sofia-SM5b-code.png"><img src="images/s3-sofia-SM5b-code.png" width="850"></a><br><sub><b>Image 51</b>: Stream of the light sensor</sub></p>
+<p><a href="images/s3-sofia-SM5b-code.png"><img src="images/s3-sofia-SM5b-code.png" width="850"></a><br><sub><b>Image 53</b>: Stream of the light sensor</sub></p>
 
-<p><a href="images/s3-sofia-SM5b-dark.png"><img src="images/s3-sofia-SM5b-dark.png" width="850"></a><br><sub><b>Image 52</b>: Light sensor at 2 lux: dark theme</sub></p>
+<p><a href="images/s3-sofia-SM5b-dark.png"><img src="images/s3-sofia-SM5b-dark.png" width="850"></a><br><sub><b>Image 54</b>: Light sensor at 2 lux: dark theme</sub></p>
 
-<p><a href="images/s3-sofia-SM5c-light.png"><img src="images/s3-sofia-SM5c-light.png" width="850"></a><br><sub><b>Image 53</b>: Light sensor at 30 lux: light theme</sub></p>
+<p><a href="images/s3-sofia-SM5c-light.png"><img src="images/s3-sofia-SM5c-light.png" width="850"></a><br><sub><b>Image 55</b>: Light sensor at 30 lux: light theme</sub></p>
 
 **Tests: Schedule and recommendations**
 
-<p><a href="images/s3-sofia-SM1a.png"><img src="images/s3-sofia-SM1a.png" width="850"></a><br><sub><b>Image 54</b>: Tests of the schedule and recommendations ViewModels</sub></p>
+<p><a href="images/s3-sofia-SM1a.png"><img src="images/s3-sofia-SM1a.png" width="850"></a><br><sub><b>Image 56</b>: Tests of the schedule and recommendations ViewModels</sub></p>
 
 #### 5.1.3 Joel Niño
 
 | Tool | Where | What it does and why | Evidence |
 |---|---|---|---|
-|  Isolate | Table photo | The photo is straightened, reduced to 1080 px wide keeping its proportion and saved as JPEG quality 80, in an isolate. Doing this with an image is heavy, and the function only receives bytes. The log shows that the photo is taken in main and compressed in another isolate, and it went from 296.3 KB to 218.1 KB. | Image 55, Image 56 |
-|  Future with handler and async/await | Match | await waits for the active gap because the search needs it first. Then the match uses .then (use the result) and .catchError (do not stay loading). | Image 57, Image 58 |
-|  Future with handler | Friend request and app opening | The answer is handled with .then and .catchError instead of await with try/catch. | Image 59, Image 60, Image 61, Image 62, Image 63 |
-|  Stream | Queue, invitations, connection and waiting | Events that arrive over time, and the screens listen to them. | Image 64, Image 65, Image 66, Image 67 |
+|  Isolate | Table photo | The photo is straightened, reduced to 1080 px wide keeping its proportion and saved as JPEG quality 80, in an isolate. Doing this with an image is heavy, and the function only receives bytes. The log shows that the photo is taken in main and compressed in another isolate, and it went from 296.3 KB to 218.1 KB. | Image 57, Image 58 |
+|  Future with handler and async/await | Match | await waits for the active gap because the search needs it first. Then the match uses .then (use the result) and .catchError (do not stay loading). | Image 59, Image 60 |
+|  Future with handler | Friend request and app opening | The answer is handled with .then and .catchError instead of await with try/catch. | Image 61, Image 62, Image 63, Image 64, Image 65 |
+|  Stream | Queue, invitations, connection and waiting | Events that arrive over time, and the screens listen to them. | Image 66, Image 67, Image 68, Image 69 |
 
 **Evidence**
 
 **Isolate: Table photo**
 
-<p><a href="images/s3-joel-M2a.png"><img src="images/s3-joel-M2a.png" width="850"></a><br><sub><b>Image 55</b>: Isolate: takePhoto runs in main and compressPhoto in _RemoteRunner._remoteExecute. The photo weighs less after (296.3 KB to 218.1 KB)</sub></p>
+<p><a href="images/s3-joel-M2a.png"><img src="images/s3-joel-M2a.png" width="850"></a><br><sub><b>Image 57</b>: Isolate: takePhoto runs in main and compressPhoto in _RemoteRunner._remoteExecute. The photo weighs less after (296.3 KB to 218.1 KB)</sub></p>
 
-<p><a href="images/s3-joel-M2b.jpeg"><img src="images/s3-joel-M2b.jpeg" width="850"></a><br><sub><b>Image 56</b>: Code of _compressPhoto with Isolate.run</sub></p>
+<p><a href="images/s3-joel-M2b.jpeg"><img src="images/s3-joel-M2b.jpeg" width="850"></a><br><sub><b>Image 58</b>: Code of _compressPhoto with Isolate.run</sub></p>
 
 **Future with handler and async/await: Match**
 
-<p><a href="images/s3-joel-M4a.jpeg"><img src="images/s3-joel-M4a.jpeg" width="850"></a><br><sub><b>Image 57</b>: refresh() in match_view_model: Future with handler + async/await</sub></p>
+<p><a href="images/s3-joel-M4a.jpeg"><img src="images/s3-joel-M4a.jpeg" width="850"></a><br><sub><b>Image 59</b>: refresh() in match_view_model: Future with handler + async/await</sub></p>
 
-<p><a href="images/s3-joel-M4b.jpeg"><img src="images/s3-joel-M4b.jpeg" width="850"></a><br><sub><b>Image 58</b>: Log of the match screen (MatchMainScreen)</sub></p>
+<p><a href="images/s3-joel-M4b.jpeg"><img src="images/s3-joel-M4b.jpeg" width="850"></a><br><sub><b>Image 60</b>: Log of the match screen (MatchMainScreen)</sub></p>
 
 **Future with handler: Friend request and app opening**
 
-<p><a href="images/s3-joel-M3a.jpeg"><img src="images/s3-joel-M3a.jpeg" width="850"></a><br><sub><b>Image 59</b>: Future with handler in friends_view_model</sub></p>
+<p><a href="images/s3-joel-M3a.jpeg"><img src="images/s3-joel-M3a.jpeg" width="850"></a><br><sub><b>Image 61</b>: Future with handler in friends_view_model</sub></p>
 
-<p><a href="images/s3-joel-M3b.jpeg"><img src="images/s3-joel-M3b.jpeg" width="850"></a><br><sub><b>Image 60</b>: Future with handler in main_view_model</sub></p>
+<p><a href="images/s3-joel-M3b.jpeg"><img src="images/s3-joel-M3b.jpeg" width="850"></a><br><sub><b>Image 62</b>: Future with handler in main_view_model</sub></p>
 
-<p><a href="images/s3-joel-M3d.jpeg"><img src="images/s3-joel-M3d.jpeg" width="850"></a><br><sub><b>Image 61</b>: Test of the error path</sub></p>
+<p><a href="images/s3-joel-M3d.jpeg"><img src="images/s3-joel-M3d.jpeg" width="850"></a><br><sub><b>Image 63</b>: Test of the error path</sub></p>
 
-<p><a href="images/s3-joel-M3e.jpeg"><img src="images/s3-joel-M3e.jpeg" width="850"></a><br><sub><b>Image 62</b>: Test of the success path</sub></p>
+<p><a href="images/s3-joel-M3e.jpeg"><img src="images/s3-joel-M3e.jpeg" width="850"></a><br><sub><b>Image 64</b>: Test of the success path</sub></p>
 
-<p><a href="images/s3-joel-M3f.jpeg"><img src="images/s3-joel-M3f.jpeg" width="850"></a><br><sub><b>Image 63</b>: Tests send, accept and reject: both pass</sub></p>
+<p><a href="images/s3-joel-M3f.jpeg"><img src="images/s3-joel-M3f.jpeg" width="850"></a><br><sub><b>Image 65</b>: Tests send, accept and reject: both pass</sub></p>
 
 **Stream: Queue, invitations, connection and waiting**
 
-<p><a href="images/s3-joel-M5a.png"><img src="images/s3-joel-M5a.png" width="850"></a><br><sub><b>Image 64</b>: Stream in friends_view_model (keys of the queue)</sub></p>
+<p><a href="images/s3-joel-M5a.png"><img src="images/s3-joel-M5a.png" width="850"></a><br><sub><b>Image 66</b>: Stream in friends_view_model (keys of the queue)</sub></p>
 
-<p><a href="images/s3-joel-M5b.png"><img src="images/s3-joel-M5b.png" width="850"></a><br><sub><b>Image 65</b>: Stream in main_view_model (invitation events)</sub></p>
+<p><a href="images/s3-joel-M5b.png"><img src="images/s3-joel-M5b.png" width="850"></a><br><sub><b>Image 67</b>: Stream in main_view_model (invitation events)</sub></p>
 
-<p><a href="images/s3-joel-M5c.png"><img src="images/s3-joel-M5c.png" width="850"></a><br><sub><b>Image 66</b>: Stream in match_view_model (connectivity)</sub></p>
+<p><a href="images/s3-joel-M5c.png"><img src="images/s3-joel-M5c.png" width="850"></a><br><sub><b>Image 68</b>: Stream in match_view_model (connectivity)</sub></p>
 
-<p><a href="images/s3-joel-M5d.png"><img src="images/s3-joel-M5d.png" width="850"></a><br><sub><b>Image 67</b>: Stream in waiting_view_model (polling)</sub></p>
+<p><a href="images/s3-joel-M5d.png"><img src="images/s3-joel-M5d.png" width="850"></a><br><sub><b>Image 69</b>: Stream in waiting_view_model (polling)</sub></p>
 
 #### 5.1.4 Miguel Cabrera
 
@@ -482,26 +486,26 @@ The professor asked us to use the LRU as it comes and to specialize it with an e
 
 | What | Parameters and why | Evidence |
 |---|---|---|
-|  LRU of table details | 20 entries, because in one gap a student looks at about 5 to 10 tables and goes back and forth, so 20 covers the whole session. The time depends on the table: at most 5 minutes, because people join and leave all the time; less if the table is about to end (never under 30 seconds); and 15 minutes if the table already ended, because it does not change. Joining or leaving removes that table from the cache. | Image 68, Image 69, Image 70, Image 71, Image 72, Image 73, Image 74 |
+|  LRU of table details | 20 entries, because in one gap a student looks at about 5 to 10 tables and goes back and forth, so 20 covers the whole session. The time depends on the table: at most 5 minutes, because people join and leave all the time; less if the table is about to end (never under 30 seconds); and 15 minutes if the table already ended, because it does not change. Joining or leaving removes that table from the cache. | Image 70, Image 71, Image 72, Image 73, Image 74, Image 75, Image 76 |
 |  Image cache of avatars | The avatar of the creator is kept in memory and on disk. It shows a placeholder while loading and the initials if it fails, and it still shows without a connection after it was seen once. | Image 5 |
 
 **Evidence**
 
 **LRU of table details**
 
-<p><a href="images/s3-sofia-SC1a.png"><img src="images/s3-sofia-SC1a.png" width="850"></a><br><sub><b>Image 68</b>: Unit tests of the table detail and its LRU cache: all pass</sub></p>
+<p><a href="images/s3-sofia-SC1a.png"><img src="images/s3-sofia-SC1a.png" width="850"></a><br><sub><b>Image 70</b>: Unit tests of the table detail and its LRU cache: all pass</sub></p>
 
-<p><a href="images/s3-sofia-SC2a.png"><img src="images/s3-sofia-SC2a.png" width="850"></a><br><sub><b>Image 69</b>: Console log of the LRU: FALLO (miss) the first time</sub></p>
+<p><a href="images/s3-sofia-SC2a.png"><img src="images/s3-sofia-SC2a.png" width="850"></a><br><sub><b>Image 71</b>: Console log of the LRU: FALLO (miss) the first time</sub></p>
 
-<p><a href="images/s3-sofia-SC2b.png"><img src="images/s3-sofia-SC2b.png" width="850"></a><br><sub><b>Image 70</b>: Console log of the LRU: ACIERTO (hit) the second time</sub></p>
+<p><a href="images/s3-sofia-SC2b.png"><img src="images/s3-sofia-SC2b.png" width="850"></a><br><sub><b>Image 72</b>: Console log of the LRU: ACIERTO (hit) the second time</sub></p>
 
-<p><a href="images/s3-sofia-SC3.png"><img src="images/s3-sofia-SC3.png" width="850"></a><br><sub><b>Image 71</b>: Invalidation after joining or leaving: removed=1</sub></p>
+<p><a href="images/s3-sofia-SC3.png"><img src="images/s3-sofia-SC3.png" width="850"></a><br><sub><b>Image 73</b>: Invalidation after joining or leaving: removed=1</sub></p>
 
-<p><a href="images/s3-sofia-SC4a.png"><img src="images/s3-sofia-SC4a.png" width="850"></a><br><sub><b>Image 72</b>: Limit of 20 entries: size=20/20</sub></p>
+<p><a href="images/s3-sofia-SC4a.png"><img src="images/s3-sofia-SC4a.png" width="850"></a><br><sub><b>Image 74</b>: Limit of 20 entries: size=20/20</sub></p>
 
-<p><a href="images/s3-sofia-SC4b.png"><img src="images/s3-sofia-SC4b.png" width="850"></a><br><sub><b>Image 73</b>: Eviction of the oldest entry: evicted=1 and then evicted=2</sub></p>
+<p><a href="images/s3-sofia-SC4b.png"><img src="images/s3-sofia-SC4b.png" width="850"></a><br><sub><b>Image 75</b>: Eviction of the oldest entry: evicted=1 and then evicted=2</sub></p>
 
-<p><a href="images/s3-sofia-SC5.png"><img src="images/s3-sofia-SC5.png" width="850"></a><br><sub><b>Image 74</b>: Dynamic expiry according to the state of the table (detailExpiry tests)</sub></p>
+<p><a href="images/s3-sofia-SC5.png"><img src="images/s3-sofia-SC5.png" width="850"></a><br><sub><b>Image 76</b>: Dynamic expiry according to the state of the table (detailExpiry tests)</sub></p>
 
 **Image cache of avatars**
 
@@ -511,26 +515,26 @@ The professor asked us to use the LRU as it comes and to specialize it with an e
 
 | What | Parameters and why | Evidence |
 |---|---|---|
-|  LRU of friend searches | 15 entries, because each searched text is an entry and typing "a", "an", "ana" makes three, so 15 covers several searches and each one is only a short list. The time depends on the result: 3 minutes with results and 30 seconds with none, because a new user can appear soon. | Image 75, Image 76, Image 77, Image 78, Image 79 |
-|  Image cache of table photos | The photo is kept in memory and on disk, with a placeholder while loading and a camera icon if it fails and was never saved. Open tables, my tables and the detail all use it. | Image 80, Image 81 |
+|  LRU of friend searches | 15 entries, because each searched text is an entry and typing "a", "an", "ana" makes three, so 15 covers several searches and each one is only a short list. The time depends on the result: 3 minutes with results and 30 seconds with none, because a new user can appear soon. | Image 77, Image 78, Image 79, Image 80, Image 81 |
+|  Image cache of table photos | The photo is kept in memory and on disk, with a placeholder while loading and a camera icon if it fails and was never saved. Open tables, my tables and the detail all use it. | Image 82, Image 83 |
 
 **Evidence**
 
 **LRU of friend searches**
 
-<p><a href="images/s3-joel-C2.jpeg"><img src="images/s3-joel-C2.jpeg" width="850"></a><br><sub><b>Image 75</b>: MISS and then HIT of the searches l, li, lin, lina</sub></p>
+<p><a href="images/s3-joel-C2.jpeg"><img src="images/s3-joel-C2.jpeg" width="850"></a><br><sub><b>Image 77</b>: MISS and then HIT of the searches l, li, lin, lina</sub></p>
 
-<p><a href="images/s3-joel-C3a.jpeg"><img src="images/s3-joel-C3a.jpeg" width="850"></a><br><sub><b>Image 76</b>: Search without results: MISS and then HIT</sub></p>
+<p><a href="images/s3-joel-C3a.jpeg"><img src="images/s3-joel-C3a.jpeg" width="850"></a><br><sub><b>Image 78</b>: Search without results: MISS and then HIT</sub></p>
 
-<p><a href="images/s3-joel-C3b-1.png"><img src="images/s3-joel-C3b-1.png" width="850"></a><br><sub><b>Image 77</b>: After more than 30 seconds the empty searches expired (expired=1, 2, 3)</sub></p>
+<p><a href="images/s3-joel-C3b-1.png"><img src="images/s3-joel-C3b-1.png" width="850"></a><br><sub><b>Image 79</b>: After more than 30 seconds the empty searches expired (expired=1, 2, 3)</sub></p>
 
-<p><a href="images/s3-joel-C3b-2.png"><img src="images/s3-joel-C3b-2.png" width="850"></a><br><sub><b>Image 78</b>: After 3 minutes the searches with results expired</sub></p>
+<p><a href="images/s3-joel-C3b-2.png"><img src="images/s3-joel-C3b-2.png" width="850"></a><br><sub><b>Image 80</b>: After 3 minutes the searches with results expired</sub></p>
 
-<p><a href="images/s3-joel-C4.png"><img src="images/s3-joel-C4.png" width="850"></a><br><sub><b>Image 79</b>: More than 15 different searches: size=15/15 and evicted=1</sub></p>
+<p><a href="images/s3-joel-C4.png"><img src="images/s3-joel-C4.png" width="850"></a><br><sub><b>Image 81</b>: More than 15 different searches: size=15/15 and evicted=1</sub></p>
 
 **Image cache of table photos**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-C5a.jpeg"><img src="images/s3-joel-C5a.jpeg" width="300"></a><br><sub><b>Image 80</b>: Photo of a table with internet</sub></td><td align="center" valign="top"><a href="images/s3-joel-C5b.jpeg"><img src="images/s3-joel-C5b.jpeg" width="300"></a><br><sub><b>Image 81</b>: The same photo in airplane mode, loaded from the cache</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-C5a.jpeg"><img src="images/s3-joel-C5a.jpeg" width="300"></a><br><sub><b>Image 82</b>: Photo of a table with internet</sub></td><td align="center" valign="top"><a href="images/s3-joel-C5b.jpeg"><img src="images/s3-joel-C5b.jpeg" width="300"></a><br><sub><b>Image 83</b>: The same photo in airplane mode, loaded from the cache</sub></td></tr></table>
 
 #### 6.1.4 Miguel Cabrera
 
