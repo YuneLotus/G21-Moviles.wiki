@@ -123,8 +123,8 @@
 |    The student does something without a connection (join, leave, accept, send a request, report) | The action is saved in a queue and the button says "Pendiente de enviar". | Image 13, Image 14, Image 19, Image 20, Image 26, Image 27 |
 |    The student taps the same action many times | Only one action stays in the queue, so it is sent once. | Image 14, Image 19, Image 20, Image 27 |
 |    The connection comes back | Each screen reloads by itself and the queue is sent in order. The student does not have to do anything. | Image 21, Image 28, Image 29 |
-| The phone shows wifi but there is no internet | We do not trust the wifi icon. The app also sends a small request to our API (4 seconds). |  |
-| A request is too slow | Every load has a time limit, between 8 and 20 seconds depending on the screen (for example 8 on the schedule and the tables, 15 on login and Google, 20 on friends and match). Then the screen shows what is saved or its own message, so nothing loads forever. |  |
+| The phone shows wifi but there is no internet | We do not trust the wifi icon. The app also sends a small request to our API (4 seconds). | — |
+| A request is too slow | Every load has a time limit, between 8 and 20 seconds depending on the screen (for example 8 on the schedule and the tables, 15 on login and Google, 20 on friends and match). Then the screen shows what is saved or its own message, so nothing loads forever. | — |
 |    There is nothing saved and no connection | The screen shows its own message, with a retry button when it makes sense. We never show the text of an error. | Image 15 |
 
 **Strategy**
@@ -164,7 +164,7 @@ The shared base, built by Sofía, is a service that checks the connection for re
 
 **See my schedule: schedule**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE3.jpeg"><img src="images/s3-sofia-SE3.jpeg" width="300"></a><br><sub><b>Image 5</b>: Schedule without connection</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE3.jpeg"><img src="images/s3-sofia-SE3.jpeg" width="300"></a><br><sub><b>Image 5</b>: Schedule without connection: banner with the saved schedule (there were no classes that day)</sub></td></tr></table>
 
 **See the Open Tables: Open Tables**
 
@@ -196,7 +196,7 @@ The shared base, built by Sofía, is a service that checks the connection for re
 
 **See recommendations: recommendations**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE13.jpeg"><img src="images/s3-sofia-SE13.jpeg" width="300"></a><br><sub><b>Image 15</b>: Recommendations without connection, shown from Hive</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-sofia-SE13.jpeg"><img src="images/s3-sofia-SE13.jpeg" width="300"></a><br><sub><b>Image 15</b>: Recommendations without connection: the favorite building comes from Hive</sub></td></tr></table>
 
 **Rationale:** For the schedule and the tables we want fresh data when the network answers, but a student with a bad signal still needs the last data. The catalogs almost never change, so we ask the network only after 24 hours. What the student did (join, leave, report) goes to the queue so it is not lost.
 
@@ -304,7 +304,7 @@ We use one SQLite database for the whole app. Each of us adds our own tables in 
 |     Table detail and participants | SQLite | We look it up by id when the memory cache has nothing. | Image 39 |
 |     Last recommendation of each user | Hive | It is one complete object read by key, and it is shown right away. | Image 40 |
 |     Catalogs of activities and buildings (JSON) | File | They are JSON that almost never changes, so we use them for 24 hours. | Image 41 |
-| Last building and the reminders switch | SharedPreferences | They are tiny values. |  |
+| Last building and the reminders switch | SharedPreferences | They are tiny values. | — |
 |     Tests of the DAOs | | We tested that each list is replaced and read back, that "all" and "mine" are independent and that logout removes only that user's data. | Image 42 |
 |     Code analysis | | We ran flutter analyze on the whole app: no errors and no warnings. | Image 43 |
 
@@ -349,7 +349,7 @@ On logout we delete what was saved for that user, so the next person on the phon
 | Data | Storage | Why | Evidence |
 |---|---|---|---|
 |     Friends, friend requests, notifications and matches | SQLite | They are lists filtered by user. Each row keeps the whole object as JSON plus the columns we filter by, because the objects are nested. One shared class serves the four tables. | Image 44, Image 45, Image 46, Image 47 |
-|     Profile of the user and his gaps | Hive | Each is one object read by key. With the gaps saved, the Match tab knows the active gap without a connection. | Image 48 |
+|     Profile of the user and their gaps | Hive | Each is one object read by key. With the gaps saved, the Match tab knows the active gap without a connection. | Image 48 |
 |     Photo of the table | File | A photo is a big file, and the camera leaves it in a temporary folder that the phone can clean. We delete it when the table is published. | Image 49, Image 50, Image 51, Image 52, Image 53 |
 |     Last tab, path of the pending photo and favorite activity | SharedPreferences | They are small single values. The favorite activity lets the wizard preselect it without a connection. | Image 54, Image 55, Image 56 |
 |     Tests of the DAOs | | We tested that each list keeps only the rows of its user, with the nested data, the read flag of the notifications and the gap of the match. | Image 57 |
@@ -367,7 +367,7 @@ On logout we delete what was saved for that user, so the next person on the phon
 
 <p><a href="images/s3-joel-6.jpeg"><img src="images/s3-joel-6.jpeg" width="850"></a><br><sub><b>Image 47</b>: Table matches with gap_id (filled when an invitation is received or accepted, or when Match is opened inside an active gap)</sub></p>
 
-**Profile of the user and his gaps**
+**Profile of the user and their gaps**
 
 <p><a href="images/s3-joel-3.jpeg"><img src="images/s3-joel-3.jpeg" width="850"></a><br><sub><b>Image 48</b>: Hive: profile_id with the profile of the user</sub></p>
 
@@ -425,7 +425,7 @@ Flutter has one main thread that draws the screen, and a long task there freezes
 |     Future with handler and async/await | Recommendations | await waits for the answer, with an 8 second limit. .then saves it in Hive and shows it. .catchError keeps the saved answer if the network fails. | Image 61, Image 62 |
 |     Future with handler | Leaving the wizard | The abandonment report is not awaited. .catchError handles a failure, and the student leaves without waiting. | Image 63 |
 |     Stream | Connection and light sensor | The connection stream reloads the screens by itself. The light sensor stream changes to dark mode below 10 lux and to light mode above 30 lux. | Image 64, Image 65, Image 66, Image 67 |
-| Future | Location permission | The permission dialog answers once, so one await is enough. |  |
+| Future | Location permission | The permission dialog answers once, so one await is enough. | — |
 |     Tests | Schedule and recommendations | We tested that the schedule is sorted, that errors are shown and that the saved recommendation stays when the network fails. | Image 68 |
 
 **Evidence**
@@ -456,7 +456,7 @@ Flutter has one main thread that draws the screen, and a long task there freezes
 
 <p><a href="images/s3-sofia-SM5b-dark.png"><img src="images/s3-sofia-SM5b-dark.png" width="850"></a><br><sub><b>Image 66</b>: Light sensor at 2 lux: dark theme</sub></p>
 
-<p><a href="images/s3-sofia-SM5c-light.png"><img src="images/s3-sofia-SM5c-light.png" width="850"></a><br><sub><b>Image 67</b>: Light sensor at 30 lux: light theme</sub></p>
+<p><a href="images/s3-sofia-SM5c-light.png"><img src="images/s3-sofia-SM5c-light.png" width="850"></a><br><sub><b>Image 67</b>: Light sensor at 30 lux: light mode (the app switches to light only above 30 lux, so at 30 it keeps the current mode)</sub></p>
 
 **Tests: Schedule and recommendations**
 
@@ -484,7 +484,7 @@ Flutter has one main thread that draws the screen, and a long task there freezes
 
 <p><a href="images/s3-joel-M4a.jpeg"><img src="images/s3-joel-M4a.jpeg" width="850"></a><br><sub><b>Image 71</b>: refresh() in match_view_model: Future with handler + async/await</sub></p>
 
-<p><a href="images/s3-joel-M4b.jpeg"><img src="images/s3-joel-M4b.jpeg" width="850"></a><br><sub><b>Image 72</b>: Log of the match screen (MatchMainScreen)</sub></p>
+<p><a href="images/s3-joel-M4b.jpeg"><img src="images/s3-joel-M4b.jpeg" width="850"></a><br><sub><b>Image 72</b>: Test of the match ViewModel: 4 tests pass (the log lines come from the match screen)</sub></p>
 
 **Future with handler: Friend request and app opening**
 
@@ -607,7 +607,7 @@ The professor asked us to use the LRU as it comes and to specialize it with an e
 
 ## 8. Repository Evidence and Collaboration
 
-**Sofía Morato and Joel Niño.** In Sprint 3 we worked with one branch per topic, named `Sprint3-{Member}-{Topic}-{FRONT or BACK}`. We did the same topics in the same order, because each one uses the one before: Storage, Eventual Connectivity, Caching and Multithreading (Sofía also did the shared Base first), then the LRU expiry policy and the BQ branches. Each branch started from `main` after the previous one was merged and reached `main` through a pull request, and a teammate other than the author always merged it: Sofía's were merged by Joel or Miguel, and Joel's by Sofía, who also reviewed the BQ 6 change because it touches her Open Table wizard. In total, 18 pull requests in the Flutter repository (#43 to #61, except #45) and 6 in the backend (#87, #88, #89, #91, #92 and #94) were merged. Each commit says what the branch adds, for example "Eventual Connectivity: Offline support for Sofia view" or "Sprint 3 Joel caching (LRU in memory for friend search, image cache on disk for open table photos)". Each pull request has a description of what it changes, and the last one (#61) also lists how to test it on a phone and reports that the 109 tests of the app pass and that the code analysis has no errors. The work is tracked on the Kanban board of each repository, linked above.
+**Sofía Morato and Joel Niño.** In Sprint 3 we worked with one branch per topic, named `Sprint3-{Member}-{Topic}-{FRONT or BACK}`. We did the same topics in the same order, because each one uses the one before: Storage, Eventual Connectivity, Caching and Multithreading (Sofía also did the shared Base first), then the LRU expiry policy and the BQ branches. Each topic reached `main` through its own pull request, and a teammate other than the author always merged it: Sofía's were merged by Joel or Miguel, and Joel's by Sofía. In total, 18 pull requests in the Flutter repository (#43 to #61, except #45) and 6 in the backend (#87, #88, #89, #91, #92 and #94) were merged. Each commit says what the branch adds, for example "Eventual Connectivity: Offline support for Sofia view" or "Sprint 3 Joel caching (LRU in memory for friend search, image cache on disk for open table photos)". Each pull request has a description of what it changes, and the last one (#61) also lists how to test it on a phone and reports that the 109 tests of the app pass and that the code analysis has no errors. The work is tracked on the Kanban board of each repository, linked above.
 
 **Miguel Cabrera:**
 
