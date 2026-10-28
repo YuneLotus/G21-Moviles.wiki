@@ -108,16 +108,16 @@
 
 **Scenarios we manage**
 
-| Scenario | What the app does |
-|---|---|
-| The student opens the app without a connection | The app opens with what is saved. If the session is saved, the student goes straight in. Each screen shows its own notice. |
-| The connection is lost while a screen is open | The screen keeps what it has, shows a banner with the time of the last update and turns off only what needs the network. |
-| The student does something without a connection (join, leave, accept, send a request, report) | The action is saved in a queue and the button says "Pendiente de enviar". |
-| The student taps the same action many times | Only one action stays in the queue, so it is sent once. |
-| The connection comes back | Each screen reloads by itself and the queue is sent in order. The student does not have to do anything. |
-| The phone shows wifi but there is no internet | We do not trust the wifi icon. The app also sends a small request to our API (4 seconds). |
-| A request is too slow | Every load has a time limit (8 seconds, or 15 on login and Google). Then the screen shows what is saved or its own message, so nothing loads forever. |
-| There is nothing saved and no connection | The screen shows its own message, with a retry button when it makes sense. We never show the text of an error. |
+| Scenario | What the app does | Evidence |
+|---|---|---|
+| The student opens the app without a connection | The app opens with what is saved. If the session is saved, the student goes straight in. Each screen shows its own notice. | Image 1, Image 14 |
+| The connection is lost while a screen is open | The screen keeps what it has, shows a banner with the time of the last update and turns off only what needs the network. | Image 3, Image 4, Image 10, Image 16 |
+| The student does something without a connection (join, leave, accept, send a request, report) | The action is saved in a queue and the button says "Pendiente de enviar". | Image 11, Image 12, Image 17, Image 18 |
+| The student taps the same action many times | Only one action stays in the queue, so it is sent once. | Image 12, Image 17, Image 18 |
+| The connection comes back | Each screen reloads by itself and the queue is sent in order. The student does not have to do anything. | Image 19 |
+| The phone shows wifi but there is no internet | We do not trust the wifi icon. The app also sends a small request to our API (4 seconds). |  |
+| A request is too slow | Every load has a time limit, between 8 and 20 seconds depending on the screen (for example 8 on the schedule and the tables, 15 on login and Google, 20 on friends and match). Then the screen shows what is saved or its own message, so nothing loads forever. |  |
+| There is nothing saved and no connection | The screen shows its own message, with a retry button when it makes sense. We never show the text of an error. | Image 13 |
 
 **Strategy**
 <img width="1000" alt="s3-eventual-connectivity-read-path" src="https://github.com/user-attachments/assets/87341b65-efdb-45e8-94ca-12ef98f3fda2" />
@@ -125,7 +125,7 @@
 <img width="1000" alt="s3-eventual-connectivity-write-path" src="https://github.com/user-attachments/assets/97e57790-bd55-4917-aea6-4e78bd06e281" />
 
 
-**Rationale:** The professor does not accept one message for the whole app, so we decided what happens in each screen. To show data we use network falling back to cache, cache then network and cache falling back to network, and we save every good answer from the network. To keep what the student does without a connection we use a queue saved in SQLite, so nothing is lost if the app closes. We chose this because on campus the signal comes and goes and our data is small.
+**Rationale:** The professor does not accept one message for the whole app, so we decided what happens in each screen. To show data we use network falling back to cache, cache then network and cache falling back to network, and we save every good answer from the network. To keep what the student does without a connection we use a queue saved in SQLite, so nothing is lost if the app closes. We chose this because on campus the signal comes and goes and our data is small. We did not use network only for everything because the app would be empty or frozen every time the signal drops, and we did not keep the actions in memory because they would be lost if the app closed.
 
 The shared base, built by Sofía, is a service that checks the connection for real (wifi alone is not enough), a banner for each screen and the queue. The queue keeps one action per unique key (so nine taps send one action), sends the oldest first, counts "already done" (409) as sent and deletes what the back refuses for good.
 
@@ -205,7 +205,7 @@ The shared base, built by Sofía, is a service that checks the connection for re
 | Receive an invitation | match invitation | Network falling back to cache and queue | The saved invitation opens. Accepting or declining goes to the queue and the button says "Pendiente de enviar". |  |
 |  See "It's a match" | it's a match | Network falling back to cache | The saved match is shown, read only, with "Actualizar necesita conexión". | Image 21 |
 |  Connect Google | connect Google | Network only | The button is off with "Conectar Google necesita conexión", because the sign in happens on Google. | Image 22 |
-|  Take the table photo | create Open Table (photo only) | Local file and queue | The photo is copied to a saved folder, so if the app closes or there is no connection, the wizard gets it back. The upload goes to the queue. | Image 23, Image 24 |
+|  Take the table photo | create Open Table (photo only) | Local file | The photo is copied to a saved folder, so if the app closes or there is no connection, the wizard gets it back. Publish stays off without a connection, and the photo waits in that folder until the table can be published. | Image 23, Image 24 |
 
 **Evidence**
 
@@ -265,7 +265,7 @@ The shared base, built by Sofía, is a service that checks the connection for re
 
 We use one SQLite database for the whole app. Each of us adds our own tables in one line, and they are created when the database opens, so we never needed migrations. Every row keeps the time it was saved.
 
-**Rationale:** We use SQLite for lists we filter by user and replace as a whole, Hive for one complete object read by its key, files for JSON and big files like photos, and SharedPreferences for one small value. We save only after the network answered well, and saving never blocks the screen.
+**Rationale:** We use SQLite for lists we filter by user and replace as a whole, Hive for one complete object read by its key, files for JSON and big files like photos, and SharedPreferences for one small value. We save only after the network answered well, and saving never blocks the screen. We did not use only SharedPreferences because lists need to be filtered and replaced in a transaction, and we did not use only SQLite because one object read by its key (a recommendation, a profile) does not need tables or queries.
 
 #### 4.1.2 Sofía Morato
 
@@ -480,7 +480,7 @@ Flutter has one main thread that draws the screen, and a long task there freezes
 
 #### 6.1.1 Strategy and why: LRU cache with an expiry policy
 
-The professor asked us to use the LRU as it comes and to specialize it with an expiry policy. Our LRU (shared by Sofía and Joel, the expiry policy is Joel's) keeps recent data in memory. It uses a LinkedHashMap, which remembers the order, so finding an entry, marking it as recent and removing the oldest are all O(1). When it is full, the oldest entry leaves. The expiry policy decides how long each entry lives, so the time can depend on the data. We always look in memory first, then SQLite, then the network. A cache is not local storage: it lives in memory and can be lost.
+The professor asked us to use the LRU as it comes and to specialize it with an expiry policy. Our LRU (shared by Sofía and Joel, the expiry policy is Joel's) keeps recent data in memory. It uses a LinkedHashMap, which remembers the order, so finding an entry, marking it as recent and removing the oldest are all O(1). When it is full, the oldest entry leaves. The expiry policy decides how long each entry lives, so the time can depend on the data. We always look in memory first, then SQLite, then the network. We chose a small capacity on purpose, because memory is limited, and a map that remembers the order instead of a plain list so that nothing has to be searched one by one. A cache is not local storage: it lives in memory and can be lost.
 
 #### 6.1.2 Sofía Morato
 
@@ -554,7 +554,7 @@ The professor asked us to use the LRU as it comes and to specialize it with an e
 
 ## 8. Repository Evidence and Collaboration
 
-**Sofía Morato and Joel Niño.** In Sprint 3 we worked with one branch per topic, named `Sprint3-{Member}-{Topic}-{FRONT or BACK}`. We did the same topics in the same order, because each one uses the one before: Storage, Eventual Connectivity, Caching and Multithreading (Sofía also did the shared Base first), then the LRU expiry policy and the BQ branches. Each branch started from `main` after the previous one was merged and reached `main` through a pull request, and a teammate other than the author always merged it: Sofía's were merged by Joel or Miguel, and Joel's by Sofía, who also reviewed the BQ 6 change because it touches her Open Table wizard. In total, 18 pull requests in the Flutter repository (#43 to #61, except #45) and 6 in the backend (#87, #88, #89, #91, #92 and #94) were merged. Each commit says what the branch adds, for example "Eventual Connectivity: Offline support for Sofia view" or "Sprint 3 Joel caching (LRU in memory for friend search, image cache on disk for open table photos)". The work is tracked on the Kanban board of each repository, linked above.
+**Sofía Morato and Joel Niño.** In Sprint 3 we worked with one branch per topic, named `Sprint3-{Member}-{Topic}-{FRONT or BACK}`. We did the same topics in the same order, because each one uses the one before: Storage, Eventual Connectivity, Caching and Multithreading (Sofía also did the shared Base first), then the LRU expiry policy and the BQ branches. Each branch started from `main` after the previous one was merged and reached `main` through a pull request, and a teammate other than the author always merged it: Sofía's were merged by Joel or Miguel, and Joel's by Sofía, who also reviewed the BQ 6 change because it touches her Open Table wizard. In total, 18 pull requests in the Flutter repository (#43 to #61, except #45) and 6 in the backend (#87, #88, #89, #91, #92 and #94) were merged. Each commit says what the branch adds, for example "Eventual Connectivity: Offline support for Sofia view" or "Sprint 3 Joel caching (LRU in memory for friend search, image cache on disk for open table photos)". Each pull request has a description of what it changes, and the last one (#61) also lists how to test it on a phone and reports that the 109 tests of the app pass and that the code analysis has no errors. The work is tracked on the Kanban board of each repository, linked above.
 
 **Miguel Cabrera:**
 
