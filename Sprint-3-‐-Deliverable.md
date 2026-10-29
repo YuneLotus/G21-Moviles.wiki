@@ -784,7 +784,7 @@ Flutter has one main thread that draws the screen, and a long task there freezes
 | **Future with handler and async/await** | Load of the catalog | await waits for the catalog. .then writes how many interests were loaded. .catchError saves the error and stops the spinner. | Image 122, Image 123 |
 | **Future with handler** | Connect with the candidate | .then saves the candidate seen when the request works. .catchError queues the request when the network fails, with one single key. | Image 124, Image 125 |
 | **Stream** | Keys of the queue | The queue publishes the pending keys and the screens of the interests and of the candidate listen to them. The subscription is cancelled in dispose. | Image 126, Image 127, Image 128 |
-| **Future** | Read the saved interests | The read of SQLite answers once, so one await is enough. | — |
+| **Future** | Read the saved interests | The read of SQLite answers once, so one await is enough. | Image 129 |
 |     Code analysis | | Same analysis of the whole app: no errors and no warnings. | Image 91 |
 
 **Evidence**
@@ -820,6 +820,12 @@ Flutter has one main thread that draws the screen, and a long task there freezes
 <p><a href="images/s3-miguel-MM5b.png"><img src="images/s3-miguel-MM5b.png" width="850"></a><br><sub><b>Image 127</b>: The subscription is cancelled in dispose, so nothing is left listening</sub></p>
 
 <p><a href="images/s3-miguel-MM5c.png"><img src="images/s3-miguel-MM5c.png" width="850"></a><br><sub><b>Image 128</b>: Stream in match_found_view_model: subscription (line 68) and cancel (line 137), for the Pendiente de enviar button</sub></p>
+
+**Future: Read the saved interests**
+
+<p><a href="images/s3-miguel-MM6.png"><img src="images/s3-miguel-MM6.png" width="850"></a><br><sub><b>Image 129</b>: Future in _loadSelection of interests_view_model (look at: a single <code>await</code> reads the saved interests of the user from SQLite, and the function ends when the read ends)</sub></p>
+
+**What the code does:** `_loadSelection()` is a Future that reads from SQLite the interests this student already chose, so the screen can show them selected. It returns at once if there is no user yet or if the student already chose something on this screen, so it never overwrites a new choice. Then one `await` waits for the read (`getAllForUser`) and adds the ids to the selection. If the read fails, the `catch` only writes a log and the screen still opens. We use a simple Future because the read answers once: there are no events over time (that would be a Stream) and nothing heavy to move away from the main thread (that would be an Isolate).
 
 **Code analysis**
 
@@ -924,26 +930,26 @@ Our LRU (shared by Sofía, Joel and Miguel, the expiry policy is Joel's) keeps r
 
 | What | Parameters and why | Evidence |
 |---|---|---|
-|     LRU of table details | 20 entries, because in one gap a student looks at about 5 to 10 tables and goes back and forth, so 20 covers the whole session. The time depends on the table: at most 5 minutes, because people join and leave all the time; less if the table is about to end (never under 30 seconds); and 15 minutes if the table already ended, because it does not change. Joining or leaving removes that table from the cache. | Image 129, Image 130, Image 131, Image 132, Image 133, Image 134, Image 135 |
+|     LRU of table details | 20 entries, because in one gap a student looks at about 5 to 10 tables and goes back and forth, so 20 covers the whole session. The time depends on the table: at most 5 minutes, because people join and leave all the time; less if the table is about to end (never under 30 seconds); and 15 minutes if the table already ended, because it does not change. Joining or leaving removes that table from the cache. | Image 130, Image 131, Image 132, Image 133, Image 134, Image 135, Image 136 |
 |     Image cache of avatars | The avatar of the creator is kept in memory and on disk. It shows a placeholder while loading and the initials if it fails, and it still shows without a connection after it was seen once. | Image 8 |
 
 **Evidence**
 
 **LRU of table details**
 
-<p><a href="images/s3-sofia-SC1a.png"><img src="images/s3-sofia-SC1a.png" width="850"></a><br><sub><b>Image 129</b>: Unit tests of the table detail and its LRU cache: all pass</sub></p>
+<p><a href="images/s3-sofia-SC1a.png"><img src="images/s3-sofia-SC1a.png" width="850"></a><br><sub><b>Image 130</b>: Unit tests of the table detail and its LRU cache: all pass</sub></p>
 
-<p><a href="images/s3-sofia-SC2a.png"><img src="images/s3-sofia-SC2a.png" width="850"></a><br><sub><b>Image 130</b>: Console log of the LRU: FALLO (miss) the first time</sub></p>
+<p><a href="images/s3-sofia-SC2a.png"><img src="images/s3-sofia-SC2a.png" width="850"></a><br><sub><b>Image 131</b>: Console log of the LRU: FALLO (miss) the first time</sub></p>
 
-<p><a href="images/s3-sofia-SC2b.png"><img src="images/s3-sofia-SC2b.png" width="850"></a><br><sub><b>Image 131</b>: Console log of the LRU: ACIERTO (hit) the second time</sub></p>
+<p><a href="images/s3-sofia-SC2b.png"><img src="images/s3-sofia-SC2b.png" width="850"></a><br><sub><b>Image 132</b>: Console log of the LRU: ACIERTO (hit) the second time</sub></p>
 
-<p><a href="images/s3-sofia-SC3.png"><img src="images/s3-sofia-SC3.png" width="850"></a><br><sub><b>Image 132</b>: Invalidation after joining or leaving: removed=1</sub></p>
+<p><a href="images/s3-sofia-SC3.png"><img src="images/s3-sofia-SC3.png" width="850"></a><br><sub><b>Image 133</b>: Invalidation after joining or leaving: removed=1</sub></p>
 
-<p><a href="images/s3-sofia-SC4a.png"><img src="images/s3-sofia-SC4a.png" width="850"></a><br><sub><b>Image 133</b>: Limit of 20 entries: size=20/20</sub></p>
+<p><a href="images/s3-sofia-SC4a.png"><img src="images/s3-sofia-SC4a.png" width="850"></a><br><sub><b>Image 134</b>: Limit of 20 entries: size=20/20</sub></p>
 
-<p><a href="images/s3-sofia-SC4b.png"><img src="images/s3-sofia-SC4b.png" width="850"></a><br><sub><b>Image 134</b>: Eviction of the oldest entry: evicted=1 and then evicted=2</sub></p>
+<p><a href="images/s3-sofia-SC4b.png"><img src="images/s3-sofia-SC4b.png" width="850"></a><br><sub><b>Image 135</b>: Eviction of the oldest entry: evicted=1 and then evicted=2</sub></p>
 
-<p><a href="images/s3-sofia-SC5.png"><img src="images/s3-sofia-SC5.png" width="850"></a><br><sub><b>Image 135</b>: Dynamic expiry according to the state of the table (detailExpiry tests)</sub></p>
+<p><a href="images/s3-sofia-SC5.png"><img src="images/s3-sofia-SC5.png" width="850"></a><br><sub><b>Image 136</b>: Dynamic expiry according to the state of the table (detailExpiry tests)</sub></p>
 
 **Image cache of avatars**
 
@@ -953,38 +959,38 @@ Our LRU (shared by Sofía, Joel and Miguel, the expiry policy is Joel's) keeps r
 
 | What | Parameters and why | Evidence |
 |---|---|---|
-|     LRU of friend searches | 15 entries, because each searched text is an entry and typing "a", "an", "ana" makes three, so 15 covers several searches and each one is only a short list. The time depends on the result: 3 minutes with results and 30 seconds with none, because a new user can appear soon. | Image 136, Image 137, Image 138, Image 139, Image 140 |
-|     Image cache of table photos | The photo is kept in memory and on disk, with a placeholder while loading and a camera icon if it fails and was never saved. Open tables, my tables and the detail all use it. | Image 141, Image 142 |
-|     Tests of the LRU cache, expiry policies and friend search | We tested that the least recently used entry leaves first, that each policy expires entries as expected and that a search is cached with its own time. | Image 143 |
+|     LRU of friend searches | 15 entries, because each searched text is an entry and typing "a", "an", "ana" makes three, so 15 covers several searches and each one is only a short list. The time depends on the result: 3 minutes with results and 30 seconds with none, because a new user can appear soon. | Image 137, Image 138, Image 139, Image 140, Image 141 |
+|     Image cache of table photos | The photo is kept in memory and on disk, with a placeholder while loading and a camera icon if it fails and was never saved. Open tables, my tables and the detail all use it. | Image 142, Image 143 |
+|     Tests of the LRU cache, expiry policies and friend search | We tested that the least recently used entry leaves first, that each policy expires entries as expected and that a search is cached with its own time. | Image 144 |
 
 **Evidence**
 
 **LRU of friend searches**
 
-<p><a href="images/s3-joel-C2.jpeg"><img src="images/s3-joel-C2.jpeg" width="850"></a><br><sub><b>Image 136</b>: MISS and then HIT of the searches l, li, lin, lina</sub></p>
+<p><a href="images/s3-joel-C2.jpeg"><img src="images/s3-joel-C2.jpeg" width="850"></a><br><sub><b>Image 137</b>: MISS and then HIT of the searches l, li, lin, lina</sub></p>
 
-<p><a href="images/s3-joel-C3a.jpeg"><img src="images/s3-joel-C3a.jpeg" width="850"></a><br><sub><b>Image 137</b>: Search without results: MISS and then HIT</sub></p>
+<p><a href="images/s3-joel-C3a.jpeg"><img src="images/s3-joel-C3a.jpeg" width="850"></a><br><sub><b>Image 138</b>: Search without results: MISS and then HIT</sub></p>
 
-<p><a href="images/s3-joel-C3b-1.png"><img src="images/s3-joel-C3b-1.png" width="850"></a><br><sub><b>Image 138</b>: After more than 30 seconds the empty searches expired (expired=1, 2, 3)</sub></p>
+<p><a href="images/s3-joel-C3b-1.png"><img src="images/s3-joel-C3b-1.png" width="850"></a><br><sub><b>Image 139</b>: After more than 30 seconds the empty searches expired (expired=1, 2, 3)</sub></p>
 
-<p><a href="images/s3-joel-C3b-2.png"><img src="images/s3-joel-C3b-2.png" width="850"></a><br><sub><b>Image 139</b>: After 3 minutes the searches with results expired</sub></p>
+<p><a href="images/s3-joel-C3b-2.png"><img src="images/s3-joel-C3b-2.png" width="850"></a><br><sub><b>Image 140</b>: After 3 minutes the searches with results expired</sub></p>
 
-<p><a href="images/s3-joel-C4.png"><img src="images/s3-joel-C4.png" width="850"></a><br><sub><b>Image 140</b>: More than 15 different searches: size=15/15 and evicted=1</sub></p>
+<p><a href="images/s3-joel-C4.png"><img src="images/s3-joel-C4.png" width="850"></a><br><sub><b>Image 141</b>: More than 15 different searches: size=15/15 and evicted=1</sub></p>
 
 **Image cache of table photos**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-joel-C5a.jpeg"><img src="images/s3-joel-C5a.jpeg" width="300"></a><br><sub><b>Image 141</b>: Photo of a table with internet</sub></td><td align="center" valign="top"><a href="images/s3-joel-C5b.jpeg"><img src="images/s3-joel-C5b.jpeg" width="300"></a><br><sub><b>Image 142</b>: The same photo in airplane mode, loaded from the cache</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-joel-C5a.jpeg"><img src="images/s3-joel-C5a.jpeg" width="300"></a><br><sub><b>Image 142</b>: Photo of a table with internet</sub></td><td align="center" valign="top"><a href="images/s3-joel-C5b.jpeg"><img src="images/s3-joel-C5b.jpeg" width="300"></a><br><sub><b>Image 143</b>: The same photo in airplane mode, loaded from the cache</sub></td></tr></table>
 
 **Tests: LRU cache, expiry policies and friend search**
 
-<p><a href="images/s3-joel-C1a.png"><img src="images/s3-joel-C1a.png" width="850"></a><br><sub><b>Image 143</b>: Tests of the LRU cache, the expiry policies and the friend search: 28 tests pass</sub></p>
+<p><a href="images/s3-joel-C1a.png"><img src="images/s3-joel-C1a.png" width="850"></a><br><sub><b>Image 144</b>: Tests of the LRU cache, the expiry policies and the friend search: 28 tests pass</sub></p>
 
 #### 6.1.8 Miguel Cabrera
 
 | What | Parameters and why | Evidence |
 |---|---|---|
-|     LRU of the catalog of interests | 1 entry, because there is only one catalog and a single key is enough. The time depends on the data (the rule is catalogExpiry): 1 hour if the catalog has interests, because the back almost never adds one, and 30 seconds if it is empty, because an empty answer is probably incomplete and it is asked again soon. The order is memory, SQLite and then the network. | Image 144, Image 145, Image 146, Image 147, Image 148 |
-|     Image cache of the avatar | The avatar of the candidate is kept in memory and on disk with cached_network_image. It shows a spinner while loading and the initial if it fails or has no photo, and it still shows without a connection after it was seen once. | Image 149, Image 150 |
+|     LRU of the catalog of interests | 1 entry, because there is only one catalog and a single key is enough. The time depends on the data (the rule is catalogExpiry): 1 hour if the catalog has interests, because the back almost never adds one, and 30 seconds if it is empty, because an empty answer is probably incomplete and it is asked again soon. The order is memory, SQLite and then the network. | Image 145, Image 146, Image 147, Image 148, Image 149 |
+|     Image cache of the avatar | The avatar of the candidate is kept in memory and on disk with cached_network_image. It shows a spinner while loading and the initial if it fails or has no photo, and it still shows without a connection after it was seen once. | Image 150, Image 151 |
 |     Code analysis | Same analysis of the whole app: no errors and no warnings. | Image 91 |
 
 We cannot wait 1 hour or 30 seconds in the app to see the catalog expire, so the expiry is proven by two kinds of tests: ours (MK3), which uses the real rule catalogExpiry with the times reduced to milliseconds, and the tests of the shared LRU (MK6), which prove the expiry itself.
@@ -993,21 +999,21 @@ We cannot wait 1 hour or 30 seconds in the app to see the catalog expire, so the
 
 **LRU of the catalog of interests**
 
-<p><a href="images/s3-miguel-MK2.png"><img src="images/s3-miguel-MK2.png" width="850"></a><br><sub><b>Image 144</b>: Test: the order of the query. The catalog comes from SQLite without asking the network when it is saved; with nothing saved the network is asked once; the second time the screen opens it is a HIT</sub></p>
+<p><a href="images/s3-miguel-MK2.png"><img src="images/s3-miguel-MK2.png" width="850"></a><br><sub><b>Image 145</b>: Test: the order of the query. The catalog comes from SQLite without asking the network when it is saved; with nothing saved the network is asked once; the second time the screen opens it is a HIT</sub></p>
 
-<p><a href="images/s3-miguel-MK3.png"><img src="images/s3-miguel-MK3.png" width="850"></a><br><sub><b>Image 145</b>: Test: the rule of expiry. 1 hour with interests and 30 seconds when empty, and an empty catalog expires before one with interests (same rule, times scaled to milliseconds)</sub></p>
+<p><a href="images/s3-miguel-MK3.png"><img src="images/s3-miguel-MK3.png" width="850"></a><br><sub><b>Image 146</b>: Test: the rule of expiry. 1 hour with interests and 30 seconds when empty, and an empty catalog expires before one with interests (same rule, times scaled to milliseconds)</sub></p>
 
-<p><a href="images/s3-miguel-MK4a.png"><img src="images/s3-miguel-MK4a.png" width="850"></a><br><sub><b>Image 146</b>: Console of the app: MISS the first time the interests screen opens (hits=0 misses=1)</sub></p>
+<p><a href="images/s3-miguel-MK4a.png"><img src="images/s3-miguel-MK4a.png" width="850"></a><br><sub><b>Image 147</b>: Console of the app: MISS the first time the interests screen opens (hits=0 misses=1)</sub></p>
 
-<p><a href="images/s3-miguel-MK4b.png"><img src="images/s3-miguel-MK4b.png" width="850"></a><br><sub><b>Image 147</b>: Console of the app: HIT the second time, in the same session (hits=1 misses=1 size=1/1)</sub></p>
+<p><a href="images/s3-miguel-MK4b.png"><img src="images/s3-miguel-MK4b.png" width="850"></a><br><sub><b>Image 148</b>: Console of the app: HIT the second time, in the same session (hits=1 misses=1 size=1/1)</sub></p>
 
-<p><a href="images/s3-miguel-MK6.png"><img src="images/s3-miguel-MK6.png" width="850"></a><br><sub><b>Image 148</b>: Tests of the shared LRU and its expiry (not written by Miguel): an entry expires after its time, an expired read is a MISS and counts as expired</sub></p>
+<p><a href="images/s3-miguel-MK6.png"><img src="images/s3-miguel-MK6.png" width="850"></a><br><sub><b>Image 149</b>: Tests of the shared LRU and its expiry (not written by Miguel): an entry expires after its time, an expired read is a MISS and counts as expired</sub></p>
 
 **Image cache of the avatar**
 
-<table><tr><td align="center" valign="top"><a href="images/s3-miguel-MK5a.jpeg"><img src="images/s3-miguel-MK5a.jpeg" width="300"></a><br><sub><b>Image 149</b>: Candidate with the avatar loaded, with internet</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-miguel-MK5a.jpeg"><img src="images/s3-miguel-MK5a.jpeg" width="300"></a><br><sub><b>Image 150</b>: Candidate with the avatar loaded, with internet</sub></td></tr></table>
 
-<table><tr><td align="center" valign="top"><a href="images/s3-miguel-MK5b.jpeg"><img src="images/s3-miguel-MK5b.jpeg" width="300"></a><br><sub><b>Image 150</b>: The same screen in airplane mode: banner and the avatar still shown from the cache</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s3-miguel-MK5b.jpeg"><img src="images/s3-miguel-MK5b.jpeg" width="300"></a><br><sub><b>Image 151</b>: The same screen in airplane mode: banner and the avatar still shown from the cache</sub></td></tr></table>
 
 **Code analysis**
 
