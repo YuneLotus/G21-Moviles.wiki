@@ -175,8 +175,6 @@ We also followed the class anti-patterns: the app is never blocked or stuck load
 |    The student does something without a connection (join, leave, accept, send a request, report) | The action is saved in a queue and the button says "Pendiente de enviar". | Image 13, Image 14, Image 19, Image 20, Image 26, Image 27 |
 |    The student taps the same action many times | Only one action stays in the queue, so it is sent once. | Image 14, Image 19, Image 20, Image 27 |
 |    The connection comes back | Each screen reloads by itself and the queue is sent in order. The student does not have to do anything. | Image 21, Image 28, Image 29 |
-| The phone shows wifi but there is no internet | We do not trust the wifi icon. The app also sends a small request to our API (4 seconds). | — |
-| A request is too slow | Every load has a time limit, between 8 and 20 seconds depending on the screen (for example 8 on the schedule and the tables, 15 on login and Google, 20 on friends and match). Then the screen shows what is saved or its own message, so nothing loads forever. | — |
 |    There is nothing saved and no connection | The screen shows its own message, with a retry button when it makes sense. We never show the text of an error. | Image 15 |
 
 **Strategy**
@@ -191,7 +189,7 @@ We also followed the class anti-patterns: the app is never blocked or stuck load
 
 **Rationale:** We decided what happens in each screen instead of showing one message for the whole app. To show data we use network falling back to cache, cache then network and cache falling back to network, and we save every good answer from the network. To keep what the student does without a connection we use a queue saved in SQLite, so nothing is lost if the app closes. We chose this because on campus the signal comes and goes and our data is small. We did not use network only for everything because the app would be empty or frozen every time the signal drops, and we did not keep the actions in memory because they would be lost if the app closed.
 
-The shared base, built by Sofía, is a service that checks the connection for real (wifi alone is not enough), a banner for each screen and the queue. The queue keeps one action per unique key (so nine taps send one action), sends the oldest first, counts "already done" (409) as sent and deletes what the back refuses for good.
+The shared base, built by Sofía, is a service that checks the connection for real (wifi alone is not enough, so it also sends a small request to our API, with a limit of 4 seconds), a banner for each screen and the queue. The queue keeps one action per unique key (so nine taps send one action), sends the oldest first, counts "already done" (409) as sent and deletes what the back refuses for good. Every load also has a time limit, between 8 and 20 seconds depending on the screen (8 on the schedule and the tables, 15 on login and Google, 20 on friends and match), so nothing loads forever.
 
 #### 3.1.5 Sofía Morato: 8 screens
 
