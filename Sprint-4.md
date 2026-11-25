@@ -2,4 +2,4 @@
 
 ## Contenido
 
-- [Sprint 4 - Deliverable](Sprint-4-Deliverable)
+- [Sprint 4 - Deliverable](Sprint-4-‐-Deliverable)
