@@ -229,7 +229,7 @@ Each person of the Flutter team designed and implemented one micro-optimization 
 
 | Topic | How we did it |
 |---|---|
-| Device and mode | Every number of this section was measured on a real Android phone (screen density ×1.875) in profile mode (`flutter run --profile`), never in debug or on an emulator. Only the screen captures of sections 1, 2 and 5 (except Image 1) were taken on an Android emulator (Pixel 7) with the app of `main`. |
+| Device and mode | Every number of this section was measured on a real Android phone (screen density ×1.875) in profile mode (`flutter run --profile`), never in debug or on an emulator. Only the app captures of sections 1 and 5 (Images 2 to 6 and 24 to 32) were taken on an Android emulator (Pixel 7) with the app of `main`, and the dashboard captures of section 2 in the browser. |
 | Account and data | We used the seed student `mateo.garcia@uniandes.edu.co`, with 29 friends and 4 pending requests. The database had 325 Open Tables (270 open). With three items no optimization shows, so we measured the worst realistic case. |
 | Logs | Before the micro-optimizations we added measurement logs (`lib/core/perf/perf_log.dart`, GapFinderFrontEnd-Dart PR #94). They only print with `--dart-define=PERF_LOGS=true`, so the normal APK stays clean. Every line has the format `[PERF][<tag>] t=<ms since main()> <message>`. Nobody changed these logs in their branch, so the same logs measured the before and the after. |
 | Profiling tool | We used Flutter DevTools (CPU Profiler, Network, Logging, Memory and App Size). The logs give the exact number and DevTools confirms it from outside. |
@@ -290,10 +290,10 @@ Widget build(BuildContext context) {
 | Data downloaded, after | 3.4 KB | 3.4 KB | 3.4 KB | **3.4 KB** |
 | Tabs created at start, before | 5 | 5 | 5 | **5** |
 | Tabs created at start, after | 1 | 1 | 1 | **1** |
-| CPU Profiler duration of the start, before | 4.1 s (3303 samples) | Not loaded | 8.5 s (6908 samples) | **≈ 6.3 s** |
+| CPU Profiler duration of the start, before | 4.1 s (3303 samples) | Bar cut in the capture | 8.5 s (6908 samples) | **≈ 6.3 s** |
 | CPU Profiler duration of the start, after | 45.6 ms (137 samples) | 398.7 ms (351 samples) | 223.0 ms (197 samples) | **≈ 222 ms** |
 
-In the second run before the change the CPU samples were not loaded, so that run has no CPU value. These are the log lines that support the table.
+In the capture of the second run before the change the samples are loaded, but the bottom bar with the duration was cut, so the average of the CPU uses c1 and c3. These are the log lines that support the table.
 
 | | Before | After |
 |---|---|---|
@@ -435,7 +435,7 @@ A test (`logo_assets_size_test.dart`) fails if someone adds a logo bigger than t
 | `logo_sin_fondo.png` | 372.4 KB | 23.6 KB | 93.7 % |
 | `assets/images` (total) | **1.1 MB** | **88.1 KB** | **92.3 %** |
 
-In DevTools Memory the total memory of the process (RSS) stays around 300 to 350 MB before and after, read from the chart. That is expected, because the RSS includes the Flutter engine and the whole app, not only the images. The effect of this micro-optimization is measured where it can be seen clearly, in the decoded size of each logo and in the image cache.
+In DevTools Memory the total memory of the process (RSS) of c1 is around 350 MB before and around 300 MB after, read from the chart (Images 20 and 21). It is not a clean measure of this change, because the RSS includes the Flutter engine and the whole app, not only the images. The effect of this micro-optimization is measured where it can be seen clearly, in the decoded size of each logo and in the image cache.
 
 The full lines of the 3 runs are in [before](images/s4-sofia-m3-before-logs.txt) and [after](images/s4-sofia-m3-after-logs.txt).
 
