@@ -80,7 +80,7 @@ The **Sprint** column says when each functionality was added. Functionalities 1 
 | 23 | **4** | Chat with friends | Students send and read messages with a friend whose request they accepted. It is a simple chat with one conversation screen and new messages every 5 seconds while it is open. It has no read receipts and no list of conversations. | Joel Niño | Joel Niño | |
 | 24 | **4** | Study mode (match settings) | A student who is going to study hides for a while (30 min, 1 hour or until the gap ends) or hides a whole gap of the week. While it is on, they do not appear as a match candidate nor as a nearby friend. | Miguel Cabrera | Miguel Cabrera | |
 
-The Flutter team did not receive corrections in the Sprint 3 oral exam, so no functionality of the Flutter app from Sprints 2 and 3 had to change because of the feedback. The Sprint 4 backend also has a fix of the login (GapFinderBackend PR #107). The Flutter app has a group of bug fixes (GapFinderFrontEnd-Dart PR #90) with the validation of each field in the sign up form, creating, joining and leaving Open Tables without a connection through the queue, a warning on logout with the actions not sent yet, and readable offline banners.
+After the Sprint 3 oral exam the Flutter team made small changes to the app. The Sprint 4 backend also has a fix of the login (GapFinderBackend PR #107). The Flutter app has a group of bug fixes (GapFinderFrontEnd-Dart PR #90) with the validation of each field in the sign up form, creating, joining and leaving Open Tables without a connection through the queue, a warning on logout with the actions not sent yet, and readable offline banners.
 
 ### 1.2 New views (one per teammate)
 
@@ -94,21 +94,21 @@ The Flutter team did not receive corrections in the Sprint 3 oral exam, so no fu
 
 **Evidence**
 
-Image 1 was taken on the real test phone, and Images 2 to 6 on an Android emulator with the app of `main`.
+Image 1 was taken on the real test phone. The captures marked with (emulator) were taken on an Android emulator with the app of `main`.
 
 <table><tr><td align="center" valign="top"><a href="images/s4-match-header-entries.png"><img src="images/s4-match-header-entries.png" width="300"></a><br><sub><b>Image 1</b>. Header of the Match tab. The settings icon opens Study mode and the Mis matches button opens My matches</sub></td></tr></table>
 
 **My matches (Sofía Morato)**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-sofia-mymatches.png"><img src="images/s4-sofia-mymatches.png" width="300"></a><br><sub><b>Image 2</b>. My matches in Calificados, with the stars the student gave and "Aún no te califica" while the other student has not rated</sub></td><td align="center" valign="top"><a href="images/s4-sofia-rating-sheet.png"><img src="images/s4-sofia-rating-sheet.png" width="300"></a><br><sub><b>Image 3</b>. Rating sheet with 4 stars and a comment (22/300)</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-mymatches.png"><img src="images/s4-sofia-mymatches.png" width="300"></a><br><sub><b>Image 2</b>. My matches in Calificados, with the stars the student gave and "Aún no te califica" while the other student has not rated (emulator)</sub></td><td align="center" valign="top"><a href="images/s4-sofia-rating-sheet.png"><img src="images/s4-sofia-rating-sheet.png" width="300"></a><br><sub><b>Image 3</b>. Rating sheet with 4 stars and a comment (22/300) (emulator)</sub></td></tr></table>
 
 **Chat with a friend (Joel Niño)**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-joel-friends-guide.png"><img src="images/s4-joel-friends-guide.png" width="300"></a><br><sub><b>Image 4</b>. Friends with the guide text "Toca la card de un amigo para abrir su chat" and the chat icon on each card</sub></td><td align="center" valign="top"><a href="images/s4-joel-chat.png"><img src="images/s4-joel-chat.png" width="300"></a><br><sub><b>Image 5</b>. Chat with a friend, with the time of each bubble and ✓ when the message reached the server</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-joel-friends-guide.png"><img src="images/s4-joel-friends-guide.png" width="300"></a><br><sub><b>Image 4</b>. Friends with the guide text "Toca la card de un amigo para abrir su chat" and the chat icon on each card (emulator)</sub></td><td align="center" valign="top"><a href="images/s4-joel-chat.png"><img src="images/s4-joel-chat.png" width="300"></a><br><sub><b>Image 5</b>. Chat with a friend, with the time of each bubble and ✓ when the message reached the server (emulator)</sub></td></tr></table>
 
 **Study mode (Miguel Cabrera)**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-miguel-study-mode.png"><img src="images/s4-miguel-study-mode.png" width="300"></a><br><sub><b>Image 6</b>. Study mode with the switch "Estoy estudiando ahora", the durations, the gaps of the week with "Ocultar" and the study periods</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-miguel-study-mode.png"><img src="images/s4-miguel-study-mode.png" width="300"></a><br><sub><b>Image 6</b>. Study mode with the switch "Estoy estudiando ahora", the durations, the gaps of the week with "Ocultar" and the study periods (emulator)</sub></td></tr></table>
 
 ---
 
@@ -229,7 +229,7 @@ Each person of the Flutter team designed and implemented one micro-optimization 
 
 | Topic | How we did it |
 |---|---|
-| Device and mode | Every number of this section was measured on a real Android phone (screen density ×1.875) in profile mode (`flutter run --profile`), never in debug or on an emulator. Only the app captures of sections 1 and 5 (Images 2 to 6 and 24 to 32) were taken on an Android emulator (Pixel 7) with the app of `main`, and the dashboard captures of section 2 in the browser. |
+| Device and mode | Every number of this section was measured on a real Android phone (screen density ×1.875) in profile mode (`flutter run --profile`), never in debug or on an emulator. Only the app captures marked with (emulator) were taken on an Android emulator (Pixel 7) with the app of `main`, and the dashboard captures of section 2 in the browser. |
 | Account and data | We used the seed student `mateo.garcia@uniandes.edu.co`, with 29 friends and 4 pending requests. The database had 325 Open Tables (270 open). With three items no optimization shows, so we measured the worst realistic case. |
 | Logs | Before the micro-optimizations we added measurement logs (`lib/core/perf/perf_log.dart`, GapFinderFrontEnd-Dart PR #94). They only print with `--dart-define=PERF_LOGS=true`, so the normal APK stays clean. Every line has the format `[PERF][<tag>] t=<ms since main()> <message>`. Nobody changed these logs in their branch, so the same logs measured the before and the after. |
 | Profiling tool | We used Flutter DevTools (CPU Profiler, Network, Logging, Memory and App Size). The logs give the exact number and DevTools confirms it from outside. |
@@ -587,19 +587,25 @@ We used the same names as in Sprint 3, which are the strategies of the Eventual 
 
 | Scenario | Screen | Strategy | What happens without a connection | Evidence |
 |---|---|---|---|---|
-| Open My matches with a saved history | My matches | **Network falling back to cache** | The history comes from memory, then SQLite, with the banner "Sin conexión · mostrando tus matches guardados" and the time of the last update. | Image 24 |
+| Open My matches with a saved history | My matches | **Network falling back to cache** | The history comes from memory, then SQLite, with the banner "Sin conexión · mostrando tus matches guardados" and the time of the last update. | Image 24, Image 27 |
 | Open My matches with nothing saved | My matches | **Generic fallback** | The screen says "Sin conexión y aún no tenemos tus matches guardados" with Reintentar. | |
-| Rate a finished match | Rating sheet | **Pending actions queue** | The rating goes to the queue with the key `match_rating:<userId>:<matchId>` and a message says "Sin conexión: tu calificación se enviará cuando vuelva el internet". The card shows the stars with "Pendiente de enviar" and the Calificar button is hidden, so it cannot be rated twice. | Image 25, Image 26 |
-| The connection returns | My matches | **Pending actions queue** | The queue sends the rating, the message "Tu calificación se envió" appears and the screen reloads with the rating of the other student if they already rated. | Image 27 |
+| Rate a finished match | Rating sheet | **Pending actions queue** | The rating goes to the queue with the key `match_rating:<userId>:<matchId>` and a message says "Sin conexión: tu calificación se enviará cuando vuelva el internet". The card shows the stars with "Pendiente de enviar" and the Calificar button is hidden, so it cannot be rated twice. | Image 25, Image 26, Image 28, Image 29 |
+| The connection returns | My matches | **Pending actions queue** | The queue sends the rating, the message "Tu calificación se envió" appears and the screen reloads with the rating of the other student if they already rated. | Image 30 |
 | The back answers 409 (already rated) | None | **Pending actions queue** | It counts as sent, because the rating already exists on the back. | |
 | The back refuses the rating | My matches | **Pending actions queue** | The screen says "No se pudo enviar tu calificación" with the reason, and the match goes back to Por calificar. | |
 | The student closes the sheet while writing | Rating sheet | Local draft | The stars and the comment are kept as a draft in Hive and come back when the sheet is opened again. The draft is deleted when the rating is sent. | |
 
 **Evidence**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-sofia-EC1.png"><img src="images/s4-sofia-EC1.png" width="300"></a><br><sub><b>Image 24</b>. My matches without connection, with the saved history and "Sin conexión · mostrando tus matches guardados · actualizado a las 19:57"</sub></td><td align="center" valign="top"><a href="images/s4-sofia-EC2.png"><img src="images/s4-sofia-EC2.png" width="300"></a><br><sub><b>Image 25</b>. Rating sheet without connection, with the warning that the rating will be sent when the internet comes back</sub></td></tr></table>
+On the test phone
 
-<table><tr><td align="center" valign="top"><a href="images/s4-sofia-EC3.png"><img src="images/s4-sofia-EC3.png" width="300"></a><br><sub><b>Image 26</b>. The rating made without connection, with 5 stars and "Pendiente de enviar" (the Calificar button is gone)</sub></td><td align="center" valign="top"><a href="images/s4-sofia-EC4.png"><img src="images/s4-sofia-EC4.png" width="300"></a><br><sub><b>Image 27</b>. The connection came back and the same rating was sent by itself, so "Pendiente de enviar" is gone</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-fn-matches_2_local_storage_eventual.png"><img src="images/s4-fn-matches_2_local_storage_eventual.png" width="300"></a><br><sub><b>Image 24</b>. My matches opened again in airplane mode. The history comes from SQLite with "Sin conexión · mostrando tus matches guardados · actualizado a las 12:08" and 42 matches to rate</sub></td><td align="center" valign="top"><a href="images/s4-fn-matches_4_calificar_sin_conexion.png"><img src="images/s4-fn-matches_4_calificar_sin_conexion.png" width="300"></a><br><sub><b>Image 25</b>. Rating sheet in airplane mode with 5 stars, the comment "excelente" and the warning that the rating will be sent when the internet comes back</sub></td><td align="center" valign="top"><a href="images/s4-fn-matches_5_calificacion_pendiente_aviso.png"><img src="images/s4-fn-matches_5_calificacion_pendiente_aviso.png" width="300"></a><br><sub><b>Image 26</b>. The rating was saved in the queue. The same warning shows at the bottom, Por calificar went from 42 to 41 and the match left the list</sub></td></tr></table>
+
+On the emulator, with more steps of the same flow
+
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-EC1.png"><img src="images/s4-sofia-EC1.png" width="300"></a><br><sub><b>Image 27</b>. My matches without connection, with the saved history and "Sin conexión · mostrando tus matches guardados · actualizado a las 19:57" (emulator)</sub></td><td align="center" valign="top"><a href="images/s4-sofia-EC2.png"><img src="images/s4-sofia-EC2.png" width="300"></a><br><sub><b>Image 28</b>. Rating sheet without connection, with the warning that the rating will be sent when the internet comes back (emulator)</sub></td></tr></table>
+
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-EC3.png"><img src="images/s4-sofia-EC3.png" width="300"></a><br><sub><b>Image 29</b>. The rating made without connection, with 5 stars and "Pendiente de enviar" (the Calificar button is gone) (emulator)</sub></td><td align="center" valign="top"><a href="images/s4-sofia-EC4.png"><img src="images/s4-sofia-EC4.png" width="300"></a><br><sub><b>Image 30</b>. The connection came back and the same rating was sent by itself, so "Pendiente de enviar" is gone (emulator)</sub></td></tr></table>
 
 **Rationale.** The history is read many times and changes only when a match ends or someone rates, so a saved copy is enough without a connection. A rating is something the student decides once, so it goes to the queue that already existed from Sprint 3, it is shown at once as pending and it cannot be repeated. A 409 is treated as sent because it only means that the first try arrived and the answer was lost.
 
@@ -607,17 +613,23 @@ We used the same names as in Sprint 3, which are the strategies of the Eventual 
 
 | Scenario | Screen | Strategy | What happens without a connection | Evidence |
 |---|---|---|---|---|
-| Open a chat | Chat | **Network falling back to cache** | The messages saved in SQLite are shown with the banner "No connection · showing saved messages. New ones go out when you're back online". | Image 28 |
+| Open a chat | Chat | **Network falling back to cache** | The messages saved in SQLite are shown with the banner "No connection · showing saved messages. New ones go out when you're back online". | Image 31, Image 34 |
 | Open a chat with nothing saved | Chat | **Generic fallback** | The screen says "No connection and no saved messages with <name> yet." | |
-| Send a message | Chat | **Pending actions queue** | The message gets a `clientId`, is saved in SQLite as pending, the bubble shows a clock and the action goes to the queue with the key `chat_message:<userId>:<clientId>`. A message says "No connection: your message will be sent when you're back online". | Image 28 |
-| The connection returns | Chat | **Pending actions queue** | The queue sends the message and the bubble changes to sent (✓). | Image 29 |
+| Send a message | Chat | **Pending actions queue** | The message gets a `clientId`, is saved in SQLite as pending, the bubble shows a clock and the action goes to the queue with the key `chat_message:<userId>:<clientId>`. A message says "No connection: your message will be sent when you're back online". | Image 32, Image 34 |
+| The connection returns | Chat | **Pending actions queue** | The queue sends the message and the bubble changes to sent (✓). | Image 33, Image 35 |
 | The back refuses a message | Chat | **Pending actions queue** | The bubble changes to failed (⚠) and shows the reason with a Retry button. | |
 | The same message arrives twice | None | **Pending actions queue** | The back answers 409 for a repeated `clientId`, which counts as sent, so the message is never stored twice. | |
 | New messages while the chat is open | Chat | **Paused check** | The app asks for the messages after the last one it has every 5 seconds, only while the chat is open and online. Without a connection it stops, and it starts again when the connection returns. | |
 
 **Evidence**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-joel-EC1.png"><img src="images/s4-joel-EC1.png" width="300"></a><br><sub><b>Image 28</b>. Chat without connection, with the banner, the two saved messages and the new one with the clock (pending)</sub></td><td align="center" valign="top"><a href="images/s4-joel-EC2.png"><img src="images/s4-joel-EC2.png" width="300"></a><br><sub><b>Image 29</b>. The connection came back and "Te escribo sin internet" was sent by itself, so it shows ✓</sub></td></tr></table>
+On the test phone
+
+<table><tr><td align="center" valign="top"><a href="images/s4-fn-chat_3_local_storage.png"><img src="images/s4-fn-chat_3_local_storage.png" width="300"></a><br><sub><b>Image 31</b>. The chat opened again in airplane mode. The banner says there is no connection and the three saved messages are still there with ✓</sub></td><td align="center" valign="top"><a href="images/s4-fn-chat_4_eventual_pendiente.png"><img src="images/s4-fn-chat_4_eventual_pendiente.png" width="300"></a><br><sub><b>Image 32</b>. Two messages sent in airplane mode ("Prueba" and "Jajajajaja") with the clock (pending) and "No connection: your message will be sent when you’re back online"</sub></td><td align="center" valign="top"><a href="images/s4-fn-chat_5_eventual_enviado.png"><img src="images/s4-fn-chat_5_eventual_enviado.png" width="300"></a><br><sub><b>Image 33</b>. The Wi Fi came back and the same two messages were sent by themselves, so the clock changed to ✓</sub></td></tr></table>
+
+On the emulator, with more steps of the same flow
+
+<table><tr><td align="center" valign="top"><a href="images/s4-joel-EC1.png"><img src="images/s4-joel-EC1.png" width="300"></a><br><sub><b>Image 34</b>. Chat without connection, with the banner, the two saved messages and the new one with the clock (pending) (emulator)</sub></td><td align="center" valign="top"><a href="images/s4-joel-EC2.png"><img src="images/s4-joel-EC2.png" width="300"></a><br><sub><b>Image 35</b>. The connection came back and "Te escribo sin internet" was sent by itself, so it shows ✓ (emulator)</sub></td></tr></table>
 
 **Rationale.** A chat must be readable without a connection, and a message that the student wrote must not be lost. Each message has its own key in the queue, so many messages wait in order and each one is sent once. The polling is a feature of the chat and not a multi-threading strategy, and it stops when there is no connection because every request would fail.
 
@@ -625,16 +637,22 @@ We used the same names as in Sprint 3, which are the strategies of the Eventual 
 
 | Scenario | Screen | Strategy | What happens without a connection | Evidence |
 |---|---|---|---|---|
-| Open study mode | Study mode | **Network falling back to cache** | The gaps and periods saved in SQLite are shown with the banner "Sin conexión · tus cambios se enviarán cuando vuelva". | Image 30 |
-| Turn on study mode | Study mode | **Pending actions queue** | The period is saved with `synced = 0`, applied at once and queued with the key `study_mode:<userId>:<clientId>`. The message says "Se sincronizará al volver la conexión" and the period shows "Pendiente de enviar". | Image 30 |
+| Open study mode | Study mode | **Network falling back to cache** | The gaps and periods saved in SQLite are shown with the banner "Sin conexión · tus cambios se enviarán cuando vuelva". | Image 36, Image 38 |
+| Turn on study mode | Study mode | **Pending actions queue** | The period is saved with `synced = 0`, applied at once and queued with the key `study_mode:<userId>:<clientId>`. The message says "Se sincronizará al volver la conexión" and the period shows "Pendiente de enviar". | Image 36, Image 38 |
 | Remove a period that never reached the back | Study mode | **Pending actions queue** | The pending POST is cancelled and the period is deleted from the phone, so nothing is sent. | |
 | Remove a period that is already on the back | Study mode | **Pending actions queue** | A DELETE is queued and sent when the connection returns. | |
-| See the Match tab while studying | Match | **Network falling back to cache** | The banner "Modo estudio activo hasta HH:mm — no apareces en matches" comes from the saved periods. The Match tab also shows "Quita el modo estudio para buscar un match", and without a connection "Buscar un match necesita conexión". | Image 31 |
-| The connection returns | Study mode | **Pending actions queue** | The queue sends the periods and the screen reloads from the back. | Image 32 |
+| See the Match tab while studying | Match | **Network falling back to cache** | The banner "Modo estudio activo hasta HH:mm — no apareces en matches" comes from the saved periods. The Match tab also shows "Quita el modo estudio para buscar un match", and without a connection "Buscar un match necesita conexión". | Image 39 |
+| The connection returns | Study mode | **Pending actions queue** | The queue sends the periods and the screen reloads from the back. | Image 37, Image 40 |
 
 **Evidence**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-miguel-EC1.png"><img src="images/s4-miguel-EC1.png" width="300"></a><br><sub><b>Image 30</b>. Study mode turned on without connection (30 min), with the countdown, the period in "Pendiente de enviar" and "Se sincronizará al volver la conexión"</sub></td><td align="center" valign="top"><a href="images/s4-miguel-EC2.png"><img src="images/s4-miguel-EC2.png" width="300"></a><br><sub><b>Image 31</b>. Match tab without connection, with the study mode banner and the search turned off</sub></td><td align="center" valign="top"><a href="images/s4-miguel-EC3.png"><img src="images/s4-miguel-EC3.png" width="300"></a><br><sub><b>Image 32</b>. The connection came back and the period was sent, so "Pendiente de enviar" is gone</sub></td></tr></table>
+On the test phone
+
+<table><tr><td align="center" valign="top"><a href="images/s4-fn-estudio_2_local_storage_eventual_pendiente.png"><img src="images/s4-fn-estudio_2_local_storage_eventual_pendiente.png" width="300"></a><br><sub><b>Image 36</b>. Study mode turned on in airplane mode. The banner says the changes will be sent when the connection returns and the period 12:28 to 13:28 shows "Pendiente de enviar"</sub></td><td align="center" valign="top"><a href="images/s4-fn-estudio_3_eventual_enviado.png"><img src="images/s4-fn-estudio_3_eventual_enviado.png" width="300"></a><br><sub><b>Image 37</b>. The Wi Fi came back. It is the same period 12:28 to 13:28, now without "Pendiente de enviar" and with the countdown "Termina en 58:59"</sub></td></tr></table>
+
+On the emulator, with more steps of the same flow
+
+<table><tr><td align="center" valign="top"><a href="images/s4-miguel-EC1.png"><img src="images/s4-miguel-EC1.png" width="300"></a><br><sub><b>Image 38</b>. Study mode turned on without connection (30 min), with the countdown, the period in "Pendiente de enviar" and "Se sincronizará al volver la conexión" (emulator)</sub></td><td align="center" valign="top"><a href="images/s4-miguel-EC2.png"><img src="images/s4-miguel-EC2.png" width="300"></a><br><sub><b>Image 39</b>. Match tab without connection, with the study mode banner and the search turned off (emulator)</sub></td><td align="center" valign="top"><a href="images/s4-miguel-EC3.png"><img src="images/s4-miguel-EC3.png" width="300"></a><br><sub><b>Image 40</b>. The connection came back and the period was sent, so "Pendiente de enviar" is gone (emulator)</sub></td></tr></table>
 
 **Rationale.** Study mode has to work at the moment the student turns it on, even with a bad signal. For that reason it is applied on the phone first and sent later. Removing a period that never left the phone cancels both actions, so the back does not receive a period that was already removed.
 
@@ -673,6 +691,26 @@ We used the same names as in Sprint 3, which are the strategies of the Eventual 
 
 Each person created their tables in their own module with `CREATE TABLE IF NOT EXISTS`, so no table of an earlier sprint was changed. Sofía's DAO is built on the shared `JsonRowDao` (one row with the JSON as the back sent it), and Joel saves the messages in batches inside one transaction. On logout, `SessionCleanup` has a new step for each feature that deletes the rows, the draft box, the preferences and the cache of that student.
 
+#### 6.1.4 Evidence by person
+
+**Sofía Morato, My matches.** The last history that the back answered for each student is saved in the table `match_history`, with each match as JSON and the time it was saved. That is why My matches opens without internet and says "actualizado a las HH:mm". With the app closed the memory is empty, so the list of the capture comes from SQLite.
+
+<table><tr><td align="center" valign="top"><a href="images/s4-fn-matches_3_local_storage_codigo.png"><img src="images/s4-fn-matches_3_local_storage_codigo.png" width="450"></a><br><sub><b>Image 41</b>. MatchHistoryDao on top of JsonRowDao, with the table match_history (id, user_id, json, saved_at)</sub></td><td align="center" valign="top"><a href="images/s4-fn-matches_2_local_storage_eventual.png"><img src="images/s4-fn-matches_2_local_storage_eventual.png" width="300"></a><br><sub><b>Image 42</b>. My matches opened in airplane mode with the history saved in SQLite</sub></td></tr></table>
+
+<table><tr><td align="center" valign="top"><a href="images/s4-fn-local_storage_base_de_datos.png"><img src="images/s4-fn-local_storage_base_de_datos.png" width="450"></a><br><sub><b>Image 43</b>. The one SQLite database of the app, gapfinder.db. AppDatabase is a singleton and each module adds its tables when the database opens (openDatabase with onOpen createModuleTables)</sub></td></tr></table>
+
+**Joel Niño, Chat.** The messages of each chat (student and friend) are saved in the table `chat_messages`, in batches inside one transaction. The capture of the chat was taken with the app opened again without internet, and the saved messages are still there.
+
+<table><tr><td align="center" valign="top"><a href="images/s4-fn-chat_6_local_storage_codigo.png"><img src="images/s4-fn-chat_6_local_storage_codigo.png" width="450"></a><br><sub><b>Image 44</b>. ChatMessageDao with the table chat_messages, saved with db.transaction and batch.insert (ConflictAlgorithm.replace)</sub></td><td align="center" valign="top"><a href="images/s4-fn-chat_3_local_storage.png"><img src="images/s4-fn-chat_3_local_storage.png" width="300"></a><br><sub><b>Image 45</b>. The chat opened again in airplane mode with the messages saved in SQLite</sub></td></tr></table>
+
+<table><tr><td align="center" valign="top"><a href="images/s4-fn-local_storage_base_de_datos.png"><img src="images/s4-fn-local_storage_base_de_datos.png" width="450"></a><br><sub><b>Image 46</b>. The one SQLite database of the app, gapfinder.db. AppDatabase is a singleton and each module adds its tables when the database opens (openDatabase with onOpen createModuleTables)</sub></td></tr></table>
+
+**Miguel Cabrera, Study mode.** The study periods of each student are saved in the table `study_periods`. A period created without internet stays there with `synced = 0` until it is sent, so study mode works without internet and the period shows at once.
+
+<table><tr><td align="center" valign="top"><a href="images/s4-fn-estudio_4_local_storage_codigo.png"><img src="images/s4-fn-estudio_4_local_storage_codigo.png" width="450"></a><br><sub><b>Image 47</b>. StudyPeriodDao with the table study_periods and the column synced, saved with db.insert (ConflictAlgorithm.replace)</sub></td><td align="center" valign="top"><a href="images/s4-fn-estudio_2_local_storage_eventual_pendiente.png"><img src="images/s4-fn-estudio_2_local_storage_eventual_pendiente.png" width="300"></a><br><sub><b>Image 48</b>. The period created in airplane mode, saved with synced = 0 and shown as "Pendiente de enviar"</sub></td></tr></table>
+
+<table><tr><td align="center" valign="top"><a href="images/s4-fn-local_storage_base_de_datos.png"><img src="images/s4-fn-local_storage_base_de_datos.png" width="450"></a><br><sub><b>Image 49</b>. The one SQLite database of the app, gapfinder.db. AppDatabase is a singleton and each module adds its tables when the database opens (openDatabase with onOpen createModuleTables)</sub></td></tr></table>
+
 ### 6.2 Kotlin
 
 #### 6.2.1 Sofía Arias
@@ -706,6 +744,20 @@ The timers of the app (the 5 s polling of the chat and the countdown of study mo
 | **Future.wait** | The two requests do not depend on each other, so waiting for one and then the other would add their times. |
 | **Future with handlers** | Sending a message must not freeze the text field. Each result (sent, no connection, refused) has its own handler, which keeps the code of each case apart. |
 
+#### 7.1.3 Evidence by person
+
+**Sofía Morato, My matches.** The line `processMatchHistory runs in isolate` with `_RemoteRunner._remoteExecute` shows that the history is parsed and grouped in a worker isolate (`Isolate.run`) and not in the main one. The history and the pending ratings are read at the same time with `Future.wait` before that step.
+
+<table><tr><td align="center" valign="top"><a href="images/s4-fn-matches_1_caching_multithreading.png"><img src="images/s4-fn-matches_1_caching_multithreading.png" width="700"></a><br><sub><b>Image 50</b>. Console of My matches. Each processMatchHistory line runs in _RemoteRunner._remoteExecute, the worker isolate</sub></td></tr></table>
+
+**Joel Niño, Chat.** The merge of the messages runs in another isolate with `compute(mergeChatMessages, payload)`. `mergeChatMessages` is a top level function that only receives simple data (maps and JSON text), because an isolate does not share memory with the app.
+
+<table><tr><td align="center" valign="top"><a href="images/s4-fn-chat_2_multithreading.png"><img src="images/s4-fn-chat_2_multithreading.png" width="450"></a><br><sub><b>Image 51</b>. ChatViewModel with the comment MULTITHREADING JOEL and compute(mergeChatMessages, payload)</sub></td></tr></table>
+
+**Miguel Cabrera, Study mode.** Each `buildStudyPlan runs in isolate` line with `_RemoteRunner._remoteExecute` shows that the plan (the gaps of the week crossed with the periods) is calculated in a worker isolate every time the screen changes, without blocking the interface.
+
+<table><tr><td align="center" valign="top"><a href="images/s4-fn-estudio_1_caching_multithreading.png"><img src="images/s4-fn-estudio_1_caching_multithreading.png" width="700"></a><br><sub><b>Image 52</b>. Console of study mode. Every buildStudyPlan line runs in _RemoteRunner._remoteExecute, the worker isolate</sub></td></tr></table>
+
 ### 7.2 Kotlin
 
 #### 7.2.1 Sofía Arias
@@ -737,6 +789,20 @@ The order to find the data is memory, then SQLite, then the network. Sofía also
 | History of matches | An ACCEPTED match is about to become COMPLETED and ratable, so the history is trusted for only 1 minute. If no match is in progress, the history changes only when the student rates, so 10 minutes avoids repeated requests while the student moves between tabs. |
 | Messages of a chat | A student talks with a few friends at a time, so 10 chats are enough. The sliding time keeps the open chat in memory and drops one that was not read for 5 minutes. Opening a chat again is instant. |
 | Study periods | The data is valid exactly until a period ends, so the entry expires at that moment. The next read asks again and both screens (study mode and the Match banner) update by themselves. |
+
+#### 8.1.3 Evidence by person
+
+**Sofía Morato, My matches.** The first time the history is not in memory (`FALLO`, hits=0, size=0/4) and the second time it is (`ACIERTO`, hits=1, size=1/4). It is an LRU cache of up to 4 entries, one per student, that lives 1 minute if there is an accepted match and 10 minutes if not.
+
+<table><tr><td align="center" valign="top"><a href="images/s4-fn-matches_1_caching_multithreading.png"><img src="images/s4-fn-matches_1_caching_multithreading.png" width="700"></a><br><sub><b>Image 53</b>. Console of My matches with FALLO and then ACIERTO of the LRU cache</sub></td></tr></table>
+
+**Joel Niño, Chat.** The first time the chat is opened it is not in memory (`MISS`) and it is loaded from SQLite and the server. The second time it is in the cache (`HIT`, hits=1, size=1/10) and it shows without loading again. The cache keeps up to 10 chats with a sliding expiry of 5 minutes, and it only fills when the chat has messages.
+
+<table><tr><td align="center" valign="top"><a href="images/s4-fn-chat_1_caching.png"><img src="images/s4-fn-chat_1_caching.png" width="700"></a><br><sub><b>Image 54</b>. Console of the chat with MISS and then HIT for the chat 58 (size 1/10)</sub></td></tr></table>
+
+**Miguel Cabrera, Study mode.** After the first read (`FALLO`) the periods come from memory in every next read (`ACIERTO`, hits up to 6, size=1/4). The cache is shared by the study mode screen and the Match tab, and it expires at the end of the nearest period, which is why the console shows expired=1.
+
+<table><tr><td align="center" valign="top"><a href="images/s4-fn-estudio_1_caching_multithreading.png"><img src="images/s4-fn-estudio_1_caching_multithreading.png" width="700"></a><br><sub><b>Image 55</b>. Console of study mode with one FALLO and then ACIERTO six times</sub></td></tr></table>
 
 ### 8.2 Kotlin
 
