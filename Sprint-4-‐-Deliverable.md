@@ -80,7 +80,7 @@ The **Sprint** column says when each functionality was added. Functionalities 1 
 | 23 | **4** | Chat with friends | Students send and read messages with a friend whose request they accepted. It is a simple chat with one conversation screen and new messages every 5 seconds while it is open. It has no read receipts and no list of conversations. | Joel Niño | Joel Niño | |
 | 24 | **4** | Study mode (match settings) | A student who is going to study hides for a while (30 min, 1 hour or until the gap ends) or hides a whole gap of the week. While it is on, they do not appear as a match candidate nor as a nearby friend. | Miguel Cabrera | Miguel Cabrera | |
 
-We did not receive corrections in the Sprint 3 oral exam, so no functionality of Sprints 2 and 3 had to change because of the feedback. The Sprint 4 backend also has a fix of the login (GapFinderBackend PR #107). The Flutter app has a group of bug fixes (GapFinderFrontEnd-Dart PR #90) with the validation of each field in the sign up form, creating, joining and leaving Open Tables without a connection through the queue, a warning on logout with the actions not sent yet, and readable offline banners.
+The Flutter team did not receive corrections in the Sprint 3 oral exam, so no functionality of the Flutter app from Sprints 2 and 3 had to change because of the feedback. The Sprint 4 backend also has a fix of the login (GapFinderBackend PR #107). The Flutter app has a group of bug fixes (GapFinderFrontEnd-Dart PR #90) with the validation of each field in the sign up form, creating, joining and leaving Open Tables without a connection through the queue, a warning on logout with the actions not sent yet, and readable offline banners.
 
 ### 1.2 New views (one per teammate)
 
