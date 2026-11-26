@@ -112,7 +112,7 @@ Image 1 was taken on the real test phone. The captures marked with (emulator) we
 
 ### 1.3 Changes after the Sprint 3 oral exam
 
-After the Sprint 3 oral exam the Flutter team made small changes to functionalities of Sprints 2 and 3. They are all in one pull request (GapFinderFrontEnd-Dart PR #90), merged before the work on the Sprint 4 features started.
+After the Sprint 3 oral exam the Flutter team made small changes to functionalities of Sprints 2 and 3. They are all in one pull request (GapFinderFrontEnd-Dart PR #90), merged at the start of Sprint 4.
 
 | Change | Functionalities | What changed |
 |---|---|---|
