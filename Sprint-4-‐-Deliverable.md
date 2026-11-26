@@ -98,7 +98,7 @@ The Sprint 4 backend also has a fix of the login (GapFinderBackend PR #107), and
 
 **Chat with a friend: Joel Niño**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-joel-friends-guide.png"><img src="images/s4-joel-friends-guide.png" width="300"></a><br><sub><b>Image 4</b>: Friends with the guide text "Toca la card de un amigo para abrir su chat" and the chat icon on each card</sub></td><td align="center" valign="top"><a href="images/s4-joel-chat.png"><img src="images/s4-joel-chat.png" width="300"></a><br><sub><b>Image 5</b>: Chat with a friend, before the first message: header with the friend, empty state and the text field</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-joel-friends-guide.png"><img src="images/s4-joel-friends-guide.png" width="300"></a><br><sub><b>Image 4</b>: Friends with the guide text "Toca la card de un amigo para abrir su chat" and the chat icon on each card</sub></td><td align="center" valign="top"><a href="images/s4-joel-chat.png"><img src="images/s4-joel-chat.png" width="300"></a><br><sub><b>Image 5</b>: Chat with a friend: bubbles with the time and ✓ when the message reached the server</sub></td></tr></table>
 
 **Study mode: Miguel Cabrera**
 
@@ -481,42 +481,56 @@ We used the same names as in Sprint 3 (the strategies of the Eventual Connectivi
 
 #### 5.1.3 Sofía Morato: My matches
 
-| Scenario | Screen | Strategy | What happens without a connection |
-|---|---|---|---|
-| Open My matches with a saved history | My matches | **Network falling back to cache** | The history comes from memory, then SQLite, with the banner "Sin conexión · mostrando tus matches guardados" and the time of the last update. |
-| Open My matches with nothing saved | My matches | **Generic fallback** | "Sin conexión y aún no tenemos tus matches guardados" with Reintentar. |
-| Rate a finished match | Rating sheet | **Pending actions queue** | The rating goes to the queue with the key `match_rating:<userId>:<matchId>` and a message says "Sin conexión: tu calificación se enviará cuando vuelva el internet". The card shows the stars with "Pendiente de enviar" and the Calificar button is hidden, so it cannot be rated twice. |
-| The connection returns | My matches | **Pending actions queue** | The queue sends the rating, the message "Tu calificación se envió" appears and the screen reloads with the rating of the other student if they already rated. |
-| The back answers 409 (already rated) | – | **Pending actions queue** | It counts as sent: the rating already exists on the back. |
-| The back refuses the rating | My matches | **Pending actions queue** | "No se pudo enviar tu calificación: <reason>" and the match goes back to Por calificar. |
-| The student closes the sheet while writing | Rating sheet | Local draft | The stars and the comment are kept as a draft in Hive and come back when the sheet is opened again. The draft is deleted when the rating is sent. |
+| Scenario | Screen | Strategy | What happens without a connection | Evidence |
+|---|---|---|---|---|
+| Open My matches with a saved history | My matches | **Network falling back to cache** | The history comes from memory, then SQLite, with the banner "Sin conexión · mostrando tus matches guardados" and the time of the last update. | Image 21 |
+| Open My matches with nothing saved | My matches | **Generic fallback** | "Sin conexión y aún no tenemos tus matches guardados" with Reintentar. | – |
+| Rate a finished match | Rating sheet | **Pending actions queue** | The rating goes to the queue with the key `match_rating:<userId>:<matchId>` and a message says "Sin conexión: tu calificación se enviará cuando vuelva el internet". The card shows the stars with "Pendiente de enviar" and the Calificar button is hidden, so it cannot be rated twice. | Image 22, Image 23 |
+| The connection returns | My matches | **Pending actions queue** | The queue sends the rating, the message "Tu calificación se envió" appears and the screen reloads with the rating of the other student if they already rated. | Image 24 |
+| The back answers 409 (already rated) | – | **Pending actions queue** | It counts as sent: the rating already exists on the back. | – |
+| The back refuses the rating | My matches | **Pending actions queue** | "No se pudo enviar tu calificación: <reason>" and the match goes back to Por calificar. | – |
+| The student closes the sheet while writing | Rating sheet | Local draft | The stars and the comment are kept as a draft in Hive and come back when the sheet is opened again. The draft is deleted when the rating is sent. | – |
+
+**Evidence**
+
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-EC1.png"><img src="images/s4-sofia-EC1.png" width="300"></a><br><sub><b>Image 21</b>: My matches without connection: the saved history with "Sin conexión · mostrando tus matches guardados · actualizado a las 19:57"</sub></td><td align="center" valign="top"><a href="images/s4-sofia-EC2.png"><img src="images/s4-sofia-EC2.png" width="300"></a><br><sub><b>Image 22</b>: Rating sheet without connection: "Sin conexión: tu calificación se enviará cuando vuelva el internet"</sub></td></tr></table>
+
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-EC3.png"><img src="images/s4-sofia-EC3.png" width="300"></a><br><sub><b>Image 23</b>: The rating made without connection: 5 stars and "Pendiente de enviar" (the Calificar button is gone)</sub></td><td align="center" valign="top"><a href="images/s4-sofia-EC4.png"><img src="images/s4-sofia-EC4.png" width="300"></a><br><sub><b>Image 24</b>: The connection came back: the same rating was sent by itself and "Pendiente de enviar" is gone</sub></td></tr></table>
 
 **Rationale.** The history is read many times and changes only when a match ends or someone rates, so a saved copy is enough without a connection. A rating is something the student decides once, so it goes to the queue that already existed from Sprint 3, it is shown at once as pending and it cannot be repeated. A 409 is treated as sent because it only means the first try arrived and the answer was lost.
 
 #### 5.1.4 Joel Niño: Chat
 
-| Scenario | Screen | Strategy | What happens without a connection |
-|---|---|---|---|
-| Open a chat | Chat | **Network falling back to cache** | The messages saved in SQLite are shown with the banner "No connection · showing saved messages. New ones go out when you're back online". |
-| Open a chat with nothing saved | Chat | **Generic fallback** | "No connection and no saved messages with <name> yet." |
-| Send a message | Chat | **Pending actions queue** | The message gets a `clientId`, is saved in SQLite as pending, the bubble shows a clock and the action goes to the queue with the key `chat_message:<userId>:<clientId>`. A message says "No connection: your message will be sent when you're back online". |
-| The connection returns | Chat | **Pending actions queue** | The queue sends the message and the bubble changes to sent (✓). |
-| The back refuses a message | Chat | **Pending actions queue** | The bubble changes to failed (⚠) and shows the reason with a Retry button. |
-| The same message arrives twice | – | **Pending actions queue** | The back answers 409 for a repeated `clientId`, which counts as sent, so the message is never stored twice. |
-| New messages while the chat is open | Chat | **Paused check** | The app asks for the messages after the last one it has every 5 seconds, only while the chat is open and online. Without a connection it stops and starts again when the connection returns. |
+| Scenario | Screen | Strategy | What happens without a connection | Evidence |
+|---|---|---|---|---|
+| Open a chat | Chat | **Network falling back to cache** | The messages saved in SQLite are shown with the banner "No connection · showing saved messages. New ones go out when you're back online". | Image 25 |
+| Open a chat with nothing saved | Chat | **Generic fallback** | "No connection and no saved messages with <name> yet." | – |
+| Send a message | Chat | **Pending actions queue** | The message gets a `clientId`, is saved in SQLite as pending, the bubble shows a clock and the action goes to the queue with the key `chat_message:<userId>:<clientId>`. A message says "No connection: your message will be sent when you're back online". | Image 25 |
+| The connection returns | Chat | **Pending actions queue** | The queue sends the message and the bubble changes to sent (✓). | Image 26 |
+| The back refuses a message | Chat | **Pending actions queue** | The bubble changes to failed (⚠) and shows the reason with a Retry button. | – |
+| The same message arrives twice | – | **Pending actions queue** | The back answers 409 for a repeated `clientId`, which counts as sent, so the message is never stored twice. | – |
+| New messages while the chat is open | Chat | **Paused check** | The app asks for the messages after the last one it has every 5 seconds, only while the chat is open and online. Without a connection it stops and starts again when the connection returns. | – |
+
+**Evidence**
+
+<table><tr><td align="center" valign="top"><a href="images/s4-joel-EC1.png"><img src="images/s4-joel-EC1.png" width="300"></a><br><sub><b>Image 25</b>: Chat without connection: banner, the two saved messages and the new one with the clock (pending)</sub></td><td align="center" valign="top"><a href="images/s4-joel-EC2.png"><img src="images/s4-joel-EC2.png" width="300"></a><br><sub><b>Image 26</b>: The connection came back: "Te escribo sin internet" was sent by itself and shows ✓</sub></td></tr></table>
 
 **Rationale.** A chat must be readable without a connection, and a message that the student wrote must not be lost. Each message has its own key in the queue, so many messages wait in order and each one is sent once. The polling is a feature of the chat, not a multi-threading strategy, and it stops when there is no connection because every request would fail.
 
 #### 5.1.5 Miguel Cabrera: Study mode
 
-| Scenario | Screen | Strategy | What happens without a connection |
-|---|---|---|---|
-| Open study mode | Study mode | **Network falling back to cache** | The gaps and periods saved in SQLite are shown with the banner "Sin conexión · tus cambios se enviarán cuando vuelva". |
-| Turn on study mode | Study mode | **Pending actions queue** | The period is saved with `synced = 0`, applied at once and queued with the key `study_mode:<userId>:<clientId>`. The message says "Se sincronizará al volver la conexión" and the period shows "Pendiente de enviar". |
-| Remove a period that never reached the back | Study mode | **Pending actions queue** | The pending POST is cancelled and the period is deleted from the phone, so nothing is sent. |
-| Remove a period that is already on the back | Study mode | **Pending actions queue** | A DELETE is queued and sent when the connection returns. |
-| See the Match tab while studying | Match | **Network falling back to cache** | The banner "Modo estudio activo hasta HH:mm — no apareces en matches" comes from the saved periods. The search shows "Buscar un match necesita conexión" without a connection. |
-| The connection returns | Study mode | **Pending actions queue** | The queue sends the periods and the screen reloads from the back. |
+| Scenario | Screen | Strategy | What happens without a connection | Evidence |
+|---|---|---|---|---|
+| Open study mode | Study mode | **Network falling back to cache** | The gaps and periods saved in SQLite are shown with the banner "Sin conexión · tus cambios se enviarán cuando vuelva". | Image 27 |
+| Turn on study mode | Study mode | **Pending actions queue** | The period is saved with `synced = 0`, applied at once and queued with the key `study_mode:<userId>:<clientId>`. The message says "Se sincronizará al volver la conexión" and the period shows "Pendiente de enviar". | Image 27 |
+| Remove a period that never reached the back | Study mode | **Pending actions queue** | The pending POST is cancelled and the period is deleted from the phone, so nothing is sent. | – |
+| Remove a period that is already on the back | Study mode | **Pending actions queue** | A DELETE is queued and sent when the connection returns. | – |
+| See the Match tab while studying | Match | **Network falling back to cache** | The banner "Modo estudio activo hasta HH:mm — no apareces en matches" comes from the saved periods. The search shows "Buscar un match necesita conexión" without a connection. | Image 28 |
+| The connection returns | Study mode | **Pending actions queue** | The queue sends the periods and the screen reloads from the back. | Image 29 |
+
+**Evidence**
+
+<table><tr><td align="center" valign="top"><a href="images/s4-miguel-EC1.png"><img src="images/s4-miguel-EC1.png" width="300"></a><br><sub><b>Image 27</b>: Study mode turned on without connection (30 min): countdown, period "Pendiente de enviar" and "Se sincronizará al volver la conexión"</sub></td><td align="center" valign="top"><a href="images/s4-miguel-EC2.png"><img src="images/s4-miguel-EC2.png" width="300"></a><br><sub><b>Image 28</b>: Match tab without connection: "Modo estudio activo hasta 20:58 — no apareces en matches" and the search turned off</sub></td><td align="center" valign="top"><a href="images/s4-miguel-EC3.png"><img src="images/s4-miguel-EC3.png" width="300"></a><br><sub><b>Image 29</b>: The connection came back: the period was sent and "Pendiente de enviar" is gone</sub></td></tr></table>
 
 **Rationale.** Study mode has to work at the moment the student turns it on, even with a bad signal. For that reason it is applied on the phone first and sent later. Removing a period that never left the phone cancels both actions, so the back does not receive a period that was already removed.
 
