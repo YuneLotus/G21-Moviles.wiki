@@ -34,7 +34,7 @@ To see the new screens with data (matches to rate, friends to chat with and gaps
 | Sofía Arias | Kotlin | | | BQ 16 (Type 3) | |
 | Daniela Martínez | Kotlin | | | BQ 17 (Type 1) | |
 
-All the new features of the Flutter app have local storage, caching, multi-threading and eventual connectivity. They use the same endpoints as the Kotlin app.
+All the new features of the Flutter app have local storage, caching, multi-threading and eventual connectivity. Their endpoints are shared with the Kotlin app, so both apps work with the same data.
 
 **Repositories**
 
@@ -762,7 +762,7 @@ The order to find the data is memory, then SQLite, then the network. Sofía also
 | Joel Niño | #107 login fix, #108 chat, #110 numbering of the BQs, #111 BQ 14 | #90 bug fixes, #91 chat, #94 measurement logs, #95 micro-optimization, #98 chat design like the Kotlin app | Sofía Morato |
 | Miguel Cabrera | #113 study mode, #114 BQ 15 | #93 study mode, #97 micro-optimization | Joel Niño |
 
-In total there are 9 pull requests in the Flutter repository (#90 to #98) and 8 in the backend (#107 to #114) for our part of the sprint. Each pull request describes what it adds and its main files, and comes with its unit tests. For example, the backend has `AnalyticsServiceRatingsByStarsTest` (6 tests), `AnalyticsServiceEmptyTablesByPhotoTest` (8), `AnalyticsServiceStudyModeByGapDurationTest` (11), `ChatServiceTest` (10) and `ChatControllerTest` (4), and the Flutter app has `my_matches_view_model_test` (12), `chat_view_model_test` (10), `study_mode_view_model_test` (26), `main_lazy_tabs_test` (6), `background_lifecycle_test` (7) and `logo_assets_size_test` (3), together with the tests of the DAOs and the isolates of each feature.
+In total there are 9 pull requests in the Flutter repository (#90 to #98) and 8 in the backend (#107 to #114) for our part of the sprint. Each pull request describes what it adds and its main files, and the pull requests of the features, the BQs and the micro-optimizations come with their unit tests. For example, the backend has `AnalyticsServiceRatingsByStarsTest` (6 tests), `AnalyticsServiceEmptyTablesByPhotoTest` (8), `AnalyticsServiceStudyModeByGapDurationTest` (11), `ChatServiceTest` (10) and `ChatControllerTest` (4), and the Flutter app has `my_matches_view_model_test` (12), `chat_view_model_test` (10), `study_mode_view_model_test` (26), `main_lazy_tabs_test` (6), `background_lifecycle_test` (7) and `logo_assets_size_test` (3), together with the tests of the DAOs and the isolates of each feature.
 
 **Sofía Arias**
 
