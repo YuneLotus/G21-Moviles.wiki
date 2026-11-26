@@ -92,11 +92,17 @@ The Sprint 4 backend also has a fix of the login (GapFinderBackend PR #107), and
 
 <table><tr><td align="center" valign="top"><a href="images/s4-match-header-entries.png"><img src="images/s4-match-header-entries.png" width="300"></a><br><sub><b>Image 1</b>: Header of the Match tab: the settings icon opens Study mode and the Mis matches button opens My matches</sub></td></tr></table>
 
-<!-- PENDING CAPTURE (replace this comment with the image table):
-Image 1b · images/s4-sofia-mymatches.png · My matches: summary, chips and cards
-Image 1c · images/s4-joel-chat.png · Chat with a friend with sent messages
-Image 1d · images/s4-miguel-study-mode.png · Study mode screen with the switch, the chips and the gaps of the week
--->
+**My matches: Sofía Morato**
+
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-mymatches.png"><img src="images/s4-sofia-mymatches.png" width="300"></a><br><sub><b>Image 1b</b>: My matches, Calificados: the stars the student gave and "Aún no te califica" while the other student has not rated</sub></td><td align="center" valign="top"><a href="images/s4-sofia-rating-sheet.png"><img src="images/s4-sofia-rating-sheet.png" width="300"></a><br><sub><b>Image 1c</b>: Rating sheet with 4 stars and a comment (22/300)</sub></td></tr></table>
+
+**Chat with a friend: Joel Niño**
+
+<table><tr><td align="center" valign="top"><a href="images/s4-joel-friends-guide.png"><img src="images/s4-joel-friends-guide.png" width="300"></a><br><sub><b>Image 1d</b>: Friends with the guide text "Toca la card de un amigo para abrir su chat" and the chat icon on each card</sub></td><td align="center" valign="top"><a href="images/s4-joel-chat.png"><img src="images/s4-joel-chat.png" width="300"></a><br><sub><b>Image 1e</b>: Chat with a friend, before the first message: header with the friend, empty state and the text field</sub></td></tr></table>
+
+**Study mode: Miguel Cabrera**
+
+<table><tr><td align="center" valign="top"><a href="images/s4-miguel-study-mode.png"><img src="images/s4-miguel-study-mode.png" width="300"></a><br><sub><b>Image 1f</b>: Study mode: switch "Estoy estudiando ahora" with the durations, the gaps of the week with "Ocultar" and the study periods</sub></td></tr></table>
 
 ---
 
@@ -146,11 +152,19 @@ The questions of Sprint 1 that were still free (1, about calendar providers, and
 
 **Evidence**
 
-<!-- PENDING CAPTURE (replace this comment with the image tables):
-Image 1e · images/s4-sofia-BQ13.png · Dashboard, BQ 13 (Type 3): share of the ratings per number of stars
-Image 1f · images/s4-joel-BQ14.png · Dashboard, BQ 14 (Type 3): finished tables that nobody joined, with and without photo
-Image 1g · images/s4-miguel-BQ15.png · Dashboard, BQ 15 (Type 3): gaps with study mode per duration range
--->
+**BQ 13: Sofía Morato**
+
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-BQ13.png"><img src="images/s4-sofia-BQ13.png" width="600"></a><br><sub><b>Image 1g</b>: Dashboard, BQ 13 (Type 3): share of the ratings per number of stars (10 ratings, 4 stars is the most common and 20 % have 1 or 2 stars)</sub></td></tr></table>
+
+**BQ 14: Joel Niño**
+
+<table><tr><td align="center" valign="top"><a href="images/s4-joel-BQ14.png"><img src="images/s4-joel-BQ14.png" width="600"></a><br><sub><b>Image 1h</b>: Dashboard, BQ 14 (Type 3): finished tables that nobody joined, 88.9 % with photo and 20.3 % without photo</sub></td></tr></table>
+
+**BQ 15: Miguel Cabrera**
+
+<table><tr><td align="center" valign="top"><a href="images/s4-miguel-BQ15.png"><img src="images/s4-miguel-BQ15.png" width="600"></a><br><sub><b>Image 1i</b>: Dashboard, BQ 15 (Type 3): gaps with study mode per duration range</sub></td></tr></table>
+
+The captures are from the demo server. The ratings of BQ 13 were made from the app with the seed student Mateo. The database of the server was created before the study periods existed, and the seed only runs on a new database, so BQ 15 shows 0 % in every range there. On a new database the seed adds study periods in every range.
 
 **BQ 16: Sofía Arias**
 
