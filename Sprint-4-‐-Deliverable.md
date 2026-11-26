@@ -88,7 +88,7 @@ The Sprint 4 backend also has a fix of the login (GapFinderBackend PR #107), and
 | Sofía Arias | | | |
 | Daniela Martínez | | | |
 
-**Evidence**
+**Evidence** (Image 1 is from the real test phone; Images 2 to 6 from an Android emulator with the app of `main`)
 
 <table><tr><td align="center" valign="top"><a href="images/s4-match-header-entries.png"><img src="images/s4-match-header-entries.png" width="300"></a><br><sub><b>Image 1</b>: Header of the Match tab: the settings icon opens Study mode and the Mis matches button opens My matches</sub></td></tr></table>
 
@@ -164,7 +164,7 @@ Sprint 1 questions 1 (about calendar providers) and 9 (about visibility options)
 
 <table><tr><td align="center" valign="top"><a href="images/s4-miguel-BQ15.png"><img src="images/s4-miguel-BQ15.png" width="600"></a><br><sub><b>Image 9</b>: Dashboard, BQ 15 (Type 3): gaps with study mode per duration range</sub></td></tr></table>
 
-The captures are from the demo server. The ratings of BQ 13 were made from the app with the seed student Mateo. The database of the server was created before the study periods existed, and the seed only runs on a new database, so BQ 15 shows 0 % in every range there. On a new database the seed adds study periods in every range.
+The captures are from the demo server. Most of the ratings of BQ 13 were made from the app with the seed student Mateo. The database of the server was created before the study periods existed, and the seed only runs on a new database, so BQ 15 shows 0 % in every range there. On a new database the seed adds study periods in every range.
 
 **BQ 16: Sofía Arias**
 
@@ -221,7 +221,7 @@ In short, the core promise is delivered: a student sees who is free now, can joi
 
 Each person of the Flutter team designed and implemented one micro-optimization on code that already existed from Sprints 2 and 3. All three are based on topics of the course, and none of them changes how the app looks or behaves.
 
-- **Device and mode:** always on a real Android phone (screen density ×1.875) in profile mode (`flutter run --profile`), never in debug or on an emulator.
+- **Device and mode:** every number of this section was measured on a real Android phone (screen density ×1.875) in profile mode (`flutter run --profile`), never in debug or on an emulator. Only the visual check of Image 12 and the screen captures of sections 1, 2 and 5 were taken on an Android emulator (Pixel 7) with the app of `main`.
 - **Account and data:** the seed student `mateo.garcia@uniandes.edu.co`, with 29 friends and 4 pending requests. The database had 325 Open Tables (270 open). With three items no optimization shows, so we measured the worst realistic case.
 - **Logs:** before the micro-optimizations we added measurement logs (`lib/core/perf/perf_log.dart`, GapFinderFrontEnd-Dart PR #94). They only print with `--dart-define=PERF_LOGS=true`, so the normal APK stays clean. Every line has the format `[PERF][<tag>] t=<ms since main()> <message>`. Nobody changed these logs in their branch, so the same logs measured the before and the after.
 - **Profiling tool:** Flutter DevTools (CPU Profiler, Network, Logging, Memory and App Size). The logs give the exact number and DevTools confirms it from outside.
@@ -391,7 +391,7 @@ In the third run after the change some rows answered 403 right when the app came
 
 **The change.** (GapFinderFrontEnd-Dart PR #96)
 
-1. The files were resized to 3 times the biggest size they are drawn at (3 is the highest screen density we support), keeping the transparency: `logo_gap_finder.png` to 330 × 330 px and `logo_sin_fondo.png` to 240 × 240 px. The names and paths did not change.
+1. The files were resized to 3 times the biggest size they are drawn at (×3 is the density of the sharpest common phones), keeping the transparency: `logo_gap_finder.png` to 330 × 330 px and `logo_sin_fondo.png` to 240 × 240 px. The names and paths did not change.
 2. In the three places, the logo is decoded at the size it is drawn on that screen with `ResizeImage` (the same as `cacheWidth`). The same provider goes to the `Image` and to the measurement log, so the log measures what is painted.
 
 ```dart
@@ -525,7 +525,7 @@ We used the same names as in Sprint 3 (the strategies of the Eventual Connectivi
 | Turn on study mode | Study mode | **Pending actions queue** | The period is saved with `synced = 0`, applied at once and queued with the key `study_mode:<userId>:<clientId>`. The message says "Se sincronizará al volver la conexión" and the period shows "Pendiente de enviar". | Image 27 |
 | Remove a period that never reached the back | Study mode | **Pending actions queue** | The pending POST is cancelled and the period is deleted from the phone, so nothing is sent. | – |
 | Remove a period that is already on the back | Study mode | **Pending actions queue** | A DELETE is queued and sent when the connection returns. | – |
-| See the Match tab while studying | Match | **Network falling back to cache** | The banner "Modo estudio activo hasta HH:mm — no apareces en matches" comes from the saved periods. The search shows "Buscar un match necesita conexión" without a connection. | Image 28 |
+| See the Match tab while studying | Match | **Network falling back to cache** | The banner "Modo estudio activo hasta HH:mm — no apareces en matches" comes from the saved periods. The Match tab also shows "Quita el modo estudio para buscar un match", and without a connection "Buscar un match necesita conexión". | Image 28 |
 | The connection returns | Study mode | **Pending actions queue** | The queue sends the periods and the screen reloads from the back. | Image 29 |
 
 **Evidence**
