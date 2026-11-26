@@ -229,7 +229,7 @@ Each person of the Flutter team designed and implemented one micro-optimization 
 
 | Topic | How we did it |
 |---|---|
-| Device and mode | Every number of this section was measured on a real Android phone (screen density ×1.875) in profile mode (`flutter run --profile`), never in debug or on an emulator. Only the visual check of Image 20 and the screen captures of sections 1, 2 and 5 were taken on an Android emulator (Pixel 7) with the app of `main`. |
+| Device and mode | Every number of this section was measured on a real Android phone (screen density ×1.875) in profile mode (`flutter run --profile`), never in debug or on an emulator. Only the screen captures of sections 1, 2 and 5 (except Image 1) were taken on an Android emulator (Pixel 7) with the app of `main`. |
 | Account and data | We used the seed student `mateo.garcia@uniandes.edu.co`, with 29 friends and 4 pending requests. The database had 325 Open Tables (270 open). With three items no optimization shows, so we measured the worst realistic case. |
 | Logs | Before the micro-optimizations we added measurement logs (`lib/core/perf/perf_log.dart`, GapFinderFrontEnd-Dart PR #94). They only print with `--dart-define=PERF_LOGS=true`, so the normal APK stays clean. Every line has the format `[PERF][<tag>] t=<ms since main()> <message>`. Nobody changed these logs in their branch, so the same logs measured the before and the after. |
 | Profiling tool | We used Flutter DevTools (CPU Profiler, Network, Logging, Memory and App Size). The logs give the exact number and DevTools confirms it from outside. |
@@ -413,7 +413,7 @@ return Image(image: logo, fit: BoxFit.contain);
 
 A test (`logo_assets_size_test.dart`) fails if someone adds a logo bigger than these sizes again.
 
-**How we measured.** Without a session, we went from Welcome to Log In (Mateo), then to the home screen and then to the Match tab. Each logo prints `[PERF][images] <logo> decoded WxH = X.XXMB` once, and the image cache is printed after Welcome, after Main and after Match. In each step we looked at DevTools Memory and checked on the screen that the logos look the same. The APK was built with `flutter build apk --release --analyze-size --target-platform android-arm64` and the result was opened in DevTools App Size.
+**How we measured.** Without a session, we went from Welcome to Log In (Mateo), then to the home screen and then to the Match tab. Each logo prints `[PERF][images] <logo> decoded WxH = X.XXMB` once, and the image cache is printed after Welcome, after Main and after Match. In each step we took a capture of DevTools Memory and of the phone, to check that the logos look the same. The APK was built with `flutter build apk --release --analyze-size --target-platform android-arm64` and the result was opened in DevTools App Size.
 
 **Results.** The phone of the tests has a density of ×1.875, so the after sizes are 206, 150 and 75 px. On a ×3 phone they would be 330, 240 and 120 px.
 
@@ -439,19 +439,118 @@ In DevTools Memory the total memory of the process (RSS) stays around 300 to 350
 
 The full lines of the 3 runs are in [before](images/s4-sofia-m3-before-logs.txt) and [after](images/s4-sofia-m3-after-logs.txt).
 
-<table><tr><td align="center" valign="top"><a href="images/s4-sofia-m3-before-appsize.png"><img src="images/s4-sofia-m3-before-appsize.png" width="450"></a><br><sub><b>Image 18</b>. Before, App Size with assets/images at 1.1 MB (769.9 KB and 372.4 KB)</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-m3-before-appsize.png"><img src="images/s4-sofia-m3-before-appsize.png" width="450"></a><br><sub><b>Image 18</b>. Before, App Size with assets/images at 1.1 MB (769.9 KB and 372.4 KB)</sub></td><td align="center" valign="top"><a href="images/s4-ev-sofia_m3_despues_appsize_assets.png"><img src="images/s4-ev-sofia_m3_despues_appsize_assets.png" width="450"></a><br><sub><b>Image 19</b>. After, App Size with assets/images at 88.1 KB (64.5 KB and 23.6 KB)</sub></td></tr></table>
 
-The size of the APK after the change comes from the analysis file of the build (`--analyze-size`), in [APK size before and after](images/s4-sofia-m3-apk-size.txt).
+<table><tr><td align="center" valign="top"><a href="images/s4-ev-sofia_m3_antes_c1_memory_match.png"><img src="images/s4-ev-sofia_m3_antes_c1_memory_match.png" width="450"></a><br><sub><b>Image 20</b>. Before, Memory with Match open (RSS around 350 MB, read from the chart)</sub></td><td align="center" valign="top"><a href="images/s4-ev-sofia_m3_despues_c1_memory_match.png"><img src="images/s4-ev-sofia_m3_despues_c1_memory_match.png" width="450"></a><br><sub><b>Image 21</b>. After, Memory with Match open (RSS around 300 MB, read from the chart)</sub></td></tr></table>
 
-<table><tr><td align="center" valign="top"><a href="images/s4-match-header-entries.png"><img src="images/s4-match-header-entries.png" width="300"></a><br><sub><b>Image 19</b>. Before, the Match tab on the test phone with the 1254 × 1254 logos</sub></td><td align="center" valign="top"><a href="images/s4-sofia-m3-after-match.png"><img src="images/s4-sofia-m3-after-match.png" width="300"></a><br><sub><b>Image 20</b>. After, the Match tab with the 240 × 240 logos decoded at the size they are drawn (Pixel 7 emulator). The button and the bottom bar look the same</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-match-header-entries.png"><img src="images/s4-match-header-entries.png" width="300"></a><br><sub><b>Image 22</b>. Before, the Match tab on the test phone with the 1254 × 1254 logos</sub></td><td align="center" valign="top"><a href="images/s4-ev-sofia_m3_despues_c1_cel_match.png"><img src="images/s4-ev-sofia_m3_despues_c1_cel_match.png" width="300"></a><br><sub><b>Image 23</b>. After, the Match tab on the same phone with the logos decoded at the size they are drawn. The button and the bottom bar look the same</sub></td></tr></table>
+
+The APK numbers of both sides are also in [APK size before and after](images/s4-sofia-m3-apk-size.txt).
 
 **Conclusion.** The logos no longer take about 6 MB each in memory. The bottom bar, which is always on screen, went from keeping an image of 6.29 MB to one of 0.02 MB, the APK is about 1 MB lighter and the app looks the same.
 
-### 4.6 Kotlin
+### 4.6 All the evidence of the measurements
 
-#### 4.6.1 Sofía Arias
+These are all the files of the before and the after of the three micro-optimizations, run by run (c1, c2 and c3). The tables above use the average of these runs. Each run has its console with every `[PERF]` line and its DevTools captures. Click a title to open it.
 
-#### 4.6.2 Daniela Martínez
+<details>
+<summary><b>Micro-optimization 1 (Miguel Cabrera), build each tab only when it is opened</b></summary>
+
+
+**Before**
+
+| Run | CPU Profiler of the start | Network | Console |
+|---|---|---|---|
+| c1 | <a href="images/s4-ev-miguel_m1_antes_c1_cpu_arranque.png"><img src="images/s4-ev-miguel_m1_antes_c1_cpu_arranque.png" width="230"></a> | <a href="images/s4-ev-miguel_m1_antes_c1_network.png"><img src="images/s4-ev-miguel_m1_antes_c1_network.png" width="230"></a> | [c1 console](images/s4-ev-miguel_m1_antes_c1_consola.txt) |
+| c2 | <a href="images/s4-ev-miguel_m1_antes_c2_cpu_arranque.png"><img src="images/s4-ev-miguel_m1_antes_c2_cpu_arranque.png" width="230"></a> | <a href="images/s4-ev-miguel_m1_antes_c2_network.png"><img src="images/s4-ev-miguel_m1_antes_c2_network.png" width="230"></a> | [c2 console](images/s4-ev-miguel_m1_antes_c2_consola.txt) |
+| c3 | <a href="images/s4-ev-miguel_m1_antes_c3_cpu_arranque.png"><img src="images/s4-ev-miguel_m1_antes_c3_cpu_arranque.png" width="230"></a> | <a href="images/s4-ev-miguel_m1_antes_c3_network.png"><img src="images/s4-ev-miguel_m1_antes_c3_network.png" width="230"></a> | [c3 console](images/s4-ev-miguel_m1_antes_c3_consola.txt) |
+
+Summary of the 3 runs in [the log summary](images/s4-ev-miguel_m1_antes_resumen_logs.txt).
+
+
+**After**
+
+| Run | CPU Profiler of the start | Network | Console |
+|---|---|---|---|
+| c1 | <a href="images/s4-ev-miguel_m1_despues_c1_cpu_arranque.png"><img src="images/s4-ev-miguel_m1_despues_c1_cpu_arranque.png" width="230"></a> | <a href="images/s4-ev-miguel_m1_despues_c1_network.png"><img src="images/s4-ev-miguel_m1_despues_c1_network.png" width="230"></a> | [c1 console](images/s4-ev-miguel_m1_despues_c1_consola.txt) |
+| c2 | <a href="images/s4-ev-miguel_m1_despues_c2_cpu_arranque.png"><img src="images/s4-ev-miguel_m1_despues_c2_cpu_arranque.png" width="230"></a> | <a href="images/s4-ev-miguel_m1_despues_c2_network.png"><img src="images/s4-ev-miguel_m1_despues_c2_network.png" width="230"></a> | [c2 console](images/s4-ev-miguel_m1_despues_c2_consola.txt) |
+| c3 | <a href="images/s4-ev-miguel_m1_despues_c3_cpu_arranque.png"><img src="images/s4-ev-miguel_m1_despues_c3_cpu_arranque.png" width="230"></a> | <a href="images/s4-ev-miguel_m1_despues_c3_network.png"><img src="images/s4-ev-miguel_m1_despues_c3_network.png" width="230"></a> | [c3 console](images/s4-ev-miguel_m1_despues_c3_consola.txt) |
+
+Summary of the 3 runs in [the log summary](images/s4-ev-miguel_m1_despues_resumen_logs.txt).
+
+</details>
+
+<details>
+<summary><b>Micro-optimization 2 (Joel Niño), pause the background work when the app is hidden</b></summary>
+
+
+**Before**
+
+| Run | Logging | Network | Console |
+|---|---|---|---|
+| c1 | <a href="images/s4-ev-joel_m2_antes_c1_logging.png"><img src="images/s4-ev-joel_m2_antes_c1_logging.png" width="230"></a> | <a href="images/s4-ev-joel_m2_antes_c1_network.png"><img src="images/s4-ev-joel_m2_antes_c1_network.png" width="230"></a> | [c1 console](images/s4-ev-joel_m2_antes_c1_consola.txt) |
+| c2 | <a href="images/s4-ev-joel_m2_antes_c2_logging.png"><img src="images/s4-ev-joel_m2_antes_c2_logging.png" width="230"></a> | <a href="images/s4-ev-joel_m2_antes_c2_network.png"><img src="images/s4-ev-joel_m2_antes_c2_network.png" width="230"></a> | [c2 console](images/s4-ev-joel_m2_antes_c2_consola.txt) |
+| c3 | <a href="images/s4-ev-joel_m2_antes_c3_logging.png"><img src="images/s4-ev-joel_m2_antes_c3_logging.png" width="230"></a> | <a href="images/s4-ev-joel_m2_antes_c3_network.png"><img src="images/s4-ev-joel_m2_antes_c3_network.png" width="230"></a> | [c3 console](images/s4-ev-joel_m2_antes_c3_consola.txt) |
+
+Summary of the 3 runs in [the log summary](images/s4-ev-joel_m2_antes_resumen_logs.txt).
+
+
+**After**
+
+| Run | Logging | Network | Console |
+|---|---|---|---|
+| c1 | <a href="images/s4-ev-joel_m2_despues_c1_logging.png"><img src="images/s4-ev-joel_m2_despues_c1_logging.png" width="230"></a> | <a href="images/s4-ev-joel_m2_despues_c1_network.png"><img src="images/s4-ev-joel_m2_despues_c1_network.png" width="230"></a> | [c1 console](images/s4-ev-joel_m2_despues_c1_consola.txt) |
+| c2 | <a href="images/s4-ev-joel_m2_despues_c2_logging.png"><img src="images/s4-ev-joel_m2_despues_c2_logging.png" width="230"></a> | <a href="images/s4-ev-joel_m2_despues_c2_network.png"><img src="images/s4-ev-joel_m2_despues_c2_network.png" width="230"></a> | [c2 console](images/s4-ev-joel_m2_despues_c2_consola.txt) |
+| c3 | <a href="images/s4-ev-joel_m2_despues_c3_logging.png"><img src="images/s4-ev-joel_m2_despues_c3_logging.png" width="230"></a> | <a href="images/s4-ev-joel_m2_despues_c3_network.png"><img src="images/s4-ev-joel_m2_despues_c3_network.png" width="230"></a> | [c3 console](images/s4-ev-joel_m2_despues_c3_consola.txt) |
+
+Summary of the 3 runs in [the log summary](images/s4-ev-joel_m2_despues_resumen_logs.txt).
+
+</details>
+
+<details>
+<summary><b>Micro-optimization 3 (Sofía Morato), logos at the size they are drawn</b></summary>
+
+
+**Before**
+
+| Run | Phone, Welcome | Phone, Main | Phone, Match | Console |
+|---|---|---|---|---|
+| c1 | <a href="images/s4-ev-sofia_m3_antes_c1_cel_welcome.png"><img src="images/s4-ev-sofia_m3_antes_c1_cel_welcome.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_antes_c1_cel_main.png"><img src="images/s4-ev-sofia_m3_antes_c1_cel_main.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_antes_c1_cel_match.png"><img src="images/s4-ev-sofia_m3_antes_c1_cel_match.png" width="230"></a> | [c1 console](images/s4-ev-sofia_m3_antes_c1_consola.txt) |
+| c2 | <a href="images/s4-ev-sofia_m3_antes_c2_cel_welcome.png"><img src="images/s4-ev-sofia_m3_antes_c2_cel_welcome.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_antes_c2_cel_main.png"><img src="images/s4-ev-sofia_m3_antes_c2_cel_main.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_antes_c2_cel_match.png"><img src="images/s4-ev-sofia_m3_antes_c2_cel_match.png" width="230"></a> | [c2 console](images/s4-ev-sofia_m3_antes_c2_consola.txt) |
+| c3 | <a href="images/s4-ev-sofia_m3_antes_c3_cel_welcome.png"><img src="images/s4-ev-sofia_m3_antes_c3_cel_welcome.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_antes_c3_cel_main.png"><img src="images/s4-ev-sofia_m3_antes_c3_cel_main.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_antes_c3_cel_match.png"><img src="images/s4-ev-sofia_m3_antes_c3_cel_match.png" width="230"></a> | [c3 console](images/s4-ev-sofia_m3_antes_c3_consola.txt) |
+
+| Run | Memory, Welcome | Memory, Main | Memory, Match | Console |
+|---|---|---|---|---|
+| c1 | <a href="images/s4-ev-sofia_m3_antes_c1_memory_welcome.png"><img src="images/s4-ev-sofia_m3_antes_c1_memory_welcome.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_antes_c1_memory_main.png"><img src="images/s4-ev-sofia_m3_antes_c1_memory_main.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_antes_c1_memory_match.png"><img src="images/s4-ev-sofia_m3_antes_c1_memory_match.png" width="230"></a> | [c1 console](images/s4-ev-sofia_m3_antes_c1_consola.txt) |
+| c2 | <a href="images/s4-ev-sofia_m3_antes_c2_memory_welcome.png"><img src="images/s4-ev-sofia_m3_antes_c2_memory_welcome.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_antes_c2_memory_main.png"><img src="images/s4-ev-sofia_m3_antes_c2_memory_main.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_antes_c2_memory_match.png"><img src="images/s4-ev-sofia_m3_antes_c2_memory_match.png" width="230"></a> | [c2 console](images/s4-ev-sofia_m3_antes_c2_consola.txt) |
+| c3 | <a href="images/s4-ev-sofia_m3_antes_c3_memory_welcome.png"><img src="images/s4-ev-sofia_m3_antes_c3_memory_welcome.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_antes_c3_memory_main.png"><img src="images/s4-ev-sofia_m3_antes_c3_memory_main.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_antes_c3_memory_match.png"><img src="images/s4-ev-sofia_m3_antes_c3_memory_match.png" width="230"></a> | [c3 console](images/s4-ev-sofia_m3_antes_c3_consola.txt) |
+
+App Size of the APK in [the App Size capture](images/s4-ev-sofia_m3_antes_appsize_assets.png), the weight of the files in [the weight of the logos](images/s4-ev-sofia_m3_antes_peso_logos.txt) and the summary of the 3 runs in [the log summary](images/s4-ev-sofia_m3_antes_resumen_logs.txt). The APK analysis file and the build console of the before were damaged in the evidence folder (the files only have empty bytes), so the before of the APK comes from the App Size capture.
+
+
+**After**
+
+| Run | Phone, Welcome | Phone, Main | Phone, Match | Console |
+|---|---|---|---|---|
+| c1 | <a href="images/s4-ev-sofia_m3_despues_c1_cel_welcome.png"><img src="images/s4-ev-sofia_m3_despues_c1_cel_welcome.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_despues_c1_cel_main.png"><img src="images/s4-ev-sofia_m3_despues_c1_cel_main.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_despues_c1_cel_match.png"><img src="images/s4-ev-sofia_m3_despues_c1_cel_match.png" width="230"></a> | [c1 console](images/s4-ev-sofia_m3_despues_c1_consola.txt) |
+| c2 | <a href="images/s4-ev-sofia_m3_despues_c2_cel_welcome.png"><img src="images/s4-ev-sofia_m3_despues_c2_cel_welcome.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_despues_c2_cel_main.png"><img src="images/s4-ev-sofia_m3_despues_c2_cel_main.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_despues_c2_cel_match.png"><img src="images/s4-ev-sofia_m3_despues_c2_cel_match.png" width="230"></a> | [c2 console](images/s4-ev-sofia_m3_despues_c2_consola.txt) |
+| c3 | <a href="images/s4-ev-sofia_m3_despues_c3_cel_welcome.png"><img src="images/s4-ev-sofia_m3_despues_c3_cel_welcome.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_despues_c3_cel_main.png"><img src="images/s4-ev-sofia_m3_despues_c3_cel_main.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_despues_c3_cel_match.png"><img src="images/s4-ev-sofia_m3_despues_c3_cel_match.png" width="230"></a> | [c3 console](images/s4-ev-sofia_m3_despues_c3_consola.txt) |
+
+| Run | Memory, Welcome | Memory, Main | Memory, Match | Console |
+|---|---|---|---|---|
+| c1 | <a href="images/s4-ev-sofia_m3_despues_c1_memory_welcome.png"><img src="images/s4-ev-sofia_m3_despues_c1_memory_welcome.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_despues_c1_memory_main.png"><img src="images/s4-ev-sofia_m3_despues_c1_memory_main.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_despues_c1_memory_match.png"><img src="images/s4-ev-sofia_m3_despues_c1_memory_match.png" width="230"></a> | [c1 console](images/s4-ev-sofia_m3_despues_c1_consola.txt) |
+| c2 | <a href="images/s4-ev-sofia_m3_despues_c2_memory_welcome.png"><img src="images/s4-ev-sofia_m3_despues_c2_memory_welcome.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_despues_c2_memory_main.png"><img src="images/s4-ev-sofia_m3_despues_c2_memory_main.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_despues_c2_memory_match.png"><img src="images/s4-ev-sofia_m3_despues_c2_memory_match.png" width="230"></a> | [c2 console](images/s4-ev-sofia_m3_despues_c2_consola.txt) |
+| c3 | <a href="images/s4-ev-sofia_m3_despues_c3_memory_welcome.png"><img src="images/s4-ev-sofia_m3_despues_c3_memory_welcome.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_despues_c3_memory_main.png"><img src="images/s4-ev-sofia_m3_despues_c3_memory_main.png" width="230"></a> | <a href="images/s4-ev-sofia_m3_despues_c3_memory_match.png"><img src="images/s4-ev-sofia_m3_despues_c3_memory_match.png" width="230"></a> | [c3 console](images/s4-ev-sofia_m3_despues_c3_consola.txt) |
+
+App Size of the APK in [the App Size capture](images/s4-ev-sofia_m3_despues_appsize_assets.png), the weight of the files in [the weight of the logos](images/s4-ev-sofia_m3_despues_peso_logos.txt), [the APK analysis file](images/s4-ev-sofia_m3_despues_apk_analisis.json) (it opens in DevTools App Size), [the build console](images/s4-ev-sofia_m3_despues_apk_consola.txt) and the summary of the 3 runs in [the log summary](images/s4-ev-sofia_m3_despues_resumen_logs.txt).
+
+</details>
+
+### 4.7 Kotlin
+
+#### 4.7.1 Sofía Arias
+
+#### 4.7.2 Daniela Martínez
 
 ---
 
@@ -488,19 +587,19 @@ We used the same names as in Sprint 3, which are the strategies of the Eventual 
 
 | Scenario | Screen | Strategy | What happens without a connection | Evidence |
 |---|---|---|---|---|
-| Open My matches with a saved history | My matches | **Network falling back to cache** | The history comes from memory, then SQLite, with the banner "Sin conexión · mostrando tus matches guardados" and the time of the last update. | Image 21 |
+| Open My matches with a saved history | My matches | **Network falling back to cache** | The history comes from memory, then SQLite, with the banner "Sin conexión · mostrando tus matches guardados" and the time of the last update. | Image 24 |
 | Open My matches with nothing saved | My matches | **Generic fallback** | The screen says "Sin conexión y aún no tenemos tus matches guardados" with Reintentar. | |
-| Rate a finished match | Rating sheet | **Pending actions queue** | The rating goes to the queue with the key `match_rating:<userId>:<matchId>` and a message says "Sin conexión: tu calificación se enviará cuando vuelva el internet". The card shows the stars with "Pendiente de enviar" and the Calificar button is hidden, so it cannot be rated twice. | Image 22, Image 23 |
-| The connection returns | My matches | **Pending actions queue** | The queue sends the rating, the message "Tu calificación se envió" appears and the screen reloads with the rating of the other student if they already rated. | Image 24 |
+| Rate a finished match | Rating sheet | **Pending actions queue** | The rating goes to the queue with the key `match_rating:<userId>:<matchId>` and a message says "Sin conexión: tu calificación se enviará cuando vuelva el internet". The card shows the stars with "Pendiente de enviar" and the Calificar button is hidden, so it cannot be rated twice. | Image 25, Image 26 |
+| The connection returns | My matches | **Pending actions queue** | The queue sends the rating, the message "Tu calificación se envió" appears and the screen reloads with the rating of the other student if they already rated. | Image 27 |
 | The back answers 409 (already rated) | None | **Pending actions queue** | It counts as sent, because the rating already exists on the back. | |
 | The back refuses the rating | My matches | **Pending actions queue** | The screen says "No se pudo enviar tu calificación" with the reason, and the match goes back to Por calificar. | |
 | The student closes the sheet while writing | Rating sheet | Local draft | The stars and the comment are kept as a draft in Hive and come back when the sheet is opened again. The draft is deleted when the rating is sent. | |
 
 **Evidence**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-sofia-EC1.png"><img src="images/s4-sofia-EC1.png" width="300"></a><br><sub><b>Image 21</b>. My matches without connection, with the saved history and "Sin conexión · mostrando tus matches guardados · actualizado a las 19:57"</sub></td><td align="center" valign="top"><a href="images/s4-sofia-EC2.png"><img src="images/s4-sofia-EC2.png" width="300"></a><br><sub><b>Image 22</b>. Rating sheet without connection, with the warning that the rating will be sent when the internet comes back</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-EC1.png"><img src="images/s4-sofia-EC1.png" width="300"></a><br><sub><b>Image 24</b>. My matches without connection, with the saved history and "Sin conexión · mostrando tus matches guardados · actualizado a las 19:57"</sub></td><td align="center" valign="top"><a href="images/s4-sofia-EC2.png"><img src="images/s4-sofia-EC2.png" width="300"></a><br><sub><b>Image 25</b>. Rating sheet without connection, with the warning that the rating will be sent when the internet comes back</sub></td></tr></table>
 
-<table><tr><td align="center" valign="top"><a href="images/s4-sofia-EC3.png"><img src="images/s4-sofia-EC3.png" width="300"></a><br><sub><b>Image 23</b>. The rating made without connection, with 5 stars and "Pendiente de enviar" (the Calificar button is gone)</sub></td><td align="center" valign="top"><a href="images/s4-sofia-EC4.png"><img src="images/s4-sofia-EC4.png" width="300"></a><br><sub><b>Image 24</b>. The connection came back and the same rating was sent by itself, so "Pendiente de enviar" is gone</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-EC3.png"><img src="images/s4-sofia-EC3.png" width="300"></a><br><sub><b>Image 26</b>. The rating made without connection, with 5 stars and "Pendiente de enviar" (the Calificar button is gone)</sub></td><td align="center" valign="top"><a href="images/s4-sofia-EC4.png"><img src="images/s4-sofia-EC4.png" width="300"></a><br><sub><b>Image 27</b>. The connection came back and the same rating was sent by itself, so "Pendiente de enviar" is gone</sub></td></tr></table>
 
 **Rationale.** The history is read many times and changes only when a match ends or someone rates, so a saved copy is enough without a connection. A rating is something the student decides once, so it goes to the queue that already existed from Sprint 3, it is shown at once as pending and it cannot be repeated. A 409 is treated as sent because it only means that the first try arrived and the answer was lost.
 
@@ -508,17 +607,17 @@ We used the same names as in Sprint 3, which are the strategies of the Eventual 
 
 | Scenario | Screen | Strategy | What happens without a connection | Evidence |
 |---|---|---|---|---|
-| Open a chat | Chat | **Network falling back to cache** | The messages saved in SQLite are shown with the banner "No connection · showing saved messages. New ones go out when you're back online". | Image 25 |
+| Open a chat | Chat | **Network falling back to cache** | The messages saved in SQLite are shown with the banner "No connection · showing saved messages. New ones go out when you're back online". | Image 28 |
 | Open a chat with nothing saved | Chat | **Generic fallback** | The screen says "No connection and no saved messages with <name> yet." | |
-| Send a message | Chat | **Pending actions queue** | The message gets a `clientId`, is saved in SQLite as pending, the bubble shows a clock and the action goes to the queue with the key `chat_message:<userId>:<clientId>`. A message says "No connection: your message will be sent when you're back online". | Image 25 |
-| The connection returns | Chat | **Pending actions queue** | The queue sends the message and the bubble changes to sent (✓). | Image 26 |
+| Send a message | Chat | **Pending actions queue** | The message gets a `clientId`, is saved in SQLite as pending, the bubble shows a clock and the action goes to the queue with the key `chat_message:<userId>:<clientId>`. A message says "No connection: your message will be sent when you're back online". | Image 28 |
+| The connection returns | Chat | **Pending actions queue** | The queue sends the message and the bubble changes to sent (✓). | Image 29 |
 | The back refuses a message | Chat | **Pending actions queue** | The bubble changes to failed (⚠) and shows the reason with a Retry button. | |
 | The same message arrives twice | None | **Pending actions queue** | The back answers 409 for a repeated `clientId`, which counts as sent, so the message is never stored twice. | |
 | New messages while the chat is open | Chat | **Paused check** | The app asks for the messages after the last one it has every 5 seconds, only while the chat is open and online. Without a connection it stops, and it starts again when the connection returns. | |
 
 **Evidence**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-joel-EC1.png"><img src="images/s4-joel-EC1.png" width="300"></a><br><sub><b>Image 25</b>. Chat without connection, with the banner, the two saved messages and the new one with the clock (pending)</sub></td><td align="center" valign="top"><a href="images/s4-joel-EC2.png"><img src="images/s4-joel-EC2.png" width="300"></a><br><sub><b>Image 26</b>. The connection came back and "Te escribo sin internet" was sent by itself, so it shows ✓</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-joel-EC1.png"><img src="images/s4-joel-EC1.png" width="300"></a><br><sub><b>Image 28</b>. Chat without connection, with the banner, the two saved messages and the new one with the clock (pending)</sub></td><td align="center" valign="top"><a href="images/s4-joel-EC2.png"><img src="images/s4-joel-EC2.png" width="300"></a><br><sub><b>Image 29</b>. The connection came back and "Te escribo sin internet" was sent by itself, so it shows ✓</sub></td></tr></table>
 
 **Rationale.** A chat must be readable without a connection, and a message that the student wrote must not be lost. Each message has its own key in the queue, so many messages wait in order and each one is sent once. The polling is a feature of the chat and not a multi-threading strategy, and it stops when there is no connection because every request would fail.
 
@@ -526,16 +625,16 @@ We used the same names as in Sprint 3, which are the strategies of the Eventual 
 
 | Scenario | Screen | Strategy | What happens without a connection | Evidence |
 |---|---|---|---|---|
-| Open study mode | Study mode | **Network falling back to cache** | The gaps and periods saved in SQLite are shown with the banner "Sin conexión · tus cambios se enviarán cuando vuelva". | Image 27 |
-| Turn on study mode | Study mode | **Pending actions queue** | The period is saved with `synced = 0`, applied at once and queued with the key `study_mode:<userId>:<clientId>`. The message says "Se sincronizará al volver la conexión" and the period shows "Pendiente de enviar". | Image 27 |
+| Open study mode | Study mode | **Network falling back to cache** | The gaps and periods saved in SQLite are shown with the banner "Sin conexión · tus cambios se enviarán cuando vuelva". | Image 30 |
+| Turn on study mode | Study mode | **Pending actions queue** | The period is saved with `synced = 0`, applied at once and queued with the key `study_mode:<userId>:<clientId>`. The message says "Se sincronizará al volver la conexión" and the period shows "Pendiente de enviar". | Image 30 |
 | Remove a period that never reached the back | Study mode | **Pending actions queue** | The pending POST is cancelled and the period is deleted from the phone, so nothing is sent. | |
 | Remove a period that is already on the back | Study mode | **Pending actions queue** | A DELETE is queued and sent when the connection returns. | |
-| See the Match tab while studying | Match | **Network falling back to cache** | The banner "Modo estudio activo hasta HH:mm — no apareces en matches" comes from the saved periods. The Match tab also shows "Quita el modo estudio para buscar un match", and without a connection "Buscar un match necesita conexión". | Image 28 |
-| The connection returns | Study mode | **Pending actions queue** | The queue sends the periods and the screen reloads from the back. | Image 29 |
+| See the Match tab while studying | Match | **Network falling back to cache** | The banner "Modo estudio activo hasta HH:mm — no apareces en matches" comes from the saved periods. The Match tab also shows "Quita el modo estudio para buscar un match", and without a connection "Buscar un match necesita conexión". | Image 31 |
+| The connection returns | Study mode | **Pending actions queue** | The queue sends the periods and the screen reloads from the back. | Image 32 |
 
 **Evidence**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-miguel-EC1.png"><img src="images/s4-miguel-EC1.png" width="300"></a><br><sub><b>Image 27</b>. Study mode turned on without connection (30 min), with the countdown, the period in "Pendiente de enviar" and "Se sincronizará al volver la conexión"</sub></td><td align="center" valign="top"><a href="images/s4-miguel-EC2.png"><img src="images/s4-miguel-EC2.png" width="300"></a><br><sub><b>Image 28</b>. Match tab without connection, with the study mode banner and the search turned off</sub></td><td align="center" valign="top"><a href="images/s4-miguel-EC3.png"><img src="images/s4-miguel-EC3.png" width="300"></a><br><sub><b>Image 29</b>. The connection came back and the period was sent, so "Pendiente de enviar" is gone</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-miguel-EC1.png"><img src="images/s4-miguel-EC1.png" width="300"></a><br><sub><b>Image 30</b>. Study mode turned on without connection (30 min), with the countdown, the period in "Pendiente de enviar" and "Se sincronizará al volver la conexión"</sub></td><td align="center" valign="top"><a href="images/s4-miguel-EC2.png"><img src="images/s4-miguel-EC2.png" width="300"></a><br><sub><b>Image 31</b>. Match tab without connection, with the study mode banner and the search turned off</sub></td><td align="center" valign="top"><a href="images/s4-miguel-EC3.png"><img src="images/s4-miguel-EC3.png" width="300"></a><br><sub><b>Image 32</b>. The connection came back and the period was sent, so "Pendiente de enviar" is gone</sub></td></tr></table>
 
 **Rationale.** Study mode has to work at the moment the student turns it on, even with a bad signal. For that reason it is applied on the phone first and sent later. Removing a period that never left the phone cancels both actions, so the back does not receive a period that was already removed.
 
