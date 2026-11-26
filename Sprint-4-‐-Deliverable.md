@@ -660,7 +660,7 @@ The order to find the data is memory, then SQLite, then the network. Sofía also
 | Member | Backend pull requests | Flutter pull requests | Merged by |
 |---|---|---|---|
 | Sofía Morato | #109 My matches, #112 BQ 13 | #92 My matches, #96 micro-optimization | Miguel Cabrera |
-| Joel Niño | #107 login fix, #108 chat, #110 numbering of the BQs, #111 BQ 14 | #90 bug fixes, #91 chat, #94 measurement logs, #95 micro-optimization, #98 chat design like the Kotlin app | Sofía Morato (#107 by Miguel Cabrera) |
+| Joel Niño | #107 login fix, #108 chat, #110 numbering of the BQs, #111 BQ 14 | #90 bug fixes, #91 chat, #94 measurement logs, #95 micro-optimization, #98 chat design like the Kotlin app | Sofía Morato |
 | Miguel Cabrera | #113 study mode, #114 BQ 15 | #93 study mode, #97 micro-optimization | Joel Niño |
 
 In total there are 9 pull requests in the Flutter repository (#90 to #98) and 8 in the backend (#107 to #114) for our part of the sprint. Each pull request describes what it adds and its main files.
