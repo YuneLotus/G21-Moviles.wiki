@@ -80,7 +80,7 @@ The **Sprint** column says when each functionality was added. Functionalities 1 
 | 23 | **4** | Chat with friends | Students send and read messages with a friend whose request they accepted. It is a simple chat with one conversation screen and new messages every 5 seconds while it is open. It has no read receipts and no list of conversations. | Joel Niño | Joel Niño | |
 | 24 | **4** | Study mode (match settings) | A student who is going to study hides for a while (30 min, 1 hour or until the gap ends) or hides a whole gap of the week. While it is on, they do not appear as a match candidate nor as a nearby friend. | Miguel Cabrera | Miguel Cabrera | |
 
-After the Sprint 3 oral exam the Flutter team made small changes to the app. The Sprint 4 backend also has a fix of the login (GapFinderBackend PR #107). The Flutter app has a group of bug fixes (GapFinderFrontEnd-Dart PR #90) with the validation of each field in the sign up form, creating, joining and leaving Open Tables without a connection through the queue, a warning on logout with the actions not sent yet, and readable offline banners.
+The changes that the Flutter team made after the Sprint 3 oral exam are in section 1.3. The Sprint 4 backend also has a fix of the login (GapFinderBackend PR #107).
 
 ### 1.2 New views (one per teammate)
 
@@ -109,6 +109,21 @@ Image 1 was taken on the real test phone. The captures marked with (emulator) we
 **Study mode (Miguel Cabrera)**
 
 <table><tr><td align="center" valign="top"><a href="images/s4-miguel-study-mode.png"><img src="images/s4-miguel-study-mode.png" width="300"></a><br><sub><b>Image 6</b>. Study mode with the switch "Estoy estudiando ahora", the durations, the gaps of the week with "Ocultar" and the study periods (emulator)</sub></td></tr></table>
+
+### 1.3 Changes after the Sprint 3 oral exam
+
+After the Sprint 3 oral exam the Flutter team made small changes to functionalities of Sprints 2 and 3. They are all in one pull request (GapFinderFrontEnd-Dart PR #90), merged before the work on the Sprint 4 features started.
+
+| Change | Functionalities | What changed |
+|---|---|---|
+| Sign up form | 1 | Each field is validated with its own error under it, with character limits and blocked symbols. The phone must have 10 digits and start with 3, and the email must be @gmail.com or @outlook.com. |
+| Open Tables without a connection | 13, 18 | Creating, joining and leaving a table without internet goes through the queue in SQLite. It is sent by itself when the connection returns, the student is told, and the same table is never created twice. The Join button of the list now works without a connection (queued) instead of saying that it needs one. |
+| Warning on logout | 1, 18 | Before logging out, the app lists the actions that were not sent yet and the data that will be removed from the phone. |
+| Offline banners | 18 | The banners show the whole message and can be read on the dark welcome screen. The repeated global offline banner was removed, so each screen shows only its own. |
+| Location banner | 10 | Without a connection it shows the last location that was calculated instead of the live building. |
+| Building names | 10, 11 | Buildings split in parts ("Bobo 1/2") are shown as one ("Bobo"). |
+| Strategy tags in the code | 18 | The code of Joel and Miguel has the comments STORAGE, MULTITHREADING, EVENTUAL CONNECTIVITY and CACHING, like the rest of the app, so each strategy is easy to find. |
+| Tests | 10, 13 | New tests for Open Tables without a connection, the building names and the location without a connection. |
 
 ---
 
