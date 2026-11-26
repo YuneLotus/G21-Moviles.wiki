@@ -94,21 +94,21 @@ The Sprint 4 backend also has a fix of the login (GapFinderBackend PR #107), and
 
 **My matches: Sofía Morato**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-sofia-mymatches.png"><img src="images/s4-sofia-mymatches.png" width="300"></a><br><sub><b>Image 1b</b>: My matches, Calificados: the stars the student gave and "Aún no te califica" while the other student has not rated</sub></td><td align="center" valign="top"><a href="images/s4-sofia-rating-sheet.png"><img src="images/s4-sofia-rating-sheet.png" width="300"></a><br><sub><b>Image 1c</b>: Rating sheet with 4 stars and a comment (22/300)</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-mymatches.png"><img src="images/s4-sofia-mymatches.png" width="300"></a><br><sub><b>Image 2</b>: My matches, Calificados: the stars the student gave and "Aún no te califica" while the other student has not rated</sub></td><td align="center" valign="top"><a href="images/s4-sofia-rating-sheet.png"><img src="images/s4-sofia-rating-sheet.png" width="300"></a><br><sub><b>Image 3</b>: Rating sheet with 4 stars and a comment (22/300)</sub></td></tr></table>
 
 **Chat with a friend: Joel Niño**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-joel-friends-guide.png"><img src="images/s4-joel-friends-guide.png" width="300"></a><br><sub><b>Image 1d</b>: Friends with the guide text "Toca la card de un amigo para abrir su chat" and the chat icon on each card</sub></td><td align="center" valign="top"><a href="images/s4-joel-chat.png"><img src="images/s4-joel-chat.png" width="300"></a><br><sub><b>Image 1e</b>: Chat with a friend, before the first message: header with the friend, empty state and the text field</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-joel-friends-guide.png"><img src="images/s4-joel-friends-guide.png" width="300"></a><br><sub><b>Image 4</b>: Friends with the guide text "Toca la card de un amigo para abrir su chat" and the chat icon on each card</sub></td><td align="center" valign="top"><a href="images/s4-joel-chat.png"><img src="images/s4-joel-chat.png" width="300"></a><br><sub><b>Image 5</b>: Chat with a friend, before the first message: header with the friend, empty state and the text field</sub></td></tr></table>
 
 **Study mode: Miguel Cabrera**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-miguel-study-mode.png"><img src="images/s4-miguel-study-mode.png" width="300"></a><br><sub><b>Image 1f</b>: Study mode: switch "Estoy estudiando ahora" with the durations, the gaps of the week with "Ocultar" and the study periods</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-miguel-study-mode.png"><img src="images/s4-miguel-study-mode.png" width="300"></a><br><sub><b>Image 6</b>: Study mode: switch "Estoy estudiando ahora" with the durations, the gaps of the week with "Ocultar" and the study periods</sub></td></tr></table>
 
 ---
 
 ## 2. Business Questions
 
-| # | Business Question | Type | Implemented by | Endpoint | Rationale | Answer format |
+| Dashboard # | Business Question | Type | Implemented by | Endpoint | Rationale | Answer format |
 |---|---|---|---|---|---|---|
 | 13 | Out of all the match ratings, what percentage received 1, 2, 3, 4 and 5 stars? | Type 3 | Sofía Morato | GET /analytics/matches/ratings-by-stars | Ratings are the first data we have about how a match went after it happened. If many ratings have 1 or 2 stars, the matches that the algorithm suggests are not working for the students. The team decides with this answer if the matching has to change: if 1 and 2 stars together pass 30 %, the algorithm is updated. It changes a feature and is not shown to the student, so it is Type 3. | Five columns (1 to 5 stars) with the percentage of each one, the most common one highlighted, and on top the share of ratings with 1 or 2 stars. Whole history, so the period filter does not change it. |
 | 14 | What percentage of open tables with and without a photo ended with no participants? | Type 3 | Joel Niño | GET /analytics/open-tables/empty-by-photo | The photo of an Open Table is optional, and every optional step makes the wizard longer. If the tables without a photo end empty more often, the photo helps people join and should be promoted or made required. If there is no difference, the step can be removed. It decides about a feature, so it is Type 3. Only tables that already ended count, because someone can still join a future one. | Two columns (with photo and without photo) with the percentage of finished tables that nobody joined, the higher one highlighted. Whole history. |
@@ -126,7 +126,7 @@ Before adding the Sprint 4 questions we numbered the BQs that were already in th
 |---|---|---|---|---|---|
 | 1 | 2 | How many location updates per hour does the backend receive from each student while they are inside a campus building? | Type 1 | Sofía Arias | 3 |
 | 2 | 3 | At which step do students most often leave the Open Table creation process? | Type 2 | Group | 2 |
-| 3 | 4 | How long after a gap starts do students open the app? | Type 2 | Sofía Morato | 3 |
+| 3 | 4 | How long after a gap starts do students open the app? | Type 2 | Sofía Morato | 2 (oral exam retake, built in Sprint 3) |
 | 4 | 5 | Which gap durations have the lowest match coverage? | Type 2 | Miguel Cabrera | 2 |
 | 5 | 6 | Which activity does the student choose most often when creating Open Tables? | Type 2 | Joel Niño | 3 |
 | 6 | 7 | Which connection method leads to more accepted meetups: open tables or matches? | Type 3 | Sofía Arias | 2 |
@@ -140,7 +140,7 @@ Before adding the Sprint 4 questions we numbered the BQs that were already in th
 
 ### 2.2 Why the Sprint 4 questions are new
 
-The questions of Sprint 1 that were still free (1, about calendar providers, and 9, about visibility options) cannot be answered with our data: we only import from Google Calendar, and the app has no visibility options. The Sprint 4 features save new data (ratings, chat messages and study periods), so we wrote new questions on that data, in the same way we did in Sprint 3 with the questions we could not answer.
+Sprint 1 questions 1 (about calendar providers) and 9 (about visibility options) were never implemented as written, because our data cannot answer them: we only import from Google Calendar, and the app has no visibility options. The Sprint 4 features save new data (ratings, chat messages and study periods), so we wrote new questions on that data, in the same way we did in Sprint 3 with the questions we could not answer.
 
 | Dashboard # | Sprint 4 question | Data it uses | Why we chose it |
 |---|---|---|---|
@@ -154,15 +154,15 @@ The questions of Sprint 1 that were still free (1, about calendar providers, and
 
 **BQ 13: Sofía Morato**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-sofia-BQ13.png"><img src="images/s4-sofia-BQ13.png" width="600"></a><br><sub><b>Image 1g</b>: Dashboard, BQ 13 (Type 3): share of the ratings per number of stars (10 ratings, 4 stars is the most common and 20 % have 1 or 2 stars)</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-BQ13.png"><img src="images/s4-sofia-BQ13.png" width="600"></a><br><sub><b>Image 7</b>: Dashboard, BQ 13 (Type 3): share of the ratings per number of stars (10 ratings, 4 stars is the most common and 20 % have 1 or 2 stars)</sub></td></tr></table>
 
 **BQ 14: Joel Niño**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-joel-BQ14.png"><img src="images/s4-joel-BQ14.png" width="600"></a><br><sub><b>Image 1h</b>: Dashboard, BQ 14 (Type 3): finished tables that nobody joined, 88.9 % with photo and 20.3 % without photo</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-joel-BQ14.png"><img src="images/s4-joel-BQ14.png" width="600"></a><br><sub><b>Image 8</b>: Dashboard, BQ 14 (Type 3): finished tables that nobody joined, 88.9 % with photo and 20.3 % without photo</sub></td></tr></table>
 
 **BQ 15: Miguel Cabrera**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-miguel-BQ15.png"><img src="images/s4-miguel-BQ15.png" width="600"></a><br><sub><b>Image 1i</b>: Dashboard, BQ 15 (Type 3): gaps with study mode per duration range</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-miguel-BQ15.png"><img src="images/s4-miguel-BQ15.png" width="600"></a><br><sub><b>Image 9</b>: Dashboard, BQ 15 (Type 3): gaps with study mode per duration range</sub></td></tr></table>
 
 The captures are from the demo server. The ratings of BQ 13 were made from the app with the seed student Mateo. The database of the server was created before the study periods existed, and the seed only runs on a new database, so BQ 15 shows 0 % in every range there. On a new database the seed adds study periods in every range.
 
@@ -182,7 +182,7 @@ In Sprint 1 we wrote that the obstacle for a student who spends a gap alone is n
 
 | Promise (Sprint 1) | What the app does now | Functionalities | BQs that measure it |
 |---|---|---|---|
-| Make availability visible without asking | The gaps are created from the schedule (manual or Google Calendar), and the match search finds who is free at the same time. Nobody has to share a capture of their schedule or ask in a group chat. | 3, 4, 5, 6, 7 | 4, 8, 13 |
+| Make availability visible without asking | The gaps are created from the schedule (manual or Google Calendar), and the match search finds who is free at the same time. Nobody has to share a capture of their schedule or ask in a group chat. | 3, 4, 5, 6, 7 | 4, 8 |
 | Join a plan instead of approaching a person | Open Tables let a student mark that they are open to company and others join the activity. The wizard preselects the favorite activity and asks for a photo. | 13, 15, 17, 19 | 2, 5, 7, 14 |
 | A meeting with a built-in ending | Matches and Open Tables end with the gap and are completed automatically. In Sprint 4 the student rates the finished match, so the meeting has a clear close. | 7, 13, 22 | 13 |
 | A gap without a match still has something to do | Recommendations of Open Tables in the favorite building, nearby friends when entering a building, and reminders at the time the student usually opens the app. | 12, 15, 20 | 3, 9, 11, 12 |
@@ -296,9 +296,9 @@ The log lines that support the table:
 
 Full lines of the 3 runs: [before](images/s4-miguel-m1-before-logs.txt) · [after](images/s4-miguel-m1-after-logs.txt).
 
-<table><tr><td align="center" valign="top"><a href="images/s4-miguel-m1-before-cpu.png"><img src="images/s4-miguel-m1-before-cpu.png" width="450"></a><br><sub><b>Image 2</b>: Before, CPU Profiler of the start: 4.1 s and 3303 samples, with the work of building and drawing 5 tabs</sub></td><td align="center" valign="top"><a href="images/s4-miguel-m1-after-cpu.png"><img src="images/s4-miguel-m1-after-cpu.png" width="450"></a><br><sub><b>Image 3</b>: After, CPU Profiler of the start: 45.6 ms and 137 samples, only the start of Schedule and a few socket calls</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-miguel-m1-before-cpu.png"><img src="images/s4-miguel-m1-before-cpu.png" width="450"></a><br><sub><b>Image 10</b>: Before, CPU Profiler of the start: 4.1 s and 3303 samples, with the work of building and drawing 5 tabs</sub></td><td align="center" valign="top"><a href="images/s4-miguel-m1-after-cpu.png"><img src="images/s4-miguel-m1-after-cpu.png" width="450"></a><br><sub><b>Image 11</b>: After, CPU Profiler of the start: 45.6 ms and 137 samples, only the start of Schedule and a few socket calls</sub></td></tr></table>
 
-<table><tr><td align="center" valign="top"><a href="images/s4-miguel-m1-before-network.png"><img src="images/s4-miguel-m1-before-network.png" width="450"></a><br><sub><b>Image 4</b>: Before, Network</sub></td><td align="center" valign="top"><a href="images/s4-miguel-m1-after-network.png"><img src="images/s4-miguel-m1-after-network.png" width="450"></a><br><sub><b>Image 5</b>: After, Network: only the check of notifications every 10 s, and no request to /friendships or /open-tables</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-miguel-m1-before-network.png"><img src="images/s4-miguel-m1-before-network.png" width="450"></a><br><sub><b>Image 12</b>: Before, Network: the requests after the start (DevTools was opened after the first 10 s, see the note below)</sub></td><td align="center" valign="top"><a href="images/s4-miguel-m1-after-network.png"><img src="images/s4-miguel-m1-after-network.png" width="450"></a><br><sub><b>Image 13</b>: After, Network: only the check of notifications every 10 s, and no request to /friendships or /open-tables</sub></td></tr></table>
 
 DevTools only records the network from the moment it is opened, and it was opened after the first 10 seconds. That is why the Network captures show the requests that come after the start, and the `summary 10s` line is the count of the first 10 seconds.
 
@@ -375,9 +375,9 @@ The light sensor follows the same idea in `theme_controller.dart`: the subscript
 
 Full lines of the 3 runs: [before](images/s4-joel-m2-before-logs.txt) · [after](images/s4-joel-m2-after-logs.txt).
 
-<table><tr><td align="center" valign="top"><a href="images/s4-joel-m2-before-logging.png"><img src="images/s4-joel-m2-before-logging.png" width="450"></a><br><sub><b>Image 6</b>: Before, Logging: 309 s in the background with http=61 and chatPolls=61</sub></td><td align="center" valign="top"><a href="images/s4-joel-m2-after-logging.png"><img src="images/s4-joel-m2-after-logging.png" width="450"></a><br><sub><b>Image 7</b>: After, Logging: 303 s in the background with http=0 and chatPolls=0</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-joel-m2-before-logging.png"><img src="images/s4-joel-m2-before-logging.png" width="450"></a><br><sub><b>Image 14</b>: Before, Logging: 309 s in the background with http=61 and chatPolls=61</sub></td><td align="center" valign="top"><a href="images/s4-joel-m2-after-logging.png"><img src="images/s4-joel-m2-after-logging.png" width="450"></a><br><sub><b>Image 15</b>: After, Logging: 303 s in the background with http=0 and chatPolls=0</sub></td></tr></table>
 
-<table><tr><td align="center" valign="top"><a href="images/s4-joel-m2-before-network.png"><img src="images/s4-joel-m2-before-network.png" width="450"></a><br><sub><b>Image 8</b>: Before, Network: the chat is asked every 5 s and the notifications every 10 s while the app is hidden</sub></td><td align="center" valign="top"><a href="images/s4-joel-m2-after-network.png"><img src="images/s4-joel-m2-after-network.png" width="450"></a><br><sub><b>Image 9</b>: After, Network: no request between 14:30:55 and 14:36:01 (the app was hidden), and everything starts again when it comes back</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-joel-m2-before-network.png"><img src="images/s4-joel-m2-before-network.png" width="450"></a><br><sub><b>Image 16</b>: Before, Network: the chat is asked every 5 s and the notifications every 10 s while the app is hidden</sub></td><td align="center" valign="top"><a href="images/s4-joel-m2-after-network.png"><img src="images/s4-joel-m2-after-network.png" width="450"></a><br><sub><b>Image 17</b>: After, Network: no request between 14:30:55 and 14:36:01 (the app was hidden), and everything starts again when it comes back</sub></td></tr></table>
 
 In the third run after the change some rows answered 403 right when the app came back, followed by `POST /auth/refresh` (200). The session token expired after more than 5 minutes in the background and the app renewed it by itself. It does not change the background count, which is 0.
 
@@ -408,7 +408,7 @@ return Image(image: logo, fit: BoxFit.contain);
 
 A test (`logo_assets_size_test.dart`) fails if someone adds a logo bigger than these sizes again.
 
-**How we measured.** Without a session, we went through Welcome → Log In (Mateo) → home screen → Match tab. Each logo prints `[PERF][images] <logo> decoded WxH = X.XXMB` once, and the image cache is printed after Welcome, after Main and after Match. In each step we took a capture of DevTools Memory and of the phone, to check that the logos look the same. The APK was built with `flutter build apk --release --analyze-size --target-platform android-arm64` and the result was opened in DevTools App Size.
+**How we measured.** Without a session, we went through Welcome → Log In (Mateo) → home screen → Match tab. Each logo prints `[PERF][images] <logo> decoded WxH = X.XXMB` once, and the image cache is printed after Welcome, after Main and after Match. In each step we looked at DevTools Memory and checked on the screen that the logos look the same. The APK was built with `flutter build apk --release --analyze-size --target-platform android-arm64` and the result was opened in DevTools App Size.
 
 **Results.** The phone of the tests has a density of ×1.875, so the after sizes are 206, 150 and 75 px (on a ×3 phone they would be 330, 240 and 120 px).
 
@@ -434,11 +434,11 @@ In DevTools Memory the total memory of the process (RSS) stays around 300 to 350
 
 Full lines of the 3 runs: [before](images/s4-sofia-m3-before-logs.txt) · [after](images/s4-sofia-m3-after-logs.txt).
 
-<table><tr><td align="center" valign="top"><a href="images/s4-sofia-m3-before-appsize.png"><img src="images/s4-sofia-m3-before-appsize.png" width="450"></a><br><sub><b>Image 10</b>: Before, App Size: assets/images weighs 1.1 MB (769.9 KB + 372.4 KB)</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-m3-before-appsize.png"><img src="images/s4-sofia-m3-before-appsize.png" width="450"></a><br><sub><b>Image 18</b>: Before, App Size: assets/images weighs 1.1 MB (769.9 KB + 372.4 KB)</sub></td></tr></table>
 
 The size of the APK after the change comes from the analysis file of the build (`--analyze-size`): [APK size before and after](images/s4-sofia-m3-apk-size.txt).
 
-<table><tr><td align="center" valign="top"><a href="images/s4-sofia-m3-before-memory-match.png"><img src="images/s4-sofia-m3-before-memory-match.png" width="450"></a><br><sub><b>Image 11</b>: Before, Memory with Match open</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-match-header-entries.png"><img src="images/s4-match-header-entries.png" width="300"></a><br><sub><b>Image 19</b>: Before, the Match tab on the test phone with the 1254 × 1254 logos</sub></td><td align="center" valign="top"><a href="images/s4-sofia-m3-after-match.png"><img src="images/s4-sofia-m3-after-match.png" width="300"></a><br><sub><b>Image 20</b>: After, the Match tab with the logos of 240 × 240 decoded at the size they are drawn (Pixel 7 emulator): the button and the bottom bar look the same</sub></td></tr></table>
 
 **Conclusion.** The logos no longer take about 6 MB each in memory. The bottom bar, which is always on screen, went from keeping an image of 6.29 MB to one of 0.02 MB, the APK is about 1 MB lighter and the app looks the same.
 
