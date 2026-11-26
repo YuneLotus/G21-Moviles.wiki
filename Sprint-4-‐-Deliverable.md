@@ -15,12 +15,14 @@
 
 **IMPORTANT**
 
-To test the Google import functionality, click **"Connect with Google"**. Once the browser opens the Gmail sign-in window, enter the following credentials:
+To test the Google import functionality, click **"Connect with Google"**. When the browser opens the Gmail sign in window, use the account below.
 
-- **Email:** [gapfinder1@gmail.com](mailto:gapfinder1@gmail.com)
-- **Password:** Gap123456
+| Field | Value |
+|---|---|
+| Email | [gapfinder1@gmail.com](mailto:gapfinder1@gmail.com) |
+| Password | Gap123456 |
 
-To see the new screens with data (matches to rate, friends to chat with, gaps to hide), you can sign in with the seed student `mateo.garcia@uniandes.edu.co`, who has 29 friends and finished matches. The password of the seed students is in the description of the Firebase invitation. A completely new account can also be created from the app.
+To see the new screens with data (matches to rate, friends to chat with and gaps to hide), you can sign in with the seed student `mateo.garcia@uniandes.edu.co`, who has 29 friends and finished matches. The password of the seed students is in the description of the Firebase invitation. A completely new account can also be created from the app.
 
 ### Team Responsibilities Overview
 
@@ -36,10 +38,12 @@ All the new features of the Flutter app have local storage, caching, multi-threa
 
 **Repositories**
 
-- Backend: [GapFinderBackend](https://github.com/GapFinder-Group21/GapFinderBackend)
-- Frontend (Flutter / Dart): [GapFinderFrontEnd-Dart](https://github.com/GapFinder-Group21/GapFinderFrontEnd-Dart)
-- Frontend (Kotlin): [front-kotlin](https://github.com/GapFinder-Group21/front-kotlin)
-- Kanban boards: [Backend board](https://github.com/orgs/GapFinder-Group21/projects/8) · [Dart board](https://github.com/orgs/GapFinder-Group21/projects/7) · [Kotlin board](https://github.com/orgs/GapFinder-Group21/projects/9)
+| Repository | Link |
+|---|---|
+| Backend | [GapFinderBackend](https://github.com/GapFinder-Group21/GapFinderBackend) |
+| Frontend (Flutter / Dart) | [GapFinderFrontEnd-Dart](https://github.com/GapFinder-Group21/GapFinderFrontEnd-Dart) |
+| Frontend (Kotlin) | [front-kotlin](https://github.com/GapFinder-Group21/front-kotlin) |
+| Kanban boards | [Backend board](https://github.com/orgs/GapFinder-Group21/projects/8) · [Dart board](https://github.com/orgs/GapFinder-Group21/projects/7) · [Kotlin board](https://github.com/orgs/GapFinder-Group21/projects/9) |
 
 ---
 
@@ -52,7 +56,7 @@ The **Sprint** column says when each functionality was added. Functionalities 1 
 | # | Sprint | Functionality | Description | Flutter app | Backend | Kotlin app |
 |---|---|---|---|---|---|---|
 | 1 | 2 | Register, login, and session | Students create an account with their email and password, log in, and stay logged in while their refresh token is valid. Logging out removes the session from the phone. | Miguel Cabrera, Joel Niño, Sofía Morato | Miguel Cabrera, Joel Niño, Sofía Arias, Sofía Morato, Daniela Martínez | Sofía Arias, Daniela Martínez |
-| 2 | 2 | Onboarding: interests and location permission | After registering, students choose their interests and give location permission. | Miguel Cabrera, Sofía Morato | Daniela Martínez, Miguel Cabrera | Sofía Arias |
+| 2 | 2 | Onboarding with interests and location permission | After registering, students choose their interests and give location permission. | Miguel Cabrera, Sofía Morato | Daniela Martínez, Miguel Cabrera | Sofía Arias |
 | 3 | 2 | Class schedule (manual) | Students add their class blocks and see their weekly schedule with their classes and free gaps. | Miguel Cabrera, Sofía Morato | Sofía Morato | Sofía Arias, Daniela Martínez |
 | 4 | 2 | Schedule import from Google Calendar | Students import their classes from Google Calendar instead of typing them. | Miguel Cabrera, Joel Niño, Sofía Morato | Joel Niño, Sofía Morato, Sofía Arias, Daniela Martínez | Sofía Arias, Daniela Martínez |
 | 5 | 2 | Weekly gap generation | Every Sunday night, the backend creates next week's free gaps from each student's class schedule. | Miguel Cabrera | Miguel Cabrera | Daniela Martínez |
@@ -66,43 +70,45 @@ The **Sprint** column says when each functionality was added. Functionalities 1 
 | 13 | 2 | Open Tables | Students create an Open Table in four steps, see their own tables, open a table's details and join other tables. | Sofía Morato, Miguel Cabrera, Joel Niño | Sofía Arias, Miguel Cabrera | Sofía Arias, Daniela Martínez |
 | 14 | 2 | Open Table abandonment tracking | When a student leaves the creation wizard, the app reports the step where they left. | Sofía Morato, Miguel Cabrera, Joel Niño | Miguel Cabrera, Joel Niño, Daniela Martínez, Sofía Arias | Sofía Arias, Daniela Martínez |
 | 15 | 2 | Favorite building and recommended Open Tables | The app finds the building where the student spends the most free time and recommends Open Tables there. | Sofía Morato, Miguel Cabrera, Joel Niño | Joel Niño, Sofía Morato, Sofía Arias | Daniela Martínez, Sofía Arias |
-| 16 | 2 | Analytics endpoints and web dashboard | Each BQ has its own endpoint, and a web dashboard shows all the answers as charts grouped by type. | – | Miguel Cabrera, Joel Niño, Sofía Morato, Sofía Arias, Daniela Martínez | – |
+| 16 | 2 | Analytics endpoints and web dashboard | Each BQ has its own endpoint, and a web dashboard shows all the answers as charts grouped by type. | None | Miguel Cabrera, Joel Niño, Sofía Morato, Sofía Arias, Daniela Martínez | None |
 | 17 | 3 | Photo when creating an Open Table | The wizard asks for a photo taken with the camera or picked from the gallery. | Joel Niño | Joel Niño | Sofía Arias |
-| 18 | 3 | Use of the app without a connection | Students see what they saw before, and what they do without a connection is sent when it returns. | Sofía Morato, Joel Niño, Miguel Cabrera | – | Sofía Arias, Daniela Martínez |
-| 19 | 3 | Favorite activity in Open Table creation | The wizard opens with the activity that the student chooses most often already selected. | Joel Niño | Joel Niño | – |
-| 20 | 3 | Gap reminders at the usual time | The reminder of each gap is sent at the time the student usually opens the app after a gap starts. | Sofía Morato | Sofía Morato | – |
-| 21 | 3 | Dark and light mode with the light sensor | The app changes to dark mode when the ambient light is low. | Sofía Morato | – | – |
+| 18 | 3 | Use of the app without a connection | Students see what they saw before, and what they do without a connection is sent when it returns. | Sofía Morato, Joel Niño, Miguel Cabrera | None | Sofía Arias, Daniela Martínez |
+| 19 | 3 | Favorite activity in Open Table creation | The wizard opens with the activity that the student chooses most often already selected. | Joel Niño | Joel Niño | None |
+| 20 | 3 | Gap reminders at the usual time | The reminder of each gap is sent at the time the student usually opens the app after a gap starts. | Sofía Morato | Sofía Morato | None |
+| 21 | 3 | Dark and light mode with the light sensor | The app changes to dark mode when the ambient light is low. | Sofía Morato | None | None |
 | 22 | **4** | My matches and ratings | Students see the history of all their matches and rate the finished ones with 1 to 5 stars and an optional comment of up to 300 characters. They see the rating the other person gave them only after they rate. A match cannot be rated twice. | Sofía Morato | Sofía Morato | Sofía Arias |
-| 23 | **4** | Chat with friends | Students send and read messages with a friend whose request they accepted. It is a simple chat: one conversation screen, new messages every 5 seconds while it is open, no read receipts and no list of conversations. | Joel Niño | Joel Niño | |
+| 23 | **4** | Chat with friends | Students send and read messages with a friend whose request they accepted. It is a simple chat with one conversation screen and new messages every 5 seconds while it is open. It has no read receipts and no list of conversations. | Joel Niño | Joel Niño | |
 | 24 | **4** | Study mode (match settings) | A student who is going to study hides for a while (30 min, 1 hour or until the gap ends) or hides a whole gap of the week. While it is on, they do not appear as a match candidate nor as a nearby friend. | Miguel Cabrera | Miguel Cabrera | |
 
-The Sprint 4 backend also has a fix of the login (GapFinderBackend PR #107), and the Flutter app a group of bug fixes (GapFinderFrontEnd-Dart PR #90): validation of each field in the sign-up form, creating, joining and leaving Open Tables without a connection through the queue, a warning on logout with the actions not sent yet, and readable offline banners.
+The Sprint 4 backend also has a fix of the login (GapFinderBackend PR #107). The Flutter app has a group of bug fixes (GapFinderFrontEnd-Dart PR #90) with the validation of each field in the sign up form, creating, joining and leaving Open Tables without a connection through the queue, a warning on logout with the actions not sent yet, and readable offline banners.
 
 ### 1.2 New views (one per teammate)
 
 | Member | View | How the student gets there | What it has |
 |---|---|---|---|
-| Sofía Morato | **My matches** (`my_matches_view.dart`, route `/my-matches`) and its rating sheet | **Mis matches** button in the header of the Match tab | Summary with the average rating received and how many matches are left to rate, the chips Por calificar / Calificados / Todos, one card per match (photo, name, career, date, state and stars) and a bottom sheet with 5 stars and a comment with a 300 counter |
+| Sofía Morato | **My matches** (`my_matches_view.dart`, route `/my-matches`) and its rating sheet | **Mis matches** button in the header of the Match tab | A summary with the average rating received and how many matches are left to rate, the chips Por calificar, Calificados and Todos, one card per match (photo, name, career, date, state and stars) and a bottom sheet with 5 stars and a comment with a 300 counter |
 | Joel Niño | **Chat with a friend** (`chat_view.dart`, route `/chat`) | Tapping the card of a friend in Friends. Friends shows the guide text "Toca la card de un amigo para abrir su chat" and a chat icon on each card | Bubbles with the time and the state of each message (✓ sent, clock pending, ⚠ failed with a Retry button) and a text field with a send button (max 500 characters). Its design is the same as the chat of the Kotlin app (GapFinderFrontEnd-Dart PR #98) |
-| Miguel Cabrera | **Study mode** (`study_mode_view.dart`, route `/study-mode`) | Settings icon in the header of the Match tab | Switch "Estoy estudiando ahora" with the chips 30 min / 1 h / until the gap ends, the gaps of the week with an "Ocultar" switch, the active periods with "Quitar" and a countdown. The Match tab shows the banner "Modo estudio activo hasta HH:mm — no apareces en matches" and turns off the search button |
+| Miguel Cabrera | **Study mode** (`study_mode_view.dart`, route `/study-mode`) | Settings icon in the header of the Match tab | A switch "Estoy estudiando ahora" with the chips 30 min, 1 h and until the gap ends, the gaps of the week with an "Ocultar" switch, the active periods with "Quitar" and a countdown. The Match tab shows the banner "Modo estudio activo hasta HH:mm — no apareces en matches" and turns off the search button |
 | Sofía Arias | | | |
 | Daniela Martínez | | | |
 
-**Evidence** (Image 1 is from the real test phone; Images 2 to 6 from an Android emulator with the app of `main`)
+**Evidence**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-match-header-entries.png"><img src="images/s4-match-header-entries.png" width="300"></a><br><sub><b>Image 1</b>: Header of the Match tab: the settings icon opens Study mode and the Mis matches button opens My matches</sub></td></tr></table>
+Image 1 was taken on the real test phone, and Images 2 to 6 on an Android emulator with the app of `main`.
 
-**My matches: Sofía Morato**
+<table><tr><td align="center" valign="top"><a href="images/s4-match-header-entries.png"><img src="images/s4-match-header-entries.png" width="300"></a><br><sub><b>Image 1</b>. Header of the Match tab. The settings icon opens Study mode and the Mis matches button opens My matches</sub></td></tr></table>
 
-<table><tr><td align="center" valign="top"><a href="images/s4-sofia-mymatches.png"><img src="images/s4-sofia-mymatches.png" width="300"></a><br><sub><b>Image 2</b>: My matches, Calificados: the stars the student gave and "Aún no te califica" while the other student has not rated</sub></td><td align="center" valign="top"><a href="images/s4-sofia-rating-sheet.png"><img src="images/s4-sofia-rating-sheet.png" width="300"></a><br><sub><b>Image 3</b>: Rating sheet with 4 stars and a comment (22/300)</sub></td></tr></table>
+**My matches (Sofía Morato)**
 
-**Chat with a friend: Joel Niño**
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-mymatches.png"><img src="images/s4-sofia-mymatches.png" width="300"></a><br><sub><b>Image 2</b>. My matches in Calificados, with the stars the student gave and "Aún no te califica" while the other student has not rated</sub></td><td align="center" valign="top"><a href="images/s4-sofia-rating-sheet.png"><img src="images/s4-sofia-rating-sheet.png" width="300"></a><br><sub><b>Image 3</b>. Rating sheet with 4 stars and a comment (22/300)</sub></td></tr></table>
 
-<table><tr><td align="center" valign="top"><a href="images/s4-joel-friends-guide.png"><img src="images/s4-joel-friends-guide.png" width="300"></a><br><sub><b>Image 4</b>: Friends with the guide text "Toca la card de un amigo para abrir su chat" and the chat icon on each card</sub></td><td align="center" valign="top"><a href="images/s4-joel-chat.png"><img src="images/s4-joel-chat.png" width="300"></a><br><sub><b>Image 5</b>: Chat with a friend: bubbles with the time and ✓ when the message reached the server</sub></td></tr></table>
+**Chat with a friend (Joel Niño)**
 
-**Study mode: Miguel Cabrera**
+<table><tr><td align="center" valign="top"><a href="images/s4-joel-friends-guide.png"><img src="images/s4-joel-friends-guide.png" width="300"></a><br><sub><b>Image 4</b>. Friends with the guide text "Toca la card de un amigo para abrir su chat" and the chat icon on each card</sub></td><td align="center" valign="top"><a href="images/s4-joel-chat.png"><img src="images/s4-joel-chat.png" width="300"></a><br><sub><b>Image 5</b>. Chat with a friend, with the time of each bubble and ✓ when the message reached the server</sub></td></tr></table>
 
-<table><tr><td align="center" valign="top"><a href="images/s4-miguel-study-mode.png"><img src="images/s4-miguel-study-mode.png" width="300"></a><br><sub><b>Image 6</b>: Study mode: switch "Estoy estudiando ahora" with the durations, the gaps of the week with "Ocultar" and the study periods</sub></td></tr></table>
+**Study mode (Miguel Cabrera)**
+
+<table><tr><td align="center" valign="top"><a href="images/s4-miguel-study-mode.png"><img src="images/s4-miguel-study-mode.png" width="300"></a><br><sub><b>Image 6</b>. Study mode with the switch "Estoy estudiando ahora", the durations, the gaps of the week with "Ocultar" and the study periods</sub></td></tr></table>
 
 ---
 
@@ -110,17 +116,17 @@ The Sprint 4 backend also has a fix of the login (GapFinderBackend PR #107), and
 
 | Dashboard # | Business Question | Type | Implemented by | Endpoint | Rationale | Answer format |
 |---|---|---|---|---|---|---|
-| 13 | Out of all the match ratings, what percentage received 1, 2, 3, 4 and 5 stars? | Type 3 | Sofía Morato | GET /analytics/matches/ratings-by-stars | Ratings are the first data we have about how a match went after it happened. If many ratings have 1 or 2 stars, the matches that the algorithm suggests are not working for the students. The team decides with this answer if the matching has to change: if 1 and 2 stars together pass 30 %, the algorithm is updated. It changes a feature and is not shown to the student, so it is Type 3. | Five columns (1 to 5 stars) with the percentage of each one, the most common one highlighted, and on top the share of ratings with 1 or 2 stars. Whole history, so the period filter does not change it. |
-| 14 | What percentage of open tables with and without a photo ended with no participants? | Type 3 | Joel Niño | GET /analytics/open-tables/empty-by-photo | The photo of an Open Table is optional, and every optional step makes the wizard longer. If the tables without a photo end empty more often, the photo helps people join and should be promoted or made required. If there is no difference, the step can be removed. It decides about a feature, so it is Type 3. Only tables that already ended count, because someone can still join a future one. | Two columns (with photo and without photo) with the percentage of finished tables that nobody joined, the higher one highlighted. Whole history. |
-| 15 | For each gap duration range (less than 1 h, 1–2 h, 2–3 h, more than 3 h), what percentage of gaps have study mode activated? | Type 3 | Miguel Cabrera | GET /analytics/gaps/study-mode-by-duration | It tells if study mode is used and in which gaps. The mode is suggested only for the gap lengths where at least 20 % of the gaps use it, and if no range reaches 10 % the feature is removed. It decides about a feature, so it is Type 3. Only finished gaps count, and a gap counts when a study period of the same student crosses it in time, never by the id of the gap, because the gaps are created again every week. | Four columns (one per range) with the percentage of gaps with study mode, the highest one highlighted. |
+| 13 | Out of all the match ratings, what percentage received 1, 2, 3, 4 and 5 stars? | Type 3 | Sofía Morato | GET /analytics/matches/ratings-by-stars | Ratings are the first data we have about how a match went after it happened. If many ratings have 1 or 2 stars, the matches that the algorithm suggests are not working for the students. The team uses this answer to decide if the matching has to change, and if 1 and 2 stars together pass 30 %, the algorithm is updated. It changes a feature and is not shown to the student, so it is Type 3. | Five columns (1 to 5 stars) with the percentage of each one and the most common one highlighted. On top it shows the share of ratings with 1 or 2 stars. It uses the whole history, so the period filter does not change it. |
+| 14 | What percentage of open tables with and without a photo ended with no participants? | Type 3 | Joel Niño | GET /analytics/open-tables/empty-by-photo | The photo of an Open Table is optional, and every optional step makes the wizard longer. If the tables without a photo end empty more often, the photo helps people join and should be promoted or made required. If there is no difference, the step can be removed. It decides about a feature, so it is Type 3. Only tables that already ended count, because someone can still join a future one. | Two columns (with photo and without photo) with the percentage of finished tables that nobody joined, and the higher one highlighted. It uses the whole history. |
+| 15 | For each gap duration range (less than 1 h, 1–2 h, 2–3 h, more than 3 h), what percentage of gaps have study mode activated? | Type 3 | Miguel Cabrera | GET /analytics/gaps/study-mode-by-duration | It tells if study mode is used and in which gaps. The mode is suggested only for the gap lengths where at least 20 % of the gaps use it, and if no range reaches 10 % the feature is removed. It decides about a feature, so it is Type 3. Only finished gaps count, and a gap counts when a study period of the same student crosses it in time, never by the id of the gap, because the gaps are created again every week. | Four columns (one per range) with the percentage of gaps with study mode, and the highest one highlighted. |
 | 16 | Do matches with a higher compatibility score receive better ratings? | Type 3 | Sofía Arias | GET /analytics/matches/rating-by-score?since={dateTime} | | |
 | 17 | How long does a chat message take from the tap on Send until the server saves it, when it goes out at once and when it waits in the offline queue? | Type 1 | Daniela Martínez | GET /analytics/chat/delivery-time?since={dateTime} | | |
 
-All of them are in the web dashboard (`/dashboard.html`) and come from `GET /analytics/dashboard`, which runs every query on demand over the same database. BQ 13, 14 and 15 follow the structure of the earlier BQs: a native query in a repository that the analytics service already had, a projection, a DTO, a method in `AnalyticsService`, an endpoint in `AnalyticsController`, a field in the dashboard response and a card in the Type 3 section. Each one has its unit tests (`AnalyticsServiceRatingsByStarsTest`, `AnalyticsServiceEmptyTablesByPhotoTest` and `AnalyticsServiceStudyModeByGapDurationTest`).
+All of them are in the web dashboard (`/dashboard.html`) and come from `GET /analytics/dashboard`, which runs every query on demand over the same database. BQ 13, 14 and 15 follow the structure of the earlier BQs. Each one has a native query in a repository that the analytics service already had, a projection, a DTO, a method in `AnalyticsService`, an endpoint in `AnalyticsController`, a field in the dashboard response and a card in the Type 3 section. Each one also has its unit tests (`AnalyticsServiceRatingsByStarsTest`, `AnalyticsServiceEmptyTablesByPhotoTest` and `AnalyticsServiceStudyModeByGapDurationTest`).
 
 ### 2.1 Numbering of the BQs
 
-Before adding the Sprint 4 questions we numbered the BQs that were already in the backend and in the dashboard from 1 onwards (GapFinderBackend PR #110). Only the numbers changed: no query, endpoint or question was touched. This table relates the new numbers to the Sprint 1 list.
+Before adding the Sprint 4 questions we numbered the BQs that were already in the backend and in the dashboard from 1 onwards (GapFinderBackend PR #110). Only the numbers changed, and no query, endpoint or question was touched. This table relates the new numbers to the Sprint 1 list.
 
 | Dashboard # | Sprint 1 # | Business Question | Type | Implemented by | Sprint |
 |---|---|---|---|---|---|
@@ -129,18 +135,18 @@ Before adding the Sprint 4 questions we numbered the BQs that were already in th
 | 3 | 4 | How long after a gap starts do students open the app? | Type 2 | Sofía Morato | 2 (oral exam retake, built in Sprint 3) |
 | 4 | 5 | Which gap durations have the lowest match coverage? | Type 2 | Miguel Cabrera | 2 |
 | 5 | 6 | Which activity does the student choose most often when creating Open Tables? | Type 2 | Joel Niño | 3 |
-| 6 | 7 | Which connection method leads to more accepted meetups: open tables or matches? | Type 3 | Sofía Arias | 2 |
+| 6 | 7 | Which connection method leads to more accepted meetups, open tables or matches? | Type 3 | Sofía Arias | 2 |
 | 7 | 8 | Which activities are never or rarely chosen when creating Open Tables? | Type 3 | Sofía Morato | 3 |
 | 8 | 10 | What share of the match requests is rejected in each score range? | Type 3 | Miguel Cabrera | 3 |
 | 9 | 11 | Where do the most students have free time on campus? | Type 4 | Joel Niño | 2 |
 | 10 | 12 | Which careers and semesters have the highest rate of unmatched free time on campus? | Type 4 | Sofía Morato | 2 |
 | 11 | 13 | Which interests are shared by the largest groups of students who are free at the same time? | Type * | Daniela Martínez | 2 |
 | 12 | 14 | Which interests have the most students but the fewest Open Tables created for their activities? | Type * | Daniela Martínez | 3 |
-| 13 to 17 | – | The questions of this sprint (table above) | | | 4 |
+| 13 to 17 | New | The questions of this sprint (table above) | | | 4 |
 
 ### 2.2 Why the Sprint 4 questions are new
 
-Sprint 1 questions 1 (about calendar providers) and 9 (about visibility options) were never implemented as written, because our data cannot answer them: we only import from Google Calendar, and the app has no visibility options. The Sprint 4 features save new data (ratings, chat messages and study periods), so we wrote new questions on that data, in the same way we did in Sprint 3 with the questions we could not answer.
+Sprint 1 questions 1 (about calendar providers) and 9 (about visibility options) were never implemented as written, because our data cannot answer them. We only import from Google Calendar, and the app has no visibility options. The Sprint 4 features save new data (ratings, chat messages and study periods), so we wrote new questions on that data, in the same way we did in Sprint 3 with the questions we could not answer.
 
 | Dashboard # | Sprint 4 question | Data it uses | Why we chose it |
 |---|---|---|---|
@@ -152,23 +158,23 @@ Sprint 1 questions 1 (about calendar providers) and 9 (about visibility options)
 
 **Evidence**
 
-**BQ 13: Sofía Morato**
+**BQ 13 (Sofía Morato)**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-sofia-BQ13.png"><img src="images/s4-sofia-BQ13.png" width="600"></a><br><sub><b>Image 7</b>: Dashboard, BQ 13 (Type 3): share of the ratings per number of stars (10 ratings, 4 stars is the most common and 20 % have 1 or 2 stars)</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-BQ13.png"><img src="images/s4-sofia-BQ13.png" width="600"></a><br><sub><b>Image 7</b>. Dashboard, BQ 13 (Type 3). Share of the ratings per number of stars, with 10 ratings, 4 stars as the most common and 20 % with 1 or 2 stars</sub></td></tr></table>
 
-**BQ 14: Joel Niño**
+**BQ 14 (Joel Niño)**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-joel-BQ14.png"><img src="images/s4-joel-BQ14.png" width="600"></a><br><sub><b>Image 8</b>: Dashboard, BQ 14 (Type 3): finished tables that nobody joined, 88.9 % with photo and 20.3 % without photo</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-joel-BQ14.png"><img src="images/s4-joel-BQ14.png" width="600"></a><br><sub><b>Image 8</b>. Dashboard, BQ 14 (Type 3). Finished tables that nobody joined, 88.9 % with photo and 20.3 % without photo</sub></td></tr></table>
 
-**BQ 15: Miguel Cabrera**
+**BQ 15 (Miguel Cabrera)**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-miguel-BQ15.png"><img src="images/s4-miguel-BQ15.png" width="600"></a><br><sub><b>Image 9</b>: Dashboard, BQ 15 (Type 3): gaps with study mode per duration range</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-miguel-BQ15.png"><img src="images/s4-miguel-BQ15.png" width="600"></a><br><sub><b>Image 9</b>. Dashboard, BQ 15 (Type 3). Gaps with study mode per duration range</sub></td></tr></table>
 
 The captures are from the demo server. Most of the ratings of BQ 13 were made from the app with the seed student Mateo. The database of the server was created before the study periods existed, and the seed only runs on a new database, so BQ 15 shows 0 % in every range there. On a new database the seed adds study periods in every range.
 
-**BQ 16: Sofía Arias**
+**BQ 16 (Sofía Arias)**
 
-**BQ 17: Daniela Martínez**
+**BQ 17 (Daniela Martínez)**
 
 ---
 
@@ -176,21 +182,21 @@ The captures are from the demo server. Most of the ratings of BQ 13 were made fr
 
 ### 3.1 What we promised
 
-In Sprint 1 we wrote that the obstacle for a student who spends a gap alone is not that there is nobody nearby, but that **nobody knows who else is free**, and that reaching out first carries the risk of being ignored. Gap promised four things: to make availability visible without anyone asking, to let the student join a plan instead of approaching a person, to give every meeting a built-in ending, and to make sure that a gap with no match still ends with something worth doing. The revenue model was an institutional license paid by the university (with aggregated evidence of when and where students are free), promoted activities for student organizations inside the suggestions, and an optional premium tier that never blocks a match.
+In Sprint 1 we wrote that the obstacle for a student who spends a gap alone is not that there is nobody nearby. The obstacle is that **nobody knows who else is free**, and that reaching out first carries the risk of being ignored. Gap promised to make availability visible without anyone asking, to let the student join a plan instead of approaching a person, to give every meeting a built in ending, and to make sure that a gap with no match still ends with something worth doing. The revenue model was an institutional license paid by the university (with aggregated evidence of when and where students are free), promoted activities for student organizations inside the suggestions, and an optional premium tier that never blocks a match.
 
 ### 3.2 How the implemented app delivers it
 
 | Promise (Sprint 1) | What the app does now | Functionalities | BQs that measure it |
 |---|---|---|---|
 | Make availability visible without asking | The gaps are created from the schedule (manual or Google Calendar), and the match search finds who is free at the same time. Nobody has to share a capture of their schedule or ask in a group chat. | 3, 4, 5, 6, 7 | 4, 8 |
-| Join a plan instead of approaching a person | Open Tables let a student mark that they are open to company and others join the activity. The wizard preselects the favorite activity and asks for a photo. | 13, 15, 17, 19 | 2, 5, 7, 14 |
-| A meeting with a built-in ending | Matches and Open Tables end with the gap and are completed automatically. In Sprint 4 the student rates the finished match, so the meeting has a clear close. | 7, 13, 22 | 13 |
-| A gap without a match still has something to do | Recommendations of Open Tables in the favorite building, nearby friends when entering a building, and reminders at the time the student usually opens the app. | 12, 15, 20 | 3, 9, 11, 12 |
+| Join a plan instead of approaching a person | Open Tables let a student mark that they are open to company, and others join the activity. The wizard preselects the favorite activity and asks for a photo. | 13, 15, 17, 19 | 2, 5, 7, 14 |
+| A meeting with a built in ending | Matches and Open Tables end with the gap and are completed automatically. In Sprint 4 the student rates the finished match, so the meeting has a clear close. | 7, 13, 22 | 13 |
+| A gap without a match still has something to do | The app recommends Open Tables in the favorite building, shows nearby friends when the student enters a building, and sends reminders at the time the student usually opens the app. | 12, 15, 20 | 3, 9, 11, 12 |
 | Coordinate without chaotic group chats | In Sprint 4 the student talks with a friend inside the app, next to their gap, instead of moving to WhatsApp. | 23 | 17 |
 | The student controls when they are visible | In Sprint 4, study mode hides the student from matches and from nearby friends for the time they choose. | 24 | 15 |
-| The app works on campus, where the signal comes and goes | Every screen shows what was saved and every action waits in a queue until the connection returns. | 18 | 17 |
+| The app works on campus, where the signal comes and goes | Every screen shows what was saved, and every action waits in a queue until the connection returns. | 18 | 17 |
 
-**Revenue model and collected data.** The app now collects the data each revenue source needs, and the BQs already turn it into answers:
+**Revenue model and collected data.** The app now collects the data that each revenue source needs, and the BQs already turn it into answers.
 
 | Revenue source (Sprint 1) | Data the app collects | BQs that produce the answer |
 |---|---|---|
@@ -198,7 +204,7 @@ In Sprint 1 we wrote that the obstacle for a student who spends a gap alone is n
 | Promoted activities for student organizations | Interests, Open Tables with their activity, photo and participants | 11 and 12 (interests with large free groups and few tables), 7 (activities nobody chooses), 14 (tables that end empty) |
 | Optional premium tier | Match history and ratings | 13 and 16 (how good the matches are) |
 
-The data is used aggregated in the BQs. A rating of another student is shown only after the student rates, and study mode lets a student stop being visible, which keeps the trust the Sprint 1 model depends on.
+The BQs use the data in aggregate. A student sees the rating of the other student only after rating, and study mode lets a student stop being visible. This keeps the trust that the Sprint 1 model depends on.
 
 ### 3.3 First value proposition compared with the final app
 
@@ -207,11 +213,11 @@ The data is used aggregated in the BQs. A rating of another student is shown onl
 | Accounts verified with the institutional email | Accounts with email and password, with a session kept by a refresh token | We did not build the institutional email verification. For that reason Sprint 1 BQ 2 was replaced in Sprint 3. |
 | Availability published only to the audience the student chooses | Study mode hides the student for a time or for a whole gap | There is no audience selection (friends, career, everyone). Study mode covers the main need, which is to stop being visible when the student does not want company. |
 | Personalized icebreakers | Matching by career, interests or effort | The search can prioritize what the two students have in common, but the app does not write an icebreaker. |
-| Notifications adapted to the sound around the student | Dark and light mode with the light sensor | The context-aware feature we built reads the ambient light instead of the sound. |
+| Notifications adapted to the sound around the student | Dark and light mode with the light sensor | The context aware feature we built reads the ambient light instead of the sound. |
 | Coordination outside the app (WhatsApp) | Chat with friends inside the app | The chat closes the last step that still made the student leave the app. |
 | Activities learned over time | Favorite building, favorite activity and reminders at the usual time | These are the learned parts that our data allows. |
 
-In short, the core promise is delivered: a student sees who is free now, can join a plan without a personal request, and has something to do when there is no match. The Sprint 4 features close the loop of a meeting (talk before it, rate it after it, and decide when to be visible).
+The core promise is delivered. A student sees who is free now, can join a plan without a personal request, and has something to do when there is no match. The Sprint 4 features close the loop of a meeting, because the student can talk before it, rate it after it and decide when to be visible.
 
 ---
 
@@ -221,11 +227,13 @@ In short, the core promise is delivered: a student sees who is free now, can joi
 
 Each person of the Flutter team designed and implemented one micro-optimization on code that already existed from Sprints 2 and 3. All three are based on topics of the course, and none of them changes how the app looks or behaves.
 
-- **Device and mode:** every number of this section was measured on a real Android phone (screen density ×1.875) in profile mode (`flutter run --profile`), never in debug or on an emulator. Only the visual check of Image 12 and the screen captures of sections 1, 2 and 5 were taken on an Android emulator (Pixel 7) with the app of `main`.
-- **Account and data:** the seed student `mateo.garcia@uniandes.edu.co`, with 29 friends and 4 pending requests. The database had 325 Open Tables (270 open). With three items no optimization shows, so we measured the worst realistic case.
-- **Logs:** before the micro-optimizations we added measurement logs (`lib/core/perf/perf_log.dart`, GapFinderFrontEnd-Dart PR #94). They only print with `--dart-define=PERF_LOGS=true`, so the normal APK stays clean. Every line has the format `[PERF][<tag>] t=<ms since main()> <message>`. Nobody changed these logs in their branch, so the same logs measured the before and the after.
-- **Profiling tool:** Flutter DevTools (CPU Profiler, Network, Logging, Memory and App Size). The logs give the exact number and DevTools confirms it from outside.
-- **Runs:** the same steps 3 times before (c1, c2, c3) on `main` with the logs and without the change, and 3 times after with the change. We report the average. **Improvement (%) = (before − after) / before × 100.**
+| Topic | How we did it |
+|---|---|
+| Device and mode | Every number of this section was measured on a real Android phone (screen density ×1.875) in profile mode (`flutter run --profile`), never in debug or on an emulator. Only the visual check of Image 20 and the screen captures of sections 1, 2 and 5 were taken on an Android emulator (Pixel 7) with the app of `main`. |
+| Account and data | We used the seed student `mateo.garcia@uniandes.edu.co`, with 29 friends and 4 pending requests. The database had 325 Open Tables (270 open). With three items no optimization shows, so we measured the worst realistic case. |
+| Logs | Before the micro-optimizations we added measurement logs (`lib/core/perf/perf_log.dart`, GapFinderFrontEnd-Dart PR #94). They only print with `--dart-define=PERF_LOGS=true`, so the normal APK stays clean. Every line has the format `[PERF][<tag>] t=<ms since main()> <message>`. Nobody changed these logs in their branch, so the same logs measured the before and the after. |
+| Profiling tool | We used Flutter DevTools (CPU Profiler, Network, Logging, Memory and App Size). The logs give the exact number and DevTools confirms it from outside. |
+| Runs | We did the same steps 3 times before (c1, c2, c3) on `main` with the logs and without the change, and 3 times after with the change. We report the average. **Improvement (%) = (before − after) / before × 100.** |
 
 ### 4.2 Summary
 
@@ -239,7 +247,7 @@ Each person of the Flutter team designed and implemented one micro-optimization 
 | 3 | Logos at the size they are drawn | Sofía Morato | Image cache after opening Match | 14.0 MB | 0.2 MB | **98.6 %** |
 | 3 | | | Logos inside the APK | 1.1 MB | 88.1 KB | **92.3 %** |
 
-### 4.3 Miguel Cabrera: build each tab only when it is opened
+### 4.3 Miguel Cabrera, build each tab only when it is opened
 
 **From the course.** One of the common performance bug patterns is *wasted work on UI that is not visible*. It also touches HTTP requests, which the course lists as a point of performance failure.
 
@@ -270,7 +278,7 @@ Widget build(BuildContext context) {
 }
 ```
 
-**How we measured.** With the session of Mateo already open, we closed the app completely, opened it with `flutter run --profile` and left it on Schedule for 10 seconds without touching it. 10 seconds after the first frame the app prints `[PERF][startup] summary 10s` with the requests that went out, the ones that finished, the bytes and the tabs created. Then, in DevTools, we loaded all the CPU samples of the start (sampling rate low, **Load all CPU samples**) and opened Network.
+**How we measured.** With the session of Mateo already open, we closed the app completely, opened it with `flutter run --profile` and left it on Schedule for 10 seconds without touching it. Ten seconds after the first frame the app prints `[PERF][startup] summary 10s` with the requests that went out, the ones that finished, the bytes and the tabs created. Then, in DevTools, we loaded all the CPU samples of the start (sampling rate low, **Load all CPU samples**) and opened Network.
 
 **Results**
 
@@ -282,37 +290,37 @@ Widget build(BuildContext context) {
 | Data downloaded, after | 3.4 KB | 3.4 KB | 3.4 KB | **3.4 KB** |
 | Tabs created at start, before | 5 | 5 | 5 | **5** |
 | Tabs created at start, after | 1 | 1 | 1 | **1** |
-| CPU Profiler duration of the start, before | 4.1 s (3303 samples) | – | 8.5 s (6908 samples) | **≈ 6.3 s** |
+| CPU Profiler duration of the start, before | 4.1 s (3303 samples) | Not loaded | 8.5 s (6908 samples) | **≈ 6.3 s** |
 | CPU Profiler duration of the start, after | 45.6 ms (137 samples) | 398.7 ms (351 samples) | 223.0 ms (197 samples) | **≈ 222 ms** |
 
-In the second run before the change the CPU samples were not loaded, so that run has no CPU value.
-
-The log lines that support the table:
+In the second run before the change the CPU samples were not loaded, so that run has no CPU value. These are the log lines that support the table.
 
 | | Before | After |
 |---|---|---|
 | `summary 10s` | `requests=43 (completed=43 pending=0) bytes=203.4KB tabs=5 (Schedule,Friends,Match,OpenTables,Recommendations)` | `requests=5 (completed=5 pending=0) bytes=3.4KB tabs=1 (Schedule)` |
 | `[PERF][tab] ... created` | Schedule, Friends, Match, OpenTables, Recommendations and LocationBanner (6 lines) | Only Schedule (1 line) |
 
-Full lines of the 3 runs: [before](images/s4-miguel-m1-before-logs.txt) · [after](images/s4-miguel-m1-after-logs.txt).
+The full lines of the 3 runs are in [before](images/s4-miguel-m1-before-logs.txt) and [after](images/s4-miguel-m1-after-logs.txt).
 
-<table><tr><td align="center" valign="top"><a href="images/s4-miguel-m1-before-cpu.png"><img src="images/s4-miguel-m1-before-cpu.png" width="450"></a><br><sub><b>Image 10</b>: Before, CPU Profiler of the start: 4.1 s and 3303 samples, with the work of building and drawing 5 tabs</sub></td><td align="center" valign="top"><a href="images/s4-miguel-m1-after-cpu.png"><img src="images/s4-miguel-m1-after-cpu.png" width="450"></a><br><sub><b>Image 11</b>: After, CPU Profiler of the start: 45.6 ms and 137 samples, only the start of Schedule and a few socket calls</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-miguel-m1-before-cpu.png"><img src="images/s4-miguel-m1-before-cpu.png" width="450"></a><br><sub><b>Image 10</b>. Before, CPU Profiler of the start with 4.1 s and 3303 samples, spent on building and drawing 5 tabs</sub></td><td align="center" valign="top"><a href="images/s4-miguel-m1-after-cpu.png"><img src="images/s4-miguel-m1-after-cpu.png" width="450"></a><br><sub><b>Image 11</b>. After, CPU Profiler of the start with 45.6 ms and 137 samples, only the start of Schedule and a few socket calls</sub></td></tr></table>
 
-<table><tr><td align="center" valign="top"><a href="images/s4-miguel-m1-before-network.png"><img src="images/s4-miguel-m1-before-network.png" width="450"></a><br><sub><b>Image 12</b>: Before, Network: the requests after the start (DevTools was opened after the first 10 s, see the note below)</sub></td><td align="center" valign="top"><a href="images/s4-miguel-m1-after-network.png"><img src="images/s4-miguel-m1-after-network.png" width="450"></a><br><sub><b>Image 13</b>: After, Network: only the check of notifications every 10 s, and no request to /friendships or /open-tables</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-miguel-m1-before-network.png"><img src="images/s4-miguel-m1-before-network.png" width="450"></a><br><sub><b>Image 12</b>. Before, Network with the requests after the start (DevTools was opened after the first 10 s, see the note below)</sub></td><td align="center" valign="top"><a href="images/s4-miguel-m1-after-network.png"><img src="images/s4-miguel-m1-after-network.png" width="450"></a><br><sub><b>Image 13</b>. After, Network with only the check of notifications every 10 s and no request to /friendships or /open-tables</sub></td></tr></table>
 
 DevTools only records the network from the moment it is opened, and it was opened after the first 10 seconds. That is why the Network captures show the requests that come after the start, and the `summary 10s` line is the count of the first 10 seconds.
 
 **Conclusion.** When the app opens it no longer makes 38 requests and downloads about 200 KB that the student never sees, and the start uses much less CPU. A tab that is not opened spends no network, CPU or memory.
 
-### 4.4 Joel Niño: pause the background work when the app is hidden
+### 4.4 Joel Niño, pause the background work when the app is hidden
 
-**From the course.** Topic 12, *use the lifecycle methods well to avoid memory and energy leaks*. It is the example of the class: a location listener that is not released when the app goes to the background and keeps spending battery.
+**From the course.** Topic 12 asks to *use the lifecycle methods well to avoid memory and energy leaks*. It is the example of the class, a location listener that is not released when the app goes to the background and keeps spending battery.
 
-**The problem.** Three things kept working with the app hidden:
+**The problem.** Three things kept working with the app hidden.
 
-- `current_location_view_model.dart`: a timer every 2 minutes that reads the GPS with high accuracy and sends 2 requests.
-- `chat_view_model.dart`: the chat asks the server for new messages every 5 seconds.
-- `theme_controller.dart`: the light sensor stays on all the time.
+| File | What kept running |
+|---|---|
+| `current_location_view_model.dart` | A timer every 2 minutes that reads the GPS with high accuracy and sends 2 requests |
+| `chat_view_model.dart` | The chat asks the server for new messages every 5 seconds |
+| `theme_controller.dart` | The light sensor stays on all the time |
 
 **The change.** The three classes listen to the lifecycle of the app (`AppLifecycleListener`). When the app goes to `paused` or `hidden`, they stop the timer, the polling and the sensor. When it comes back (`resumed`), they start again and update at once, so the student sees the same as before. The chat also does not restart the polling if the network comes back while the app is hidden. (GapFinderFrontEnd-Dart PR #95)
 
@@ -354,9 +362,9 @@ void handleAppLifecycle(AppLifecycleState state) {
 }
 ```
 
-The light sensor follows the same idea in `theme_controller.dart`: the subscription is cancelled in the background and created again on resume, and the current mode does not change.
+The light sensor follows the same idea in `theme_controller.dart`. The subscription is cancelled in the background and created again on resume, and the current mode does not change.
 
-**How we measured.** With the session of Mateo we opened Open Tables (so the location runs) and the chat with a friend (so the polling runs). In DevTools we cleared Network and filtered Logging by `PERF`, pressed **Home** and waited 5 minutes without touching the phone. When the app comes back, it prints `[PERF][background]` with what it did while it was hidden: requests that went out (`http`), GPS reads, chat polls and light sensor events.
+**How we measured.** With the session of Mateo we opened Open Tables (so the location runs) and the chat with a friend (so the polling runs). In DevTools we cleared Network and filtered Logging by `PERF`, pressed **Home** and waited 5 minutes without touching the phone. When the app comes back, it prints `[PERF][background]` with what it did while it was hidden, which is the requests that went out (`http`), the GPS reads, the chat polls and the light sensor events.
 
 **Results**
 
@@ -368,31 +376,28 @@ The light sensor follows the same idea in `theme_controller.dart`: the subscript
 | `http`, after | 0 | 0 | 0 | **0** |
 | `chatPolls`, before | 61 | 60 | 60 | **60.3** |
 | `chatPolls`, after | 0 | 0 | 0 | **0** |
-| `gpsReads`, before / after | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
-| `luxEvents`, before / after | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+| `gpsReads`, before and after | 0 and 0 | 0 and 0 | 0 and 0 | 0 and 0 |
+| `luxEvents`, before and after | 0 and 0 | 0 and 0 | 0 and 0 | 0 and 0 |
 
-`gpsReads` and `luxEvents` were 0 also before the change: in those 5 minutes Android delayed the 2-minute location timer and the light did not change, so the sensor sent no events. The difference shows in `http` and `chatPolls`. Lines with `state=paused` in the console: before, 61 / 61 / 60 `[PERF][http]` lines and 61 / 60 / 60 `[PERF][chat] poll` lines; after, 0 in every run. When the app comes back after the change, it makes 1 chat poll and 1 location update and then the normal polling starts again.
+`gpsReads` and `luxEvents` were 0 also before the change. In those 5 minutes Android delayed the 2 minute location timer and the light did not change, so the sensor sent no events. The difference shows in `http` and `chatPolls`. Before the change the console had 61, 61 and 60 `[PERF][http]` lines and 61, 60 and 60 `[PERF][chat] poll` lines with `state=paused`, and after the change it had 0 in every run. When the app comes back after the change, it makes 1 chat poll and 1 location update and then the normal polling starts again.
 
-Full lines of the 3 runs: [before](images/s4-joel-m2-before-logs.txt) · [after](images/s4-joel-m2-after-logs.txt).
+The full lines of the 3 runs are in [before](images/s4-joel-m2-before-logs.txt) and [after](images/s4-joel-m2-after-logs.txt).
 
-<table><tr><td align="center" valign="top"><a href="images/s4-joel-m2-before-logging.png"><img src="images/s4-joel-m2-before-logging.png" width="450"></a><br><sub><b>Image 14</b>: Before, Logging: 309 s in the background with http=61 and chatPolls=61</sub></td><td align="center" valign="top"><a href="images/s4-joel-m2-after-logging.png"><img src="images/s4-joel-m2-after-logging.png" width="450"></a><br><sub><b>Image 15</b>: After, Logging: 303 s in the background with http=0 and chatPolls=0</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-joel-m2-before-logging.png"><img src="images/s4-joel-m2-before-logging.png" width="450"></a><br><sub><b>Image 14</b>. Before, Logging with 309 s in the background, http=61 and chatPolls=61</sub></td><td align="center" valign="top"><a href="images/s4-joel-m2-after-logging.png"><img src="images/s4-joel-m2-after-logging.png" width="450"></a><br><sub><b>Image 15</b>. After, Logging with 303 s in the background, http=0 and chatPolls=0</sub></td></tr></table>
 
-<table><tr><td align="center" valign="top"><a href="images/s4-joel-m2-before-network.png"><img src="images/s4-joel-m2-before-network.png" width="450"></a><br><sub><b>Image 16</b>: Before, Network: the chat is asked every 5 s and the notifications every 10 s while the app is hidden</sub></td><td align="center" valign="top"><a href="images/s4-joel-m2-after-network.png"><img src="images/s4-joel-m2-after-network.png" width="450"></a><br><sub><b>Image 17</b>: After, Network: no request between 14:30:55 and 14:36:01 (the app was hidden), and everything starts again when it comes back</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-joel-m2-before-network.png"><img src="images/s4-joel-m2-before-network.png" width="450"></a><br><sub><b>Image 16</b>. Before, Network with the chat asked every 5 s and the notifications every 10 s while the app is hidden</sub></td><td align="center" valign="top"><a href="images/s4-joel-m2-after-network.png"><img src="images/s4-joel-m2-after-network.png" width="450"></a><br><sub><b>Image 17</b>. After, Network with no request between 14:30:55 and 14:36:01 (the app was hidden), and everything starts again when it comes back</sub></td></tr></table>
 
 In the third run after the change some rows answered 403 right when the app came back, followed by `POST /auth/refresh` (200). The session token expired after more than 5 minutes in the background and the app renewed it by itself. It does not change the background count, which is 0.
 
-**Conclusion.** With the app hidden there are no more requests or chat polls: about 61 requests and 60 polls fewer every 5 minutes, which saves data, battery and work of the server. When the student comes back, the screens are updated at once.
+**Conclusion.** With the app hidden there are no more requests or chat polls. That is about 61 requests and 60 polls fewer every 5 minutes, which saves data, battery and work of the server. When the student comes back, the screens are updated at once.
 
-### 4.5 Sofía Morato: logos at the size they are drawn
+### 4.5 Sofía Morato, logos at the size they are drawn
 
-**From the course.** Topic 10, *reduce the size of the APK*, and topic 11, *remove resources that are not used or weigh too much (bitmaps)*. It is also a case of memory bloat: one part of the app uses much more memory than it needs.
+**From the course.** Topic 10 asks to *reduce the size of the APK*, and topic 11 to *remove resources that are not used or weigh too much (bitmaps)*. It is also a case of memory bloat, because one part of the app uses much more memory than it needs.
 
-**The problem.** `assets/images/logo_gap_finder.png` and `assets/images/logo_sin_fondo.png` measured **1254 × 1254 px**. Decoded, each one takes 1254 × 1254 × 4 bytes ≈ **6.29 MB**, but they are drawn at 110 px (Welcome), 80 px (Match button) and 40 px (the bottom bar, which is always on screen). Together the two files weighed 1.17 MB inside the APK.
+**The problem.** `assets/images/logo_gap_finder.png` and `assets/images/logo_sin_fondo.png` measured **1254 × 1254 px**. Decoded, each one takes 1254 × 1254 × 4 bytes, about **6.29 MB**, but they are drawn at 110 px (Welcome), 80 px (Match button) and 40 px (the bottom bar, which is always on screen). Together the two files weighed 1.17 MB inside the APK.
 
-**The change.** (GapFinderFrontEnd-Dart PR #96)
-
-1. The files were resized to 3 times the biggest size they are drawn at (×3 is the density of the sharpest common phones), keeping the transparency: `logo_gap_finder.png` to 330 × 330 px and `logo_sin_fondo.png` to 240 × 240 px. The names and paths did not change.
-2. In the three places, the logo is decoded at the size it is drawn on that screen with `ResizeImage` (the same as `cacheWidth`). The same provider goes to the `Image` and to the measurement log, so the log measures what is painted.
+**The change.** (GapFinderFrontEnd-Dart PR #96) First, the files were resized to 3 times the biggest size they are drawn at, because ×3 is the density of the sharpest common phones. The transparency was kept, `logo_gap_finder.png` went to 330 × 330 px and `logo_sin_fondo.png` to 240 × 240 px, and the names and paths did not change. Second, in the three places the logo is decoded at the size it is drawn on that screen with `ResizeImage` (the same as `cacheWidth`). The same provider goes to the `Image` and to the measurement log, so the log measures what is painted.
 
 ```dart
 // bottom_nav.dart (the same in welcome_view.dart with 110 and in animated_match_button.dart with 80)
@@ -408,9 +413,9 @@ return Image(image: logo, fit: BoxFit.contain);
 
 A test (`logo_assets_size_test.dart`) fails if someone adds a logo bigger than these sizes again.
 
-**How we measured.** Without a session, we went through Welcome → Log In (Mateo) → home screen → Match tab. Each logo prints `[PERF][images] <logo> decoded WxH = X.XXMB` once, and the image cache is printed after Welcome, after Main and after Match. In each step we looked at DevTools Memory and checked on the screen that the logos look the same. The APK was built with `flutter build apk --release --analyze-size --target-platform android-arm64` and the result was opened in DevTools App Size.
+**How we measured.** Without a session, we went from Welcome to Log In (Mateo), then to the home screen and then to the Match tab. Each logo prints `[PERF][images] <logo> decoded WxH = X.XXMB` once, and the image cache is printed after Welcome, after Main and after Match. In each step we looked at DevTools Memory and checked on the screen that the logos look the same. The APK was built with `flutter build apk --release --analyze-size --target-platform android-arm64` and the result was opened in DevTools App Size.
 
-**Results.** The phone of the tests has a density of ×1.875, so the after sizes are 206, 150 and 75 px (on a ×3 phone they would be 330, 240 and 120 px).
+**Results.** The phone of the tests has a density of ×1.875, so the after sizes are 206, 150 and 75 px. On a ×3 phone they would be 330, 240 and 120 px.
 
 | Logo (where it is drawn) | Before (c1, c2, c3) | After (c1, c2, c3) | Improvement |
 |---|---|---|---|
@@ -418,11 +423,11 @@ A test (`logo_assets_size_test.dart`) fails if someone adds a logo bigger than t
 | `logo_sin_fondo.png` (Match button, 80 px) | 1254 × 1254 = 6.29 MB | 150 × 150 = 0.09 MB | 98.6 % |
 | `logo_sin_fondo.png` (bottom bar, 40 px) | 1254 × 1254 = 6.29 MB | 75 × 75 = 0.02 MB | 99.7 % |
 
-| Image cache (`imageCache`) | Before (c1 / c2 / c3) | After (c1 / c2 / c3) | Improvement |
+| Image cache (`imageCache`) | Before (c1, c2, c3) | After (c1, c2, c3) | Improvement |
 |---|---|---|---|
-| After Welcome | 0.0 / 0.0 / 0.0 MB | 0.0 / 0.0 / 0.0 MB | – |
-| After Main | 6.3 / 6.3 / 6.3 MB | 0.2 / 0.2 / 0.2 MB | 96.8 % |
-| After Match | **14.0 / 14.0 / 14.0 MB** | **0.2 / 0.2 / 0.2 MB** | **98.6 %** |
+| After Welcome | 0.0, 0.0, 0.0 MB | 0.0, 0.0, 0.0 MB | No change |
+| After Main | 6.3, 6.3, 6.3 MB | 0.2, 0.2, 0.2 MB | 96.8 % |
+| After Match | **14.0, 14.0, 14.0 MB** | **0.2, 0.2, 0.2 MB** | **98.6 %** |
 
 | APK (`--analyze-size`) | Before | After | Improvement |
 |---|---|---|---|
@@ -430,15 +435,15 @@ A test (`logo_assets_size_test.dart`) fails if someone adds a logo bigger than t
 | `logo_sin_fondo.png` | 372.4 KB | 23.6 KB | 93.7 % |
 | `assets/images` (total) | **1.1 MB** | **88.1 KB** | **92.3 %** |
 
-In DevTools Memory the total memory of the process (RSS) stays around 300 to 350 MB before and after, read from the chart. That is expected: the RSS includes the Flutter engine and the whole app, not only the images. The effect of this micro-optimization is measured where it can be seen clearly, in the decoded size of each logo and in the image cache.
+In DevTools Memory the total memory of the process (RSS) stays around 300 to 350 MB before and after, read from the chart. That is expected, because the RSS includes the Flutter engine and the whole app, not only the images. The effect of this micro-optimization is measured where it can be seen clearly, in the decoded size of each logo and in the image cache.
 
-Full lines of the 3 runs: [before](images/s4-sofia-m3-before-logs.txt) · [after](images/s4-sofia-m3-after-logs.txt).
+The full lines of the 3 runs are in [before](images/s4-sofia-m3-before-logs.txt) and [after](images/s4-sofia-m3-after-logs.txt).
 
-<table><tr><td align="center" valign="top"><a href="images/s4-sofia-m3-before-appsize.png"><img src="images/s4-sofia-m3-before-appsize.png" width="450"></a><br><sub><b>Image 18</b>: Before, App Size: assets/images weighs 1.1 MB (769.9 KB + 372.4 KB)</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-m3-before-appsize.png"><img src="images/s4-sofia-m3-before-appsize.png" width="450"></a><br><sub><b>Image 18</b>. Before, App Size with assets/images at 1.1 MB (769.9 KB and 372.4 KB)</sub></td></tr></table>
 
-The size of the APK after the change comes from the analysis file of the build (`--analyze-size`): [APK size before and after](images/s4-sofia-m3-apk-size.txt).
+The size of the APK after the change comes from the analysis file of the build (`--analyze-size`), in [APK size before and after](images/s4-sofia-m3-apk-size.txt).
 
-<table><tr><td align="center" valign="top"><a href="images/s4-match-header-entries.png"><img src="images/s4-match-header-entries.png" width="300"></a><br><sub><b>Image 19</b>: Before, the Match tab on the test phone with the 1254 × 1254 logos</sub></td><td align="center" valign="top"><a href="images/s4-sofia-m3-after-match.png"><img src="images/s4-sofia-m3-after-match.png" width="300"></a><br><sub><b>Image 20</b>: After, the Match tab with the logos of 240 × 240 decoded at the size they are drawn (Pixel 7 emulator): the button and the bottom bar look the same</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-match-header-entries.png"><img src="images/s4-match-header-entries.png" width="300"></a><br><sub><b>Image 19</b>. Before, the Match tab on the test phone with the 1254 × 1254 logos</sub></td><td align="center" valign="top"><a href="images/s4-sofia-m3-after-match.png"><img src="images/s4-sofia-m3-after-match.png" width="300"></a><br><sub><b>Image 20</b>. After, the Match tab with the 240 × 240 logos decoded at the size they are drawn (Pixel 7 emulator). The button and the bottom bar look the same</sub></td></tr></table>
 
 **Conclusion.** The logos no longer take about 6 MB each in memory. The bottom bar, which is always on screen, went from keeping an image of 6.29 MB to one of 0.02 MB, the APK is about 1 MB lighter and the app looks the same.
 
@@ -456,7 +461,7 @@ The size of the APK after the change comes from the analysis file of the build (
 
 #### 5.1.1 Strategies by person
 
-We used the same names as in Sprint 3 (the strategies of the Eventual Connectivity class, and the ones marked **(ours)** that we added for the actions of the student). The shared base from Sprint 3 (connection check, banner of each screen and the pending actions queue in SQLite) is used by the three new features, so a new screen only had to decide its strategy and register its action in the queue.
+We used the same names as in Sprint 3, which are the strategies of the Eventual Connectivity class and the ones marked **(ours)** that we added for the actions of the student. The shared base from Sprint 3 (connection check, banner of each screen and the pending actions queue in SQLite) is used by the three new features, so a new screen only had to decide its strategy and register its action in the queue.
 
 | Strategy | Sofía Morato (My matches) | Joel Niño (Chat) | Miguel Cabrera (Study mode) |
 |---|---|---|---|
@@ -464,7 +469,7 @@ We used the same names as in Sprint 3 (the strategies of the Eventual Connectivi
 | **Cached on network response** | Every history the back sends is saved | Every message the back sends is saved | Every list of periods the back sends is saved |
 | **Generic fallback** | Initials in the avatar, own message when nothing is saved | Own message when the chat has nothing saved | Own message when nothing is saved |
 | **Pending actions queue** (ours) | Rate a match | Send a message | Turn on or remove a study period |
-| **Paused check** (ours) | – | The 5 s polling stops without connection | – |
+| **Paused check** (ours) | None | The 5 s polling stops without connection | None |
 | **Optimistic action** (ours) | The rating shows at once as "Pendiente de enviar" | The bubble shows at once with a clock | The banner shows at once in the Match tab |
 
 #### 5.1.2 Why we chose each strategy
@@ -474,63 +479,63 @@ We used the same names as in Sprint 3 (the strategies of the Eventual Connectivi
 | Sofía | **Network falling back to cache** | History of matches | The history changes little, so the last saved copy is still useful with a bad signal. |
 | Sofía | **Pending actions queue** | Rate a match | A rating is done once and cannot be undone. The student should not wait for the network, and the rating must not be lost if the app closes. |
 | Joel | **Network falling back to cache** | Messages of a chat | The student needs to read the conversation even without a connection. |
-| Joel | **Pending actions queue** | Send a message | A message written without a connection is sent by itself when it returns. The `clientId` of each message makes a retry safe (the back answers 409 to a repeated one). |
+| Joel | **Pending actions queue** | Send a message | A message written without a connection is sent by itself when it returns. The `clientId` of each message makes a retry safe, because the back answers 409 to a repeated one. |
 | Joel | **Paused check** | Polling of the chat | Asking every 5 seconds without a connection would only fail and waste battery. |
 | Miguel | **Network falling back to cache** | Gaps and study periods | The periods are needed to know if the student is hidden, also without a connection. |
-| Miguel | **Pending actions queue** | Turn on or remove a period | The student usually turns study mode on in places without a good signal (library, classroom). The period must work at once and reach the back later. |
+| Miguel | **Pending actions queue** | Turn on or remove a period | The student usually turns study mode on in places without a good signal, like the library or a classroom. The period must work at once and reach the back later. |
 
-#### 5.1.3 Sofía Morato: My matches
+#### 5.1.3 Sofía Morato, My matches
 
 | Scenario | Screen | Strategy | What happens without a connection | Evidence |
 |---|---|---|---|---|
 | Open My matches with a saved history | My matches | **Network falling back to cache** | The history comes from memory, then SQLite, with the banner "Sin conexión · mostrando tus matches guardados" and the time of the last update. | Image 21 |
-| Open My matches with nothing saved | My matches | **Generic fallback** | "Sin conexión y aún no tenemos tus matches guardados" with Reintentar. | – |
+| Open My matches with nothing saved | My matches | **Generic fallback** | The screen says "Sin conexión y aún no tenemos tus matches guardados" with Reintentar. | |
 | Rate a finished match | Rating sheet | **Pending actions queue** | The rating goes to the queue with the key `match_rating:<userId>:<matchId>` and a message says "Sin conexión: tu calificación se enviará cuando vuelva el internet". The card shows the stars with "Pendiente de enviar" and the Calificar button is hidden, so it cannot be rated twice. | Image 22, Image 23 |
 | The connection returns | My matches | **Pending actions queue** | The queue sends the rating, the message "Tu calificación se envió" appears and the screen reloads with the rating of the other student if they already rated. | Image 24 |
-| The back answers 409 (already rated) | – | **Pending actions queue** | It counts as sent: the rating already exists on the back. | – |
-| The back refuses the rating | My matches | **Pending actions queue** | "No se pudo enviar tu calificación: <reason>" and the match goes back to Por calificar. | – |
-| The student closes the sheet while writing | Rating sheet | Local draft | The stars and the comment are kept as a draft in Hive and come back when the sheet is opened again. The draft is deleted when the rating is sent. | – |
+| The back answers 409 (already rated) | None | **Pending actions queue** | It counts as sent, because the rating already exists on the back. | |
+| The back refuses the rating | My matches | **Pending actions queue** | The screen says "No se pudo enviar tu calificación" with the reason, and the match goes back to Por calificar. | |
+| The student closes the sheet while writing | Rating sheet | Local draft | The stars and the comment are kept as a draft in Hive and come back when the sheet is opened again. The draft is deleted when the rating is sent. | |
 
 **Evidence**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-sofia-EC1.png"><img src="images/s4-sofia-EC1.png" width="300"></a><br><sub><b>Image 21</b>: My matches without connection: the saved history with "Sin conexión · mostrando tus matches guardados · actualizado a las 19:57"</sub></td><td align="center" valign="top"><a href="images/s4-sofia-EC2.png"><img src="images/s4-sofia-EC2.png" width="300"></a><br><sub><b>Image 22</b>: Rating sheet without connection: "Sin conexión: tu calificación se enviará cuando vuelva el internet"</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-EC1.png"><img src="images/s4-sofia-EC1.png" width="300"></a><br><sub><b>Image 21</b>. My matches without connection, with the saved history and "Sin conexión · mostrando tus matches guardados · actualizado a las 19:57"</sub></td><td align="center" valign="top"><a href="images/s4-sofia-EC2.png"><img src="images/s4-sofia-EC2.png" width="300"></a><br><sub><b>Image 22</b>. Rating sheet without connection, with the warning that the rating will be sent when the internet comes back</sub></td></tr></table>
 
-<table><tr><td align="center" valign="top"><a href="images/s4-sofia-EC3.png"><img src="images/s4-sofia-EC3.png" width="300"></a><br><sub><b>Image 23</b>: The rating made without connection: 5 stars and "Pendiente de enviar" (the Calificar button is gone)</sub></td><td align="center" valign="top"><a href="images/s4-sofia-EC4.png"><img src="images/s4-sofia-EC4.png" width="300"></a><br><sub><b>Image 24</b>: The connection came back: the same rating was sent by itself and "Pendiente de enviar" is gone</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-sofia-EC3.png"><img src="images/s4-sofia-EC3.png" width="300"></a><br><sub><b>Image 23</b>. The rating made without connection, with 5 stars and "Pendiente de enviar" (the Calificar button is gone)</sub></td><td align="center" valign="top"><a href="images/s4-sofia-EC4.png"><img src="images/s4-sofia-EC4.png" width="300"></a><br><sub><b>Image 24</b>. The connection came back and the same rating was sent by itself, so "Pendiente de enviar" is gone</sub></td></tr></table>
 
-**Rationale.** The history is read many times and changes only when a match ends or someone rates, so a saved copy is enough without a connection. A rating is something the student decides once, so it goes to the queue that already existed from Sprint 3, it is shown at once as pending and it cannot be repeated. A 409 is treated as sent because it only means the first try arrived and the answer was lost.
+**Rationale.** The history is read many times and changes only when a match ends or someone rates, so a saved copy is enough without a connection. A rating is something the student decides once, so it goes to the queue that already existed from Sprint 3, it is shown at once as pending and it cannot be repeated. A 409 is treated as sent because it only means that the first try arrived and the answer was lost.
 
-#### 5.1.4 Joel Niño: Chat
+#### 5.1.4 Joel Niño, Chat
 
 | Scenario | Screen | Strategy | What happens without a connection | Evidence |
 |---|---|---|---|---|
 | Open a chat | Chat | **Network falling back to cache** | The messages saved in SQLite are shown with the banner "No connection · showing saved messages. New ones go out when you're back online". | Image 25 |
-| Open a chat with nothing saved | Chat | **Generic fallback** | "No connection and no saved messages with <name> yet." | – |
+| Open a chat with nothing saved | Chat | **Generic fallback** | The screen says "No connection and no saved messages with <name> yet." | |
 | Send a message | Chat | **Pending actions queue** | The message gets a `clientId`, is saved in SQLite as pending, the bubble shows a clock and the action goes to the queue with the key `chat_message:<userId>:<clientId>`. A message says "No connection: your message will be sent when you're back online". | Image 25 |
 | The connection returns | Chat | **Pending actions queue** | The queue sends the message and the bubble changes to sent (✓). | Image 26 |
-| The back refuses a message | Chat | **Pending actions queue** | The bubble changes to failed (⚠) and shows the reason with a Retry button. | – |
-| The same message arrives twice | – | **Pending actions queue** | The back answers 409 for a repeated `clientId`, which counts as sent, so the message is never stored twice. | – |
-| New messages while the chat is open | Chat | **Paused check** | The app asks for the messages after the last one it has every 5 seconds, only while the chat is open and online. Without a connection it stops and starts again when the connection returns. | – |
+| The back refuses a message | Chat | **Pending actions queue** | The bubble changes to failed (⚠) and shows the reason with a Retry button. | |
+| The same message arrives twice | None | **Pending actions queue** | The back answers 409 for a repeated `clientId`, which counts as sent, so the message is never stored twice. | |
+| New messages while the chat is open | Chat | **Paused check** | The app asks for the messages after the last one it has every 5 seconds, only while the chat is open and online. Without a connection it stops, and it starts again when the connection returns. | |
 
 **Evidence**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-joel-EC1.png"><img src="images/s4-joel-EC1.png" width="300"></a><br><sub><b>Image 25</b>: Chat without connection: banner, the two saved messages and the new one with the clock (pending)</sub></td><td align="center" valign="top"><a href="images/s4-joel-EC2.png"><img src="images/s4-joel-EC2.png" width="300"></a><br><sub><b>Image 26</b>: The connection came back: "Te escribo sin internet" was sent by itself and shows ✓</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-joel-EC1.png"><img src="images/s4-joel-EC1.png" width="300"></a><br><sub><b>Image 25</b>. Chat without connection, with the banner, the two saved messages and the new one with the clock (pending)</sub></td><td align="center" valign="top"><a href="images/s4-joel-EC2.png"><img src="images/s4-joel-EC2.png" width="300"></a><br><sub><b>Image 26</b>. The connection came back and "Te escribo sin internet" was sent by itself, so it shows ✓</sub></td></tr></table>
 
-**Rationale.** A chat must be readable without a connection, and a message that the student wrote must not be lost. Each message has its own key in the queue, so many messages wait in order and each one is sent once. The polling is a feature of the chat, not a multi-threading strategy, and it stops when there is no connection because every request would fail.
+**Rationale.** A chat must be readable without a connection, and a message that the student wrote must not be lost. Each message has its own key in the queue, so many messages wait in order and each one is sent once. The polling is a feature of the chat and not a multi-threading strategy, and it stops when there is no connection because every request would fail.
 
-#### 5.1.5 Miguel Cabrera: Study mode
+#### 5.1.5 Miguel Cabrera, Study mode
 
 | Scenario | Screen | Strategy | What happens without a connection | Evidence |
 |---|---|---|---|---|
 | Open study mode | Study mode | **Network falling back to cache** | The gaps and periods saved in SQLite are shown with the banner "Sin conexión · tus cambios se enviarán cuando vuelva". | Image 27 |
 | Turn on study mode | Study mode | **Pending actions queue** | The period is saved with `synced = 0`, applied at once and queued with the key `study_mode:<userId>:<clientId>`. The message says "Se sincronizará al volver la conexión" and the period shows "Pendiente de enviar". | Image 27 |
-| Remove a period that never reached the back | Study mode | **Pending actions queue** | The pending POST is cancelled and the period is deleted from the phone, so nothing is sent. | – |
-| Remove a period that is already on the back | Study mode | **Pending actions queue** | A DELETE is queued and sent when the connection returns. | – |
+| Remove a period that never reached the back | Study mode | **Pending actions queue** | The pending POST is cancelled and the period is deleted from the phone, so nothing is sent. | |
+| Remove a period that is already on the back | Study mode | **Pending actions queue** | A DELETE is queued and sent when the connection returns. | |
 | See the Match tab while studying | Match | **Network falling back to cache** | The banner "Modo estudio activo hasta HH:mm — no apareces en matches" comes from the saved periods. The Match tab also shows "Quita el modo estudio para buscar un match", and without a connection "Buscar un match necesita conexión". | Image 28 |
 | The connection returns | Study mode | **Pending actions queue** | The queue sends the periods and the screen reloads from the back. | Image 29 |
 
 **Evidence**
 
-<table><tr><td align="center" valign="top"><a href="images/s4-miguel-EC1.png"><img src="images/s4-miguel-EC1.png" width="300"></a><br><sub><b>Image 27</b>: Study mode turned on without connection (30 min): countdown, period "Pendiente de enviar" and "Se sincronizará al volver la conexión"</sub></td><td align="center" valign="top"><a href="images/s4-miguel-EC2.png"><img src="images/s4-miguel-EC2.png" width="300"></a><br><sub><b>Image 28</b>: Match tab without connection: "Modo estudio activo hasta 20:58 — no apareces en matches" and the search turned off</sub></td><td align="center" valign="top"><a href="images/s4-miguel-EC3.png"><img src="images/s4-miguel-EC3.png" width="300"></a><br><sub><b>Image 29</b>: The connection came back: the period was sent and "Pendiente de enviar" is gone</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="images/s4-miguel-EC1.png"><img src="images/s4-miguel-EC1.png" width="300"></a><br><sub><b>Image 27</b>. Study mode turned on without connection (30 min), with the countdown, the period in "Pendiente de enviar" and "Se sincronizará al volver la conexión"</sub></td><td align="center" valign="top"><a href="images/s4-miguel-EC2.png"><img src="images/s4-miguel-EC2.png" width="300"></a><br><sub><b>Image 28</b>. Match tab without connection, with the study mode banner and the search turned off</sub></td><td align="center" valign="top"><a href="images/s4-miguel-EC3.png"><img src="images/s4-miguel-EC3.png" width="300"></a><br><sub><b>Image 29</b>. The connection came back and the period was sent, so "Pendiente de enviar" is gone</sub></td></tr></table>
 
 **Rationale.** Study mode has to work at the moment the student turns it on, even with a bad signal. For that reason it is applied on the phone first and sent later. Removing a period that never left the phone cancels both actions, so the back does not receive a period that was already removed.
 
@@ -562,7 +567,7 @@ We used the same names as in Sprint 3 (the strategies of the Eventual Connectivi
 | Storage | Where | Why |
 |---|---|---|
 | **SQLite** | History of matches, messages, study periods | They are lists of rows per student that are read in order, replaced or updated one by one and must survive when the app closes. A table with `user_id` keeps two accounts on the same phone apart. |
-| **Hive** | Draft of a rating | It is a small value per match that is written on every change of the sheet. A key-value box is simpler and faster than a table for that. |
+| **Hive** | Draft of a rating | It is a small value per match that is written on every change of the sheet. A key value box is simpler and faster than a table for that. |
 | **SharedPreferences** | Preferred duration | It is one number per student. |
 
 #### 6.1.3 General design
@@ -585,12 +590,12 @@ Each person created their tables in their own module with `CREATE TABLE IF NOT E
 
 | Member | Tool | Where | What it does |
 |---|---|---|---|
-| Sofía Morato | **Isolate** (`Isolate.run`) | `processMatchHistory` in `lib/viewmodels/match/match_history_processing.dart` | Parses the JSON of the history, sorts the matches from the newest, groups them in to rate and rated, and calculates the average rating received and how many are left to rate, out of the UI thread. |
-| Sofía Morato | **Future.wait** + guard `_loadSeq` | `MyMatchesViewModel` | Loads the history and the ratings waiting in the queue at the same time. The guard ignores an old answer if a newer load already started. |
-| Joel Niño | **Isolate** (`compute`) | `mergeChatMessages` in `lib/viewmodels/friends/chat_processing.dart` | Parses the JSON of the new messages, joins them with the saved ones, removes the repeated ones by `clientId` and sorts them, out of the UI thread. |
-| Joel Niño | **Future with handlers** (`then` / `catchError` / `whenComplete`) | Sending a message in `ChatViewModel` | The message is sent without blocking the screen, and each handler sets the state of the bubble (sent, pending in the queue or failed). |
-| Miguel Cabrera | **Isolate** (`Isolate.run`) | `buildStudyPlan` in `lib/viewmodels/match/study_plan_processing.dart` | Sorts the periods, joins the ones that overlap (sweep) and crosses them with the gaps of the week to know which gaps are hidden and until when. |
-| Miguel Cabrera | **Future.wait** with handlers | `StudyModeViewModel` | Asks the back for the gaps of the week and the study periods at the same time and handles the answer with `then` / `catchError` / `whenComplete`. |
+| Sofía Morato | **Isolate** (`Isolate.run`) | `processMatchHistory` in `lib/viewmodels/match/match_history_processing.dart` | It parses the JSON of the history, sorts the matches from the newest, groups them in to rate and rated, and calculates the average rating received and how many are left to rate, out of the UI thread. |
+| Sofía Morato | **Future.wait** and the guard `_loadSeq` | `MyMatchesViewModel` | It loads the history and the ratings waiting in the queue at the same time. The guard ignores an old answer if a newer load already started. |
+| Joel Niño | **Isolate** (`compute`) | `mergeChatMessages` in `lib/viewmodels/friends/chat_processing.dart` | It parses the JSON of the new messages, joins them with the saved ones, removes the repeated ones by `clientId` and sorts them, out of the UI thread. |
+| Joel Niño | **Future with handlers** (`then`, `catchError` and `whenComplete`) | Sending a message in `ChatViewModel` | The message is sent without blocking the screen, and each handler sets the state of the bubble (sent, pending in the queue or failed). |
+| Miguel Cabrera | **Isolate** (`Isolate.run`) | `buildStudyPlan` in `lib/viewmodels/match/study_plan_processing.dart` | It sorts the periods, joins the ones that overlap (sweep) and crosses them with the gaps of the week to know which gaps are hidden and until when. |
+| Miguel Cabrera | **Future.wait** with handlers | `StudyModeViewModel` | It asks the back for the gaps of the week and the study periods at the same time and handles the answer with `then`, `catchError` and `whenComplete`. |
 
 The timers of the app (the 5 s polling of the chat and the countdown of study mode) run on the same thread as the UI, so we do not present them as multi-threading.
 
@@ -620,9 +625,9 @@ All three use the LRU cache with an expiry policy from Sprint 3 (`lib/core/cache
 
 | Member | What is cached | Key | Maximum entries | Expiry policy | Cleared when |
 |---|---|---|---|---|---|
-| Sofía Morato | History of matches | user id | 4 | `ValueBasedExpiry`: 1 minute if there is an ACCEPTED match, 10 minutes if not | Logout (`clearHistoryCache`) |
+| Sofía Morato | History of matches | user id | 4 | `ValueBasedExpiry`, 1 minute if there is an ACCEPTED match and 10 minutes if not | Logout (`clearHistoryCache`) |
 | Joel Niño | Messages of a chat | friend id | 10 | `SlidingExpiry` of 5 minutes (every read starts the time again) | Logout |
-| Miguel Cabrera | Study periods, shared by the study screen and the Match tab | user id | 4 | `ValueBasedExpiry`: expires at the nearest end time of the periods, or after 5 minutes if there are none | Logout |
+| Miguel Cabrera | Study periods, shared by the study screen and the Match tab | user id | 4 | `ValueBasedExpiry`, it expires at the nearest end time of the periods, or after 5 minutes if there are none | Logout |
 
 The order to find the data is memory, then SQLite, then the network. Sofía also uses `CachedAvatar` (disk cache of images from Sprint 3) for the photos of the other students in My matches.
 
@@ -631,8 +636,8 @@ The order to find the data is memory, then SQLite, then the network. Sofía also
 | Cache | Why |
 |---|---|
 | History of matches | An ACCEPTED match is about to become COMPLETED and ratable, so the history is trusted for only 1 minute. If no match is in progress, the history changes only when the student rates, so 10 minutes avoids repeated requests while the student moves between tabs. |
-| Messages of a chat | A student talks with a few friends at a time, so 10 chats are enough. The sliding time keeps the open chat in memory and drops one not read for 5 minutes. Opening a chat again is instant. |
-| Study periods | The data is valid exactly until a period ends, so the entry expires at that moment. The next read then asks again and both screens (study mode and the Match banner) update by themselves. |
+| Messages of a chat | A student talks with a few friends at a time, so 10 chats are enough. The sliding time keeps the open chat in memory and drops one that was not read for 5 minutes. Opening a chat again is instant. |
+| Study periods | The data is valid exactly until a period ends, so the entry expires at that moment. The next read asks again and both screens (study mode and the Match banner) update by themselves. |
 
 ### 8.2 Kotlin
 
@@ -644,22 +649,22 @@ The order to find the data is memory, then SQLite, then the network. Sofía also
 
 ## 9. Ethics Video
 
-**Video link:**
+**Video link**
 
 ---
 
 ## 10. Repository Evidence and Collaboration
 
-**Sofía Morato, Joel Niño and Miguel Cabrera.** In Sprint 4 we kept one branch per topic, named `Sprint4-{Member}-{Topic}-{FRONT or BACK}`. Each person first did the backend of their feature, then the front, then the BQ and at the end the micro-optimization. Before the micro-optimizations, the measurement logs went to `main` in their own branch (`Sprint4-Grupal-Logs-BEFORE-MicroOptimization`), so the three of us measured the before on the same code. Every branch reached `main` through a pull request that a teammate other than the author merged:
+**Sofía Morato, Joel Niño and Miguel Cabrera.** In Sprint 4 we kept one branch per topic, named `Sprint4-{Member}-{Topic}-{FRONT or BACK}`. Each person first did the backend of their feature, then the front, then the BQ and at the end the micro-optimization. Before the micro-optimizations, the measurement logs went to `main` in their own branch (`Sprint4-Grupal-Logs-BEFORE-MicroOptimization`), so the three of us measured the before on the same code. Every branch reached `main` through a pull request that a teammate other than the author merged.
 
 | Member | Backend pull requests | Flutter pull requests | Merged by |
 |---|---|---|---|
 | Sofía Morato | #109 My matches, #112 BQ 13 | #92 My matches, #96 micro-optimization | Miguel Cabrera |
-| Joel Niño | #107 login fix, #108 chat, #110 numbering of the BQs, #111 BQ 14 | #90 bug fixes, #91 chat, #94 measurement logs, #95 micro-optimization, #98 chat design like the Kotlin app | Sofía Morato |
+| Joel Niño | #107 login fix, #108 chat, #110 numbering of the BQs, #111 BQ 14 | #90 bug fixes, #91 chat, #94 measurement logs, #95 micro-optimization, #98 chat design like the Kotlin app | Sofía Morato (#107 by Miguel Cabrera) |
 | Miguel Cabrera | #113 study mode, #114 BQ 15 | #93 study mode, #97 micro-optimization | Joel Niño |
 
-In total, 9 pull requests in the Flutter repository (#90 to #98) and 8 in the backend (#107 to #114) for our part of the sprint. Each pull request describes what it adds and its main files.
+In total there are 9 pull requests in the Flutter repository (#90 to #98) and 8 in the backend (#107 to #114) for our part of the sprint. Each pull request describes what it adds and its main files.
 
-**Sofía Arias:**
+**Sofía Arias**
 
-**Daniela Martínez:**
+**Daniela Martínez**
