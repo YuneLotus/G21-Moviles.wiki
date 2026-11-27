@@ -40,7 +40,7 @@ Sections 1 to 3 give the whole picture of the app, with every functionality, the
 | Backend | [GapFinderBackend](https://github.com/GapFinder-Group21/GapFinderBackend) |
 | Frontend (Flutter / Dart) | [GapFinderFrontEnd-Dart](https://github.com/GapFinder-Group21/GapFinderFrontEnd-Dart) |
 | Frontend (Kotlin) | [front-kotlin](https://github.com/GapFinder-Group21/front-kotlin) |
-| Kanban boards | [Backend board](https://github.com/orgs/GapFinder-Group21/projects/8) · [Dart board](https://github.com/orgs/GapFinder-Group21/projects/7) · [Kotlin board](https://github.com/orgs/GapFinder-Group21/projects/9) |
+| Kanban boards | [Backend board](https://github.com/orgs/GapFinder-Group21/projects/13) · [Dart board](https://github.com/orgs/GapFinder-Group21/projects/12) · [Kotlin board](https://github.com/orgs/GapFinder-Group21/projects/9) |
 
 ---
 
