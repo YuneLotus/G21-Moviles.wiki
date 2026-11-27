@@ -164,44 +164,103 @@ The captures are from the demo server, whose data comes from the seed students. 
 
 ## 3. Value Proposition
 
-### 3.1 What we promised
+This section shows that the value proposition is delivered with four kinds of evidence, which are the features that the app has (3.2), the answers of the business questions (3.3), the data that the app collects (3.4) and the revenue model that this data supports (3.5). At the end we compare the first value proposition with the final app (3.6).
 
-In Sprint 1 we wrote that the obstacle for a student who spends a gap alone is not that there is nobody nearby. The obstacle is that **nobody knows who else is free**, and that reaching out first carries the risk of being ignored. Gap promised to make availability visible without anyone asking, to let the student join a plan instead of approaching a person, to give every meeting a built in ending, and to make sure that a gap with no match still ends with something worth doing. The revenue model was an institutional license paid by the university (with aggregated evidence of when and where students are free), promoted activities for student organizations inside the suggestions, and an optional premium tier that never blocks a match.
+### 3.1 The value proposition of Sprint 1
 
-### 3.2 How the implemented app delivers it
+> For college students who feel disconnected and waste their free hours on campus, our app is the most spontaneous way to connect and socialize in real time. Unlike manually coordinating by chaotic WhatsApp chats or sharing schedule captures, our app automatically synchronizes schedules and suggests micro-encounters in seconds based on mutual interests and location.
 
-| Promise (Sprint 1) | What the app does now | Functionalities | BQs that measure it |
+In Sprint 1 we also wrote that the obstacle for a student who spends a gap alone is not that there is nobody nearby. The obstacle is that **nobody knows who else is free**, and that reaching out first carries the risk of being ignored. From that we took six promises, and the rest of this section checks each one.
+
+| # | Promise | Where it comes from |
+|---|---|---|
+| P1 | Make availability visible without anyone asking | "automatically synchronizes schedules", "nobody knows who else is free" |
+| P2 | Suggest encounters by interests and location | "suggests micro-encounters in seconds based on mutual interests and location" |
+| P3 | Lower the risk of reaching out first | "reaching out first carries the risk of being ignored" |
+| P4 | Coordinate without chaotic group chats | "unlike manually coordinating by chaotic WhatsApp chats" |
+| P5 | Give every meeting a clear ending and make sure that a free gap is never wasted | "waste their free hours on campus" |
+| P6 | Work in real time on campus, where the signal comes and goes | "in real time" |
+
+The revenue model of Sprint 1 had three sources. An institutional license paid by the university (with aggregated evidence of when and where students are free), promoted activities for student organizations inside the suggestions, and an optional premium tier that never blocks a match.
+
+### 3.2 Evidence from the implemented features
+
+Every promise has at least two functionalities of section 1.1 that deliver it in the app.
+
+| Promise | Functionalities | What the student can do now |
+|---|---|---|
+| P1 Availability without asking | 3 Class schedule, 4 Google Calendar import, 5 Weekly gaps, 12 Nearby friends alert | The student types the schedule once or imports it from Google Calendar, and every Sunday the backend creates the free gaps of the next week. Nobody has to share a capture of their schedule or ask in a group who is free. |
+| P2 Encounters by interests and location | 2 Interests, 6 Matching, 10 Building detection, 15 Favorite building and recommended Open Tables, 19 Favorite activity | From a gap the student finds someone free at the same time by career, interests or effort. The app knows the building the student is in and recommends Open Tables where they spend their free time. |
+| P3 Lower the risk of reaching out | 13 Open Tables, 7 Match responses, 24 Study mode | With an Open Table the student joins an activity instead of asking a person. With study mode, the people who appear in a search are the ones who want company, so a request is less likely to be ignored. |
+| P4 Coordinate without group chats | 8 Friends, 23 Chat with friends | Two friends agree on the place and the time inside the app, next to their gap. |
+| P5 A clear ending and no wasted gap | 7 Matches completed automatically, 22 My matches and ratings, 20 Reminders at the usual time | Matches and Open Tables end with the gap, and the student rates the match after it. If there is no match, the reminder arrives at the time the student usually opens the app and the recommendations suggest a plan. |
+| P6 Real time with a weak signal | 12 Nearby friends alert, 18 Use without a connection, 23 Chat | The alert appears when the student enters another building, the chat brings new messages every 5 seconds, and every screen shows what was saved while every action waits in a queue until the connection returns. |
+
+### 3.3 Evidence from the business questions
+
+The BQs check that the promises happen and tell the team what to change when they do not. The numbers below come from `GET /analytics/dashboard` of the demo server, queried on November 26, 2026. The demo server has the data of the seed students (about 200 students, more than 5800 gaps, 3785 matches and 344 Open Tables) and of our tests, so the numbers show that every question already has an answer with the data of the app. With real students the same queries give the real answer.
+
+| Promise | BQ | What the answer shows now | What the team does with it |
 |---|---|---|---|
-| Make availability visible without asking | The gaps are created from the schedule (manual or Google Calendar), and the match search finds who is free at the same time. Nobody has to share a capture of their schedule or ask in a group chat. | 3, 4, 5, 6, 7 | 4, 8 |
-| Join a plan instead of approaching a person | Open Tables let a student mark that they are open to company, and others join the activity. The wizard preselects the favorite activity and asks for a photo. | 13, 15, 17, 19 | 2, 5, 7, 14 |
-| A meeting with a built in ending | Matches and Open Tables end with the gap and are completed automatically. In Sprint 4 the student rates the finished match, so the meeting has a clear close. | 7, 13, 22 | 13 |
-| A gap without a match still has something to do | The app recommends Open Tables in the favorite building, shows nearby friends when the student enters a building, and sends reminders at the time the student usually opens the app. | 12, 15, 20 | 3, 9, 11, 12 |
-| Coordinate without chaotic group chats | In Sprint 4 the student talks with a friend inside the app, next to their gap, instead of moving to WhatsApp. | 23 | 17 |
-| The student controls when they are visible | In Sprint 4, study mode hides the student from matches and from nearby friends for the time they choose. | 24 | 15 |
-| The app works on campus, where the signal comes and goes | Every screen shows what was saved, and every action waits in a queue until the connection returns. | 18 | 17 |
+| P1 | 9 Where students are free | Aulas is the building where the most students have gaps (87 students and 137 gaps), followed by Bobo (80 and 121). | These are the buildings where an Open Table or a promoted activity has the most people around. |
+| P1 | 4 Match coverage by gap duration | Between 43.3 % (gaps of 2 to 3 hours) and 50.5 % (gaps of 1 to 2 hours) of the free minutes of each range have a match. | The gaps of 2 to 3 hours are where the match search has to improve first. |
+| P2 | 11 Interests of the largest free groups | Music has 48 students free at the same time and Studying has 42. | An Open Table of those interests at that moment has people to join it. |
+| P2 | 5 and 7 Activities chosen and never chosen | 10 of the 49 activities were never chosen when creating an Open Table. | The wizard preselects the favorite activity, and the unused ones are candidates to change or to promote. |
+| P2 | 14 Empty Open Tables with and without a photo | 89.5 % of the 19 tables with a photo ended empty, against 20.3 % of the 325 without a photo. | With so few tables with a photo there is no proof that the photo helps, so it stays optional. |
+| P3 | 8 Rejected requests by score range | Only 8.3 % to 11.5 % of the match requests are rejected in each score range. | About 9 out of 10 requests are not rejected, which answers the fear of reaching out first that we described in Sprint 1. |
+| P3 | 6 Matches or Open Tables | 88.7 % of the matches and 75.9 % of the Open Tables end completed. | Most encounters that start in the app do happen, and matches are the method that works best. |
+| P3 | 2 Step where the wizard is left | Participants is the step where students leave the most (23.9 % of the ones who reach it). | That step is the first one to simplify. |
+| P3 | 15 Study mode by gap duration | The demo database was created before study mode existed, so every range shows 0 %. | With real use it says in which gaps study mode is used and if it stays. |
+| P4, P6 | 17 Delivery time of a chat message | A message that goes out at once reaches the server in a median of 203 ms. A message written without a connection arrives a median of 1.3 s after the connection returns. | The chat works in real time online, and a message written offline is not lost. |
+| P5 | 13 Ratings by number of stars | Of 12 ratings, 4 and 5 stars together are 66.7 %, and 1 and 2 stars are 16.7 %. | It is below the 30 % rule, so the matching algorithm does not need to change for now. |
+| P5 | 16 Rating by compatibility score | The range of 50 to 100 points has the best average of the ranges with more than two ratings (3.6 stars). | The score of the match is compared with the opinion of the students. |
+| P5 | 3 Time to open the app after a gap starts | The most common time is 0 to 5 minutes and the average is 16.6 minutes. | The reminder of each gap is sent at the usual time of each student. |
+| P5 | 12 Interests with many students and few tables | Creative writing has 51 interested students and no Open Table, and Photography has 68 students and only 2 tables. | These are the activities that a student organization can promote. |
+| P6 | 1 Location updates per hour | The median is 1 update per hour for each student inside a building. | The app finds the building without flooding the backend with location updates. |
 
-**Revenue model and collected data.** The app now collects the data that each revenue source needs, and the BQs already turn it into answers.
+### 3.4 Collected data
 
-| Revenue source (Sprint 1) | Data the app collects | BQs that produce the answer |
+Each functionality saves the data that a promise or a revenue source needs. The data is used in aggregate by the BQs, and no BQ shows the data of one student to another.
+
+| Data | Collected by | Used by the BQs |
 |---|---|---|
-| Institutional license (university, Bienestar) | Schedules and gaps, buildings where students spend their gaps, matches with and without success, careers and semesters | 9 (where students are free), 10 (careers and semesters with unmatched free time), 4 (gap durations without a match) |
-| Promoted activities for student organizations | Interests, Open Tables with their activity, photo and participants | 11 and 12 (interests with large free groups and few tables), 7 (activities nobody chooses), 14 (tables that end empty) |
-| Optional premium tier | Match history and ratings | 13 and 16 (how good the matches are) |
+| Class schedules and weekly gaps | 3, 4, 5 | 4, 9, 10, 11, 15 |
+| Building of the student and location updates | 10, 12 | 1, 9 |
+| Matches, requests, scores and their state | 6, 7 | 4, 6, 8, 10, 16 |
+| Open Tables, their activity, photo and participants | 13, 17, 19 | 2, 5, 6, 7, 12, 14 |
+| Steps where the Open Table wizard was left | 14 | 2 |
+| Interests of each student | 2 | 11, 12 |
+| Time when the app is opened after a gap starts | 20 | 3 |
+| Ratings of the matches | 22 | 13, 16 |
+| Chat messages and their delivery time | 23 | 17 |
+| Study periods | 24 | 15 |
 
-The BQs use the data in aggregate. A student sees the rating of the other student only after rating, and study mode lets a student stop being visible. This keeps the trust that the Sprint 1 model depends on.
+### 3.5 Revenue model supported by the data
 
-### 3.3 First value proposition compared with the final app
+| Revenue source (Sprint 1) | What the buyer needs | Data and BQs that give it | Example of the answer today |
+|---|---|---|---|
+| Institutional license (university, Bienestar) | Know where and when students are free, and which students spend their free time alone | Gaps, buildings and matches. BQ 9, BQ 10 and BQ 4 | In the demo data the 2 students of Business Administration in semester 12 have 100 % of their free time without a match, which is the group that Bienestar would reach first. |
+| Promoted activities for student organizations | Know which activities have demand and no offer | Interests, Open Tables and activities. BQ 11, BQ 12, BQ 7 and BQ 14 | Creative writing has 51 interested students and no Open Table, so a writing club would pay to appear there. |
+| Optional premium tier | Proof that the matches are good, to offer better matches without blocking anyone | Ratings and scores. BQ 13, BQ 16 and BQ 8 | 66.7 % of the ratings have 4 or 5 stars and about 9 out of 10 requests are not rejected. |
 
-| Sprint 1 idea | Final implementation | What changed and why |
+The trust that the three sources depend on is kept by design. The BQs only use aggregated data, a student sees the rating of the other student only after rating, the chat only works between accepted friends and study mode lets a student stop being visible.
+
+### 3.6 First value proposition compared with the final app
+
+| Sprint 1 idea | Final implementation | Kept, changed or added |
 |---|---|---|
-| Accounts verified with the institutional email | Accounts with email and password, with a session kept by a refresh token | We did not build the institutional email verification. For that reason Sprint 1 BQ 2 was replaced in Sprint 3. |
-| Availability published only to the audience the student chooses | Study mode hides the student for a time or for a whole gap | There is no audience selection (friends, career, everyone). Study mode covers the main need, which is to stop being visible when the student does not want company. |
-| Personalized icebreakers | Matching by career, interests or effort | The search can prioritize what the two students have in common, but the app does not write an icebreaker. |
-| Notifications adapted to the sound around the student | Dark and light mode with the light sensor | The context aware feature we built reads the ambient light instead of the sound. |
-| Coordination outside the app (WhatsApp) | Chat with friends inside the app | The chat closes the last step that still made the student leave the app. |
-| Activities learned over time | Favorite building, favorite activity and reminders at the usual time | These are the learned parts that our data allows. |
+| Automatically synchronize schedules | Manual schedule and import from Google Calendar, with the gaps created every week | **Kept.** We only import from Google Calendar, which is why Sprint 1 BQ 1 about calendar providers was not built. |
+| Suggest micro encounters by interests and location | Matching by career, interests or effort, recommended Open Tables in the favorite building and the nearby friends alert | **Kept.** |
+| Spontaneous and in real time | Nearby friends alert when the student enters a building, chat with new messages every 5 seconds and use without a connection | **Kept and extended.** The use without a connection was not in Sprint 1, and it is what makes real time possible on a campus with a weak signal. |
+| Unlike chaotic WhatsApp chats | Chat with friends inside the app (Sprint 4) | **Added in Sprint 4.** It closes the last step that still made the student leave the app. |
+| A meeting with a built in ending | Matches completed automatically and ratings of each match (Sprint 4) | **Kept and extended.** The rating gives the meeting a close and gives the team the opinion of the students. |
+| Availability published only to the audience the student chooses | Study mode hides the student for a time or for a whole gap (Sprint 4) | **Changed.** There is no audience selection (friends, career, everyone). Study mode covers the main need, which is to stop being visible when the student does not want company. |
+| Accounts verified with the institutional email | Accounts with email and password, with a session kept by a refresh token | **Changed.** We did not build the institutional email verification, so Sprint 1 BQ 2 was replaced in Sprint 3. |
+| Personalized icebreakers | Matching that prioritizes what the two students have in common | **Changed.** The app does not write an icebreaker. |
+| Notifications adapted to the sound around the student | Dark and light mode with the light sensor | **Changed.** The context aware feature reads the ambient light instead of the sound. |
+| Activities learned over time | Favorite building, favorite activity and reminders at the usual time | **Kept in a simpler form.** These are the learned parts that our data allows. |
 
-The core promise is delivered. A student sees who is free now, can join a plan without a personal request, and has something to do when there is no match. The Sprint 4 features close the loop of a meeting, because the student can talk before it, rate it after it and decide when to be visible. Section 4 explains each one, why we chose it and the value it adds.
+The core of the value proposition is delivered. A student sees who is free without asking, finds someone by interests and location, can join a plan without a personal request and has something to do when there is no match. The BQs show that these things happen, about 9 out of 10 match requests are not rejected and 88.7 % of the matches end completed. The data that the app collects already answers what each revenue source needs. The changes from Sprint 1 are in the parts that our data or our time did not allow (institutional email, audience selection, icebreakers and sound), and each one was replaced by a simpler feature that covers the same need. The Sprint 4 features close the loop of a meeting, because the student can talk before it, rate it after it and decide when to be visible. Section 4 explains each one, why we chose it and the value it adds.
 
 ---
 
