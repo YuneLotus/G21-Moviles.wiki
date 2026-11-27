@@ -446,7 +446,7 @@ Study mode lets the student stop being visible for a while without logging out o
 
 ### 4.3 How the strategies fit together
 
-The three features are built on the same base from Sprint 3, so each person only had to decide what to keep in memory, what to save on the phone, what to move out of the UI thread and what to do without a connection.
+In the Flutter app the three features are built on the same base from Sprint 3, so each person only had to decide what to keep in memory, what to save on the phone, what to move out of the UI thread and what to do without a connection.
 
 | Base from Sprint 3 | File | What the new features use it for |
 |---|---|---|
@@ -456,7 +456,7 @@ The three features are built on the same base from Sprint 3, so each person only
 | Connection check and banner | `lib/core/network/connectivity_service.dart` and `OfflineAwareMixin` | Each screen shows its own banner and reloads by itself when the connection returns |
 | Cleanup on logout | `lib/services/session_cleanup.dart` | A new step per feature deletes the rows, the drafts, the preferences and the cache of that student |
 
-The three features look for their data in the same order, first memory (the cache), then SQLite and then the network. The subsections of each feature follow that order, so they go caching, local storage, multi-threading and eventual connectivity.
+In the Flutter app the three features look for their data in the same order, first memory (the cache), then SQLite and then the network. The subsections of each feature follow that order, so they go caching, local storage, multi-threading and eventual connectivity.
 
 | Strategy | My matches (Sofía Morato) | Chat (Joel Niño) | Study mode (Miguel Cabrera) |
 |---|---|---|---|
@@ -465,13 +465,13 @@ The three features look for their data in the same order, first memory (the cach
 | **Multi-threading** | `Isolate.run`, `Future.wait` and the guard `_loadSeq` | `compute` and a Future with handlers | `Isolate.run` and `Future.wait` with handlers |
 | **Eventual connectivity** | Network falling back to cache, cached on network response, pending actions queue, optimistic action and generic fallback | The same five and the paused check of the polling | Network falling back to cache, cached on network response, pending actions queue, optimistic action and generic fallback |
 
-The Kotlin app has the same two features, My matches (Sofía Arias) and Chat (Daniela Martínez). It uses Room for local storage, `TtlCache` for caching, coroutines for multi-threading and the pending actions queue with WorkManager for eventual connectivity, and its parts are inside each feature below, after the Flutter ones. The eventual connectivity strategies keep the names of Sprint 3. They are the strategies of the class and the ones marked **(ours)** in the tables below, which we added for the actions of the student.
+The Kotlin app has the same two features, My matches (Sofía Arias) and Chat (Daniela Martínez). It uses Room for local storage, `TtlCache` for caching, coroutines for multi-threading and the pending actions queue with WorkManager for eventual connectivity, and its parts are inside each feature below, after the Flutter ones. The eventual connectivity strategies keep the names of Sprint 3 in each app. In the Flutter app they are the strategies of the class and the ones marked **(ours)**, which we added for the actions of the student. In the Kotlin app they are Saved data, Inform and Pending actions queue, as in the Kotlin part of the Sprint 3 deliverable.
 
-### 4.4 My matches and ratings (Sofía Morato)
+### 4.4 My matches and ratings (Sofía Morato in Flutter and Sofía Arias in Kotlin)
 
 #### 4.4.1 Caching
 
-**Flutter app (Sofía Morato)**
+##### Flutter app (Sofía Morato)
 
 | What is cached | Key | Maximum entries | Expiry policy | Cleared when |
 |---|---|---|---|---|
@@ -483,7 +483,7 @@ The first time the history is not in memory (`FALLO`, hits=0, size=0/4) and the 
 
 <table><tr><td align="center" valign="top"><a href="images/s4-fn-matches_1_caching_multithreading.png"><img src="images/s4-fn-matches_1_caching_multithreading.png" width="700"></a><br><sub><b>Image 19</b>. Console of My matches with FALLO and then ACIERTO of the LRU cache</sub></td></tr></table>
 
-**Kotlin app (Sofía Arias)**
+##### Kotlin app (Sofía Arias)
 
 | What is cached | Repository | Cache key | Time to live | Maximum entries | Cleared when |
 |---|---|---|---|---|---|
@@ -495,7 +495,7 @@ The first time the history is not in memory (`FALLO`, hits=0, size=0/4) and the 
 
 #### 4.4.2 Local storage
 
-**Flutter app (Sofía Morato)**
+##### Flutter app (Sofía Morato)
 
 | What is saved | Storage | File |
 |---|---|---|
@@ -512,7 +512,7 @@ The last history that the backend answered is in SQLite. With the app closed the
 
 <table><tr><td align="center" valign="top"><a href="images/s4-fn-local_storage_base_de_datos.png"><img src="images/s4-fn-local_storage_base_de_datos.png" width="450"></a><br><sub><b>Image 22</b>. The one SQLite database of the app, gapfinder.db. AppDatabase is a singleton and each module adds its tables when the database opens (openDatabase with onOpen createModuleTables)</sub></td></tr></table>
 
-**Kotlin app (Sofía Arias)**
+##### Kotlin app (Sofía Arias)
 
 The new entity is `MatchHistoryEntity` (table `match_history`, primary key `memberId` + `matchId`) with its DAO `MatchHistoryDao`, in `data/local/MatchHistoryStorage.kt`. The screen does not use the DAO directly. `LocalStore` (`matchHistoryOf`, `saveMatchHistory`, `pendingRatingsOf`, `markRatingPending`, `settleRating`) converts between `MatchHistoryItem` and the entity.
 
@@ -529,7 +529,7 @@ The list of a user is replaced in a single transaction (`MatchHistoryDao.replace
 
 #### 4.4.3 Multi-threading
 
-**Flutter app (Sofía Morato)**
+##### Flutter app (Sofía Morato)
 
 | Tool | Where | What it does |
 |---|---|---|
@@ -547,7 +547,7 @@ The line `processMatchHistory runs in isolate` with `_RemoteRunner._remoteExecut
 
 <table><tr><td align="center" valign="top"><a href="images/s4-fn-matches_1_caching_multithreading.png"><img src="images/s4-fn-matches_1_caching_multithreading.png" width="700"></a><br><sub><b>Image 24</b>. Console of My matches. Each processMatchHistory line runs in _RemoteRunner._remoteExecute, the worker isolate</sub></td></tr></table>
 
-**Kotlin app (Sofía Arias)**
+##### Kotlin app (Sofía Arias)
 
 | Where | Tool | What it does |
 |---|---|---|
@@ -561,7 +561,7 @@ The line `processMatchHistory runs in isolate` with `_RemoteRunner._remoteExecut
 
 #### 4.4.4 Eventual connectivity
 
-**Flutter app (Sofía Morato)**
+##### Flutter app (Sofía Morato)
 
 | Strategy | Where | Why it fits My matches |
 |---|---|---|
@@ -593,7 +593,7 @@ On the emulator, with more steps of the same flow
 
 <table><tr><td align="center" valign="top"><a href="images/s4-sofia-EC3.png"><img src="images/s4-sofia-EC3.png" width="300"></a><br><sub><b>Image 30</b>. The rating made without connection, with 5 stars and "Pendiente de enviar" (the Calificar button is gone) (emulator)</sub></td><td align="center" valign="top"><a href="images/s4-sofia-EC4.png"><img src="images/s4-sofia-EC4.png" width="300"></a><br><sub><b>Image 31</b>. The connection came back and the same rating was sent by itself, so "Pendiente de enviar" is gone (emulator)</sub></td></tr></table>
 
-**Kotlin app (Sofía Arias)**
+##### Kotlin app (Sofía Arias)
 
 | Scenario | Screen | Strategy | Behavior without a connection |
 |---|---|---|---|
@@ -612,11 +612,11 @@ On the emulator, with more steps of the same flow
 
 **Rationale.** The history is read many times and changes rarely, so it is shown from Room when there is no connection. A rating is something the student does once and cannot undo, so the screen does not ask them to wait for the network. It saves it in the pending actions queue that already existed from Sprint 3 and shows it as pending. A 409 is treated as success because it only means that the first try arrived and the answer was lost. The pending card hides the Rate button for the same reason the backend rejects a second rating.
 
-### 4.5 Chat with friends (Joel Niño)
+### 4.5 Chat with friends (Joel Niño in Flutter and Daniela Martínez in Kotlin)
 
 #### 4.5.1 Caching
 
-**Flutter app (Joel Niño)**
+##### Flutter app (Joel Niño)
 
 | What is cached | Key | Maximum entries | Expiry policy | Cleared when |
 |---|---|---|---|---|
@@ -628,7 +628,7 @@ The first time the chat is opened it is not in memory (`MISS`) and it is loaded 
 
 <table><tr><td align="center" valign="top"><a href="images/s4-fn-chat_1_caching.png"><img src="images/s4-fn-chat_1_caching.png" width="700"></a><br><sub><b>Image 40</b>. Console of the chat with MISS and then HIT for the chat 58 (size 1/10)</sub></td></tr></table>
 
-**Kotlin app (Daniela Martínez)**
+##### Kotlin app (Daniela Martínez)
 
 | What is cached | Repository | Cache key | Time to live | Maximum entries | Cleared when |
 |---|---|---|---|---|---|
@@ -640,7 +640,7 @@ The order to look for the data is memory, then Room and then the network. When a
 
 #### 4.5.2 Local storage
 
-**Flutter app (Joel Niño)**
+##### Flutter app (Joel Niño)
 
 | What is saved | Storage | File |
 |---|---|---|
@@ -654,7 +654,7 @@ The capture of the chat was taken with the app opened again without internet, an
 
 <table><tr><td align="center" valign="top"><a href="images/s4-fn-local_storage_base_de_datos.png"><img src="images/s4-fn-local_storage_base_de_datos.png" width="450"></a><br><sub><b>Image 43</b>. The one SQLite database of the app, gapfinder.db. AppDatabase is a singleton and each module adds its tables when the database opens (openDatabase with onOpen createModuleTables)</sub></td></tr></table>
 
-**Kotlin app (Daniela Martínez)**
+##### Kotlin app (Daniela Martínez)
 
 The new entity is `ChatMessageEntity` (table `chat_messages`, primary key `clientId`) with its DAO `ChatMessageDao`, in `data/local/ChatMessageStorage.kt`. The screen does not use the DAO directly. `LocalStore` (`chatWith`, `saveChatPage`, `saveChatMessage`, `markChatSent`, `markChatFailed`, `markChatPending`) converts between `ChatMessage` and the entity.
 
@@ -669,7 +669,7 @@ The key is `clientId`, the UUID that the app creates for each message. The same 
 
 #### 4.5.3 Multi-threading
 
-**Flutter app (Joel Niño)**
+##### Flutter app (Joel Niño)
 
 | Tool | Where | What it does |
 |---|---|---|
@@ -684,7 +684,7 @@ The timers of the chat (the polling) run on the same thread as the UI, so we do 
 
 <table><tr><td align="center" valign="top"><a href="images/s4-fn-chat_2_multithreading.png"><img src="images/s4-fn-chat_2_multithreading.png" width="450"></a><br><sub><b>Image 44</b>. ChatViewModel with the comment MULTITHREADING JOEL and compute(mergeChatMessages, payload)</sub></td></tr></table>
 
-**Kotlin app (Daniela Martínez)**
+##### Kotlin app (Daniela Martínez)
 
 | Where | Tool | What it does |
 |---|---|---|
@@ -701,7 +701,7 @@ The timers of the chat (the polling) run on the same thread as the UI, so we do 
 
 #### 4.5.4 Eventual connectivity
 
-**Flutter app (Joel Niño)**
+##### Flutter app (Joel Niño)
 
 | Strategy | Where | Why it fits the chat |
 |---|---|---|
@@ -732,7 +732,7 @@ On the emulator, with more steps of the same flow
 
 <table><tr><td align="center" valign="top"><a href="images/s4-joel-EC1.png"><img src="images/s4-joel-EC1.png" width="300"></a><br><sub><b>Image 48</b>. Chat without connection, with the banner, the two saved messages and the new one with the clock (pending) (emulator)</sub></td><td align="center" valign="top"><a href="images/s4-joel-EC2.png"><img src="images/s4-joel-EC2.png" width="300"></a><br><sub><b>Image 49</b>. The connection came back and "Te escribo sin internet" was sent by itself, so it shows ✓ (emulator)</sub></td></tr></table>
 
-**Kotlin app (Daniela Martínez)**
+##### Kotlin app (Daniela Martínez)
 
 `NetworkMonitor` and `Connectivity` (Sprint 3) are the base of this section. In Sprint 4 `Connectivity` also remembers when the connection came back (`onlineSince`), and BQ 17 uses it.
 
@@ -855,6 +855,8 @@ Each person of the Flutter team designed and implemented one micro-optimization 
 | 2 | | | Chat polls with the app hidden (≈ 5 min) | 60.3 | 0 | **100 %** |
 | 3 | Logos at the size they are drawn | Sofía Morato | Image cache after opening Match | 14.0 MB | 0.2 MB | **98.6 %** |
 | 3 | | | Logos inside the APK | 1.1 MB | 88.1 KB | **92.3 %** |
+
+The micro-optimizations of the Kotlin app are in section 5.7, with their own way of measuring.
 
 ### 5.3 Miguel Cabrera, build each tab only when it is opened
 
@@ -1163,7 +1165,7 @@ App Size of the APK in [the App Size capture](images/s4-ev-sofia_m3_despues_apps
 
 **Micro-optimization 1. Compose each Home tab on its first visit (PR #66)**
 
-| | |
+| Topic | Detail |
 |---|---|
 | **Problem** | `HomeShell` composed the five tabs at startup and kept them composed even when hidden. `PairingTab` has `PulseMatchButton`, with two infinite animations (spin and beat), so the app drew a frame on every vsync and used CPU the whole time, even with another tab on screen. |
 | **Change** | Each tab is composed the first time it is selected and kept alive after that (state and scroll are kept). At startup only the visible tab is composed. |
@@ -1178,7 +1180,7 @@ The cold start time (`am start -W`) did not change (about 1.1 s in both versions
 
 **Micro-optimization 2. Lazy list in Open Tables (PR #64)**
 
-| | |
+| Topic | Detail |
 |---|---|
 | **Problem** | The Open Tables tab put all its cards (shadow, host avatar, photo) in a `Column` with `verticalScroll`, so every open table was composed and laid out at once. |
 | **Change** | `LazyColumn` with `key = table id`, so only the visible cards are composed. |
