@@ -74,7 +74,7 @@ The **Sprint** column says when each functionality was added. Functionalities 1 
 | 20 | 3 | Gap reminders at the usual time | The reminder of each gap is sent at the time the student usually opens the app after a gap starts. | Sofía Morato | Sofía Morato | None |
 | 21 | 3 | Dark and light mode with the light sensor | The app changes to dark mode when the ambient light is low. | Sofía Morato | None | None |
 | 22 | **4** | My matches and ratings | Students see the history of all their matches and rate the finished ones with 1 to 5 stars and an optional comment of up to 300 characters. They see the rating the other person gave them only after they rate. A match cannot be rated twice. | Sofía Morato | Sofía Morato | Sofía Arias |
-| 23 | **4** | Chat with friends | Students send and read messages with a friend whose request they accepted. It is a simple chat with one conversation screen and new messages every 5 seconds while it is open. It has no read receipts and no list of conversations. | Joel Niño | Joel Niño | |
+| 23 | **4** | Chat with friends | Students send and read messages with a friend whose request they accepted. It is a simple chat with one conversation screen and new messages every 5 seconds while it is open. It has no read receipts and no list of conversations. | Joel Niño | Joel Niño | Daniela Martínez |
 | 24 | **4** | Study mode (match settings) | A student who is going to study hides for a while (30 min, 1 hour or until the gap ends) or hides a whole gap of the week. While it is on, they do not appear as a match candidate nor as a nearby friend. | Miguel Cabrera | Miguel Cabrera | |
 
 The new functionalities 22, 23 and 24 are explained in detail in section 4. The changes that the Flutter team made after the Sprint 3 oral exam are in section 1.2. The Sprint 4 backend also has a fix of the login (GapFinderBackend PR #107).
@@ -915,8 +915,6 @@ App Size of the APK in [the App Size capture](images/s4-ev-sofia_m3_despues_apps
 ## 6. Ethics Video
 
 **Video link**
-
----
 
 ---
 
