@@ -259,17 +259,17 @@ Image 4 was taken on the real test phone. The captures marked with (emulator) we
 
 ### 4.2 The three new functionalities
 
-**Why we chose these three.** When we planned Sprint 4 we went back to the value proposition of Sprint 1 and looked for what a student still could not do inside the app. Three things were missing around a meeting. Before it, the two students had to leave the app to agree on where to meet. After it, nothing happened, so neither the student nor the team knew if the match was good. And a student who wanted to study had no way to stop appearing other than not opening the app. Each feature closes one of these, and each one is built on data that the app already had (matches, friendships and gaps). That is why one person could build each one in a sprint, with its endpoints, its view, its BQ and its four strategies. Section 3 shows how they fit the whole value proposition.
+**Why we chose these three.** When we planned Sprint 4 we went back to the value proposition of Sprint 1 and looked for what a student still could not do inside the app. Three things were missing around a meeting. Before it, the two students had to leave the app to agree on where to meet. After it, nothing happened, so neither the student nor the team knew if the match was good. And a student who wanted to study during a gap had no way to stop appearing in the match search and in the nearby friends alert. Each feature closes one of these, and each one is built on data that the app already had (matches, friendships and gaps). That is why one person could build each one in a sprint, with its endpoints, its view, its BQ and its four strategies. Section 3 shows how they fit the whole value proposition.
 
 | Feature | What was missing | What it adds to the student | What it adds to the app |
 |---|---|---|---|
-| My matches and ratings | A match ended and nothing was left of it | A history of who they met and a way to say how it went | The first direct opinion about the quality of the matches (BQ 13) |
-| Chat with friends | Coordinating meant leaving the app for WhatsApp | Talking with a friend next to their gap, without leaving the app | More meetings that start and end inside the app (BQ 17) |
-| Study mode | Being visible was the only option while the app was in use | Control of when they can be found | Better candidates and the trust of the students (BQ 15) |
+| My matches and ratings | A match ended and nothing was left of it | A history of who they met and a way to say how it went | The first direct opinion about the quality of the matches, which BQ 13 uses |
+| Chat with friends | Coordinating meant leaving the app for WhatsApp | Talking with a friend next to their gap, without leaving the app | More plans that start and end inside the app, and the messages that BQ 17 uses |
+| Study mode | Every free gap made the student visible, with no way to pause it | Control of when they can be found | Better match candidates, more trust and the study periods that BQ 15 uses |
 
 #### 4.2.1 My matches and ratings (Sofía Morato)
 
-Before Sprint 4 the app had no place to see the past matches, and the student had no way to say how a meeting went. My matches keeps the whole history of the student and lets them rate each finished match.
+My matches keeps the whole history of the student and lets them rate each finished match.
 
 | What the student does | What the app and the backend do |
 |---|---|
@@ -279,13 +279,13 @@ Before Sprint 4 the app had no place to see the past matches, and the student ha
 | Sees the rating of the other student | The backend sends the rating of the other student only after the student rated, so it cannot influence their own rating. If the other student has not rated yet, the card says "Aún no te califica". |
 | Closes the sheet before sending | The stars and the comment stay as a draft and come back when the sheet opens again. |
 
-**Why we chose it.** A match ended and nothing was left of it in the app. The student could not look back at who they met or say if it went well, and the team could not know if the matching was suggesting the right people. A rating with stars is the simplest way to close a meeting, because it takes a few seconds and the comment is optional.
+**Why we chose it.** Before Sprint 4 a match ended and nothing was left of it in the app. The student could not look back at who they met or say if it went well, and the team could not know if the matching was suggesting the right people. A rating with stars is the simplest way to close a meeting, because it takes a few seconds and the comment is optional.
 
 **Value for the app.** For the student, every meeting has a clear close, there is a history of the people they met and the average they received shows how others see their meetings. For the app, the ratings are the first direct opinion about the quality of the matches. BQ 13 turns them into a decision about the matching algorithm, and they are what the premium tier of the Sprint 1 revenue model needs to show that the matches are good. Showing the rating of the other student only after rating keeps the ratings honest, because nobody rates just to answer the other one.
 
 #### 4.2.2 Chat with friends (Joel Niño)
 
-Until Sprint 3, two friends who found each other in the app had to move to WhatsApp to agree on where to meet. The chat keeps that conversation inside the app.
+The chat lets two friends talk inside the app, next to their gaps, to agree on where and when to meet.
 
 | What the student does | What the app and the backend do |
 |---|---|
@@ -302,7 +302,7 @@ It is a simple chat on purpose, with no read receipts, no list of conversations 
 
 #### 4.2.3 Study mode (Miguel Cabrera)
 
-The app makes a student visible when they are free, but sometimes a free gap is time to study. Study mode lets the student stop being visible for a while without logging out or deleting their schedule.
+Study mode lets the student stop being visible for a while without logging out or deleting their schedule.
 
 | What the student does | What the app and the backend do |
 |---|---|
@@ -312,9 +312,9 @@ The app makes a student visible when they are free, but sometimes a free gap is 
 | Removes a period | "Quitar" removes it at once. Removing is idempotent in the backend, so a period that is already gone counts as removed. |
 | The period ends | The countdown reaches zero, the banner goes away and the student is visible again without doing anything. |
 
-**Why we chose it.** The app worked in only one direction. It made a student visible every time they had a gap, but sometimes a gap is for studying or resting, and the only way to stop receiving match requests was to stop using the app. That goes against the Sprint 1 promise that the student controls when they are visible. Study mode replaces the audience selection of Sprint 1 with something simpler, a switch with a time.
+**Why we chose it.** The app worked in only one direction. It made a student visible every time they had a gap, but sometimes a gap is for studying or resting. There was no way to say no in advance, so the student received requests that they could only reject one by one. That goes against the Sprint 1 promise that the student controls when they are visible. Study mode replaces the audience selection of Sprint 1 with something simpler, a switch with a time.
 
-**Value for the app.** The student does not need to leave the app when they do not want company, because they can hide for a while and come back by themselves when the period ends. The candidates of a match search get better, because the people who appear are the ones who really want company, so a request is less likely to be ignored or rejected. It also protects the privacy of the student, who is hidden from the nearby friends alert too. BQ 15 tells the team in which gaps it is used and if it should stay.
+**Value for the app.** When the student does not want company they do not have to reject requests one by one or stop using the app, because they can hide for a while and become visible again by themselves when the period ends. The candidates of a match search get better, because the people who appear are the ones who really want company, so a request is less likely to be ignored or rejected. It also protects the privacy of the student, who is hidden from the nearby friends alert too. BQ 15 tells the team in which gaps it is used and if it should stay.
 
 ### 4.3 How the strategies fit together
 
@@ -335,9 +335,9 @@ The three features look for their data in the same order, first memory (the cach
 | **Caching** | LRU of the history with a time that depends on its content (1 or 10 min) | LRU of the open chats with a sliding time of 5 min | LRU of the periods shared by two screens, until the nearest period ends |
 | **Local storage** | SQLite `match_history` and Hive for the drafts | SQLite `chat_messages` with the state of each message | SQLite `study_periods` with `synced` and SharedPreferences for the duration |
 | **Multi-threading** | `Isolate.run`, `Future.wait` and the guard `_loadSeq` | `compute` and a Future with handlers | `Isolate.run` and `Future.wait` with handlers |
-| **Eventual connectivity** | Network falling back to cache, pending actions queue, optimistic action and generic fallback | The same four and the paused check of the polling | Network falling back to cache, pending actions queue, optimistic action and generic fallback |
+| **Eventual connectivity** | Network falling back to cache, cached on network response, pending actions queue, optimistic action and generic fallback | The same five and the paused check of the polling | Network falling back to cache, cached on network response, pending actions queue, optimistic action and generic fallback |
 
-We used the same names of the eventual connectivity strategies as in Sprint 3. They are the strategies of the class and the ones marked **(ours)** that we added for the actions of the student.
+The eventual connectivity strategies keep the names of Sprint 3. They are the strategies of the class and the ones marked **(ours)** in the tables below, which we added for the actions of the student.
 
 ### 4.4 My matches and ratings (Sofía Morato)
 
@@ -347,7 +347,7 @@ We used the same names of the eventual connectivity strategies as in Sprint 3. T
 |---|---|---|---|---|
 | History of matches, as the backend sent it | user id | 4 | `ValueBasedExpiry`, 1 minute if there is an ACCEPTED match and 10 minutes if not | Logout (`clearHistoryCache`) |
 
-**Why it fits My matches.** The student opens My matches from the Match tab and goes back and forth many times in a few minutes. They rate one match, go back to Match, open it again to rate another one. It is the same list every time, so asking the backend for it again would only spend data and make the student wait. The time of the entry depends on what the history has. The only thing that changes the history without the student doing anything is a match that ends, because an ACCEPTED match turns into COMPLETED and can be rated. For that reason a history with an ACCEPTED match is trusted for only 1 minute, so the new match to rate shows soon. A history without one only changes when the student rates, and at that moment the app writes the new history in the cache by itself, so 10 minutes is safe. The cache keeps the history as the backend sent it, without the ratings that wait in the queue, so a rating that is not sent yet is never mixed with the data of the backend. There is one entry per student, and 4 entries cover the few accounts that a phone can have without using much memory. Pull to refresh, the return of the connection and a rating that was sent skip the cache and go to the network.
+**Why it fits My matches.** The student opens My matches from the Match tab, rates one or two matches, goes back to Match and often comes back a few minutes later to see if the other student already rated. It is the same list every time, so asking the backend for it again would only spend data and make the student wait. The time of the entry depends on what the history has. The only thing that changes the history without the student doing anything is a match that ends, because an ACCEPTED match turns into COMPLETED and can be rated. For that reason a history with an ACCEPTED match is trusted for only 1 minute, so the new match to rate shows soon. A history without one only changes when the student rates, and at that moment the app writes the new history in the cache by itself, so 10 minutes is safe. The cache keeps the history as the backend sent it, without the ratings that wait in the queue, so a rating that is not sent yet is never mixed with the data of the backend. There is one entry per student, and 4 entries cover the few accounts that a phone can have without using much memory. Pull to refresh, the return of the connection and a rating that was sent skip the cache and go to the network.
 
 The first time the history is not in memory (`FALLO`, hits=0, size=0/4) and the second time it is (`ACIERTO`, hits=1, size=1/4).
 
@@ -428,7 +428,7 @@ On the emulator, with more steps of the same flow
 |---|---|---|---|---|
 | Messages of a chat | friend id | 10 | `SlidingExpiry` of 5 minutes (every read starts the time again) | Logout |
 
-**Why it fits the chat.** A student moves between Friends and the chats of a few friends, and opening a chat again has to feel instant, like in any messaging app. With the cache the conversation shows at once without reading SQLite or the network. The sliding time is what fits a conversation. A chat that is being read stays in memory as long as it is used, and one that nobody read for 5 minutes is dropped. A fixed time would remove a chat in the middle of a conversation. There is no risk of old messages, because the polling and every message sent update the same entry. A student talks with a few friends at a time, so 10 chats are enough and the memory stays small. The cache only fills when the chat has messages.
+**Why it fits the chat.** A student moves between Friends and the chats of a few friends, and opening a chat again has to feel instant, like in any messaging app. With the cache the conversation shows at once without reading SQLite or the network. The sliding time is what fits a conversation. A chat that is being read stays in memory as long as it is used, and one that nobody read for 5 minutes is dropped. A fixed time would remove a chat in the middle of a conversation. Showing the saved entry first has no risk of old messages. While the chat is open the polling and every message sent update the same entry, and when the chat opens again the app shows the entry at once and then asks the server only for the messages after the last one it has. A student talks with a few friends at a time, so 10 chats are enough and the memory stays small. The cache only fills when the chat has messages.
 
 The first time the chat is opened it is not in memory (`MISS`) and it is loaded from SQLite and the server. The second time it is in the cache (`HIT`, hits=1, size=1/10) and it shows without loading again.
 
@@ -504,7 +504,7 @@ On the emulator, with more steps of the same flow
 
 **Why it fits study mode.** The same periods are needed by two screens, the study mode screen and the Match tab, which shows the banner and turns off the search button. The Match tab is where the student searches for a match, so it has to know at once if the student is studying. With one cache shared by both screens, turning the mode on in one is known at once by the other, without reading SQLite or asking the backend again, and both screens always agree. The time of the entry is the moment when the data stops being true. When the nearest period ends the student is visible again, so the entry expires exactly then. The next read is a miss, the periods are read again and both screens update by themselves, so the banner goes away on time. With no periods the entry lives 5 minutes, so a period made from another phone also shows up. There is one entry per student, so 4 entries are enough.
 
-After the first read (`FALLO`) the periods come from memory in every next read (`ACIERTO`, hits up to 6, size=1/4). The console shows expired=1 because the entry expired when a period ended.
+After the first read (`FALLO`) the periods come from memory in every next read (`ACIERTO`, hits up to 6, size=1/4). The FALLO line already shows expired=1, because an earlier entry had expired, so that read went to SQLite and the next ones came from memory again.
 
 <table><tr><td align="center" valign="top"><a href="images/s4-fn-estudio_1_caching_multithreading.png"><img src="images/s4-fn-estudio_1_caching_multithreading.png" width="700"></a><br><sub><b>Image 32</b>. Console of study mode with one FALLO and then ACIERTO six times</sub></td></tr></table>
 
